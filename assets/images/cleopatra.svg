@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="bgCleo" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f4e0b5"/>
+      <stop offset="100%" stop-color="#b5833e"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bgCleo)"/>
+  <!-- Sun disk & Egyptian framing -->
+  <circle cx="120" cy="108" r="74" fill="#1e4d5c" opacity="0.16"/>
+  <circle cx="120" cy="62" r="24" fill="#d4a243" opacity="0.85"/>
+  <!-- Royal collar (Usekh) -->
+  <path d="M46 226 C54 176 82 158 120 158 C158 158 186 176 194 226 Z" fill="#f7f1e3"/>
+  <path d="M68 172 C84 198 156 198 172 172 C164 162 144 156 120 156 C96 156 76 162 68 172 Z" fill="#195c6b" stroke="#d4a243" stroke-width="4"/>
+  <path d="M82 184 C98 202 142 202 158 184" fill="none" stroke="#d4a243" stroke-width="3"/>
+  <!-- Neck & Face -->
+  <rect x="109" y="136" width="22" height="28" rx="6" fill="#d8a27b"/>
+  <path d="M90 105 C90 77 103 65 120 65 C137 65 150 77 150 105 C150 130 137 146 120 146 C103 146 90 130 90 105 Z" fill="#dfa982"/>
+  <!-- Braided dark wig -->
+  <path d="M78 152 C74 96 86 58 120 58 C154 58 166 96 162 152 L148 152 C148 112 142 84 120 84 C98 84 92 112 92 152 Z" fill="#1b1b22"/>
+  <!-- Gold headband & Uraeus serpent -->
+  <path d="M86 84 Q120 76 154 84" fill="none" stroke="#e5b84b" stroke-width="6"/>
+  <circle cx="120" cy="77" r="6" fill="#d4a243"/>
+  <path d="M120 77 L120 62 C125 62 126 67 121 69" fill="none" stroke="#e5b84b" stroke-width="3" stroke-linecap="round"/>
+  <!-- Kohl-lined eyes & poised smile -->
+  <path d="M101 105 Q108 101 114 105 L117 105" fill="none" stroke="#18181f" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M123 105 L126 105 Q132 101 139 105" fill="none" stroke="#18181f" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M113 127 Q120 131 127 127" fill="none" stroke="#7c3d32" stroke-width="2.3" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="bgJoan" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f5e6c8"/>
+      <stop offset="100%" stop-color="#c9a56d"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bgJoan)"/>
+  <!-- Radiant halo -->
+  <circle cx="120" cy="108" r="76" fill="none" stroke="#8a5a19" stroke-width="2" stroke-dasharray="6 5" opacity="0.7"/>
+  <circle cx="120" cy="108" r="64" fill="#f9efd9" opacity="0.55"/>
+  <!-- Banner / Fleur-de-lis motif behind -->
+  <path d="M120 34 L126 52 L114 52 Z" fill="#6b2737"/>
+  <path d="M120 26 C110 42 110 56 120 62 C130 56 130 42 120 26 Z" fill="#8b3244"/>
+  <!-- Armor shoulders -->
+  <path d="M52 222 C56 176 82 162 120 162 C158 162 184 176 188 222 Z" fill="#5e6873" stroke="#2c323a" stroke-width="3"/>
+  <path d="M74 166 L120 198 L166 166" fill="none" stroke="#d9b978" stroke-width="4"/>
+  <!-- Crimson surcoat -->
+  <path d="M92 174 L120 222 L148 174 Z" fill="#6b2737"/>
+  <!-- Neck & Face silhouette -->
+  <rect x="108" y="138" width="24" height="28" rx="8" fill="#ecc7a8"/>
+  <path d="M88 106 C88 78 102 64 120 64 C138 64 152 78 152 106 C152 132 138 148 120 148 C102 148 88 132 88 106 Z" fill="#f2d2b6"/>
+  <!-- Short bob hair -->
+  <path d="M84 108 C82 70 100 54 120 54 C140 54 158 70 156 108 C156 120 149 124 146 112 C145 90 135 80 120 80 C105 80 95 90 94 112 C91 124 84 120 84 108 Z" fill="#4a2e1f"/>
+  <!-- Subtle features -->
+  <path d="M104 105 Q109 102 114 105" fill="none" stroke="#3c2418" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M126 105 Q131 102 136 105" fill="none" stroke="#3c2418" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M113 128 Q120 132 127 128" fill="none" stroke="#7d4a3a" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Sword hilt accent -->
+  <rect x="117" y="182" width="6" height="44" fill="#d9b978"/>
+  <rect x="104" y="192" width="32" height="5" rx="2" fill="#d9b978"/>
+</svg>

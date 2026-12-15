@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <radialGradient id="bgWu" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#f7e6c9"/>
+      <stop offset="100%" stop-color="#9e3939"/>
+    </radialGradient>
+  </defs>
+  <rect width="240" height="240" fill="url(#bgWu)"/>
+  <!-- Imperial seal ring -->
+  <circle cx="120" cy="112" r="76" fill="none" stroke="#e6c16b" stroke-width="3" opacity="0.85"/>
+  <!-- Tang Dynasty imperial robe -->
+  <path d="M46 226 C54 176 82 158 120 158 C158 158 186 176 194 226 Z" fill="#8b1d28" stroke="#e2ba5f" stroke-width="3"/>
+  <path d="M90 162 L120 212 L150 162" fill="none" stroke="#e2ba5f" stroke-width="5"/>
+  <path d="M102 164 L120 194 L138 164" fill="#d9a848" opacity="0.85"/>
+  <!-- Neck & Face -->
+  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
+  <path d="M90 106 C90 78 103 65 120 65 C137 65 150 78 150 106 C150 131 137 146 120 146 C103 146 90 131 90 106 Z" fill="#f7dcc7"/>
+  <!-- Tang high chignon & phoenix crown -->
+  <path d="M84 114 C82 78 96 56 120 56 C144 56 158 78 156 114 C150 96 138 86 120 86 C102 86 90 96 84 114 Z" fill="#1d181a"/>
+  <ellipse cx="120" cy="52" rx="22" ry="18" fill="#1d181a"/>
+  <!-- Gold phoenix hairpins -->
+  <path d="M96 58 L144 58" stroke="#eab94b" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="120" cy="48" r="7" fill="#eab94b"/>
+  <path d="M82 70 L66 64 M158 70 L174 64" stroke="#eab94b" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="65" cy="64" r="3" fill="#c92e3a"/>
+  <circle cx="175" cy="64" r="3" fill="#c92e3a"/>
+  <!-- Huadian forehead ornament & calm sovereign gaze -->
+  <path d="M120 84 L123 89 L120 93 L117 89 Z" fill="#b9232c"/>
+  <path d="M102 105 Q108 102 114 105" fill="none" stroke="#241b1c" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M126 105 Q132 102 138 105" fill="none" stroke="#241b1c" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M114 126 Q120 129 126 126" fill="none" stroke="#b3313b" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
