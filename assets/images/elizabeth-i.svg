@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs><radialGradient id="bgEliz" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f7e8cc"/><stop offset="100%" stop-color="#7c2838"/></radialGradient></defs>
+  <rect width="240" height="240" fill="url(#bgEliz)"/>
+  <path d="M46 226 C56 176 82 160 120 160 C158 160 184 176 194 226 Z" fill="#2c1720" stroke="#e4bf6b" stroke-width="3"/>
+  <path d="M72 162 Q120 198 168 162 Q152 144 120 148 Q88 144 72 162 Z" fill="#fdf8ee" stroke="#d9c6a3" stroke-width="2.5"/>
+  <circle cx="120" cy="196" r="10" fill="#e4bf6b"/>
+  <rect x="109" y="132" width="22" height="24" rx="6" fill="#f9e4d4"/>
+  <path d="M90 102 C90 74 103 62 120 62 C137 62 150 74 150 102 C150 128 137 142 120 142 C103 142 90 128 90 102 Z" fill="#fbe8da"/>
+  <path d="M80 112 C74 74 92 50 120 50 C148 50 166 74 160 112 C154 88 138 78 120 78 C102 78 86 88 80 112 Z" fill="#a84324"/>
+  <path d="M94 56 L104 38 L120 50 L136 38 L146 56 Z" fill="#e6be5a" stroke="#7d5814" stroke-width="2"/>
+  <circle cx="104" cy="38" r="3.5" fill="#fff"/>
+  <circle cx="120" cy="34" r="4" fill="#fff"/>
+  <circle cx="136" cy="38" r="3.5" fill="#fff"/>
+  <path d="M102 102 Q108 99 114 102 M126 102 Q132 99 138 102" fill="none" stroke="#422a22" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M114 124 Q120 127 126 124" fill="none" stroke="#9e3e44" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs><radialGradient id="bgThatcher" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f2f4f8"/><stop offset="100%" stop-color="#224b8f"/></radialGradient></defs>
+  <rect width="240" height="240" fill="url(#bgThatcher)"/>
+  <path d="M48 226 C56 176 84 160 120 160 C156 160 184 176 192 226 Z" fill="#1b4385"/>
+  <path d="M96 162 L120 212 L144 162 Z" fill="#f7f9fc"/>
+  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
+  <path d="M90 105 C90 77 103 65 120 65 C137 65 150 77 150 105 C150 130 137 146 120 146 C103 146 90 130 90 105 Z" fill="#f7dcc7"/>
+  <path d="M78 108 C74 64 94 46 120 46 C146 46 166 64 162 108 C154 84 138 74 120 74 C102 74 86 84 78 108 Z" fill="#d9b468"/>
+  <circle cx="102" cy="158" r="4" fill="#fff"/>
+  <circle cx="111" cy="162" r="4" fill="#fff"/>
+  <circle cx="120" cy="163" r="4" fill="#fff"/>
+  <circle cx="129" cy="162" r="4" fill="#fff"/>
+  <circle cx="138" cy="158" r="4" fill="#fff"/>
+  <path d="M102 104 Q108 102 114 104 M126 104 Q132 102 138 104" fill="none" stroke="#362a24" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M113 127 L127 127" fill="none" stroke="#96494c" stroke-width="2.3" stroke-linecap="round"/>
+</svg>

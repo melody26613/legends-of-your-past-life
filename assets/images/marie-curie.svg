@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs><radialGradient id="bgCurie" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f2f6ef"/><stop offset="100%" stop-color="#2c5957"/></radialGradient></defs>
+  <rect width="240" height="240" fill="url(#bgCurie)"/>
+  <circle cx="176" cy="154" r="24" fill="#63e6be" opacity="0.28"/>
+  <path d="M50 226 C58 176 84 160 120 160 C156 160 182 176 190 226 Z" fill="#232931"/>
+  <path d="M100 162 L120 192 L140 162 Z" fill="#eceff4"/>
+  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
+  <path d="M90 105 C90 77 103 65 120 65 C137 65 150 77 150 105 C150 130 137 146 120 146 C103 146 90 130 90 105 Z" fill="#f7dcc7"/>
+  <path d="M84 112 C82 72 98 54 120 54 C142 54 158 72 156 112 C148 90 136 82 120 82 C104 82 92 90 84 112 Z" fill="#61493a"/>
+  <!-- Glowing radium flask -->
+  <path d="M172 138 L180 138 L186 162 C188 168 184 172 176 172 C168 172 164 168 166 162 Z" fill="#63e6be" stroke="#e2f8f0" stroke-width="2"/>
+  <path d="M103 105 Q108 102 114 105 M126 105 Q132 102 137 105" fill="none" stroke="#362820" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M114 127 L126 127" fill="none" stroke="#8c544b" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

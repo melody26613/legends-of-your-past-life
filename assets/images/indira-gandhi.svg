@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs><radialGradient id="bgIndira" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f7ebd4"/><stop offset="100%" stop-color="#c46d3b"/></radialGradient></defs>
+  <rect width="240" height="240" fill="url(#bgIndira)"/>
+  <path d="M48 226 C56 176 84 158 120 158 C156 158 184 176 192 226 Z" fill="#a83232"/>
+  <path d="M68 226 L154 162 L182 174 L122 226 Z" fill="#e59a38"/>
+  <rect x="109" y="136" width="22" height="26" rx="6" fill="#d29c76"/>
+  <path d="M90 105 C90 77 103 65 120 65 C137 65 150 77 150 105 C150 130 137 146 120 146 C103 146 90 130 90 105 Z" fill="#d9a57e"/>
+  <path d="M84 114 C80 72 98 54 120 54 C142 54 160 72 156 114 C148 92 135 82 120 82 C105 82 92 92 84 114 Z" fill="#1e1c1e"/>
+  <!-- Signature white streak -->
+  <path d="M126 56 C138 62 146 76 144 92 C137 84 132 78 126 76 Z" fill="#e6e6e8"/>
+  <path d="M102 104 Q108 101 114 104 M126 104 Q132 101 138 104" fill="none" stroke="#1e1818" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M113 127 Q120 130 127 127" fill="none" stroke="#7c3e38" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

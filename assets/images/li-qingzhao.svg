@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs><radialGradient id="bgQing" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f7f3e8"/><stop offset="100%" stop-color="#5b7f76"/></radialGradient></defs>
+  <rect width="240" height="240" fill="url(#bgQing)"/>
+  <circle cx="174" cy="70" r="22" fill="none" stroke="#9e3d47" stroke-width="1.5" opacity="0.45"/>
+  <path d="M52 226 C60 178 86 160 120 160 C154 160 180 178 188 226 Z" fill="#9fbdb5" stroke="#eef4f0" stroke-width="3"/>
+  <path d="M90 164 L120 208 L150 164" fill="none" stroke="#fdfbf6" stroke-width="5"/>
+  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
+  <path d="M90 106 C90 78 103 65 120 65 C137 65 150 78 150 106 C150 131 137 146 120 146 C103 146 90 131 90 106 Z" fill="#f7dcc7"/>
+  <path d="M84 112 C82 74 98 56 120 56 C142 56 158 74 156 112 C148 90 136 82 120 82 C104 82 92 90 84 112 Z" fill="#1e1b1c"/>
+  <ellipse cx="120" cy="54" rx="18" ry="13" fill="#1e1b1c"/>
+  <circle cx="136" cy="58" r="5" fill="#c94b5b"/>
+  <path d="M103 105 Q108 102 114 105 M126 105 Q132 102 137 105" fill="none" stroke="#2f2523" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M114 127 Q120 130 126 127" fill="none" stroke="#a64b51" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

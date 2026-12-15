@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs><radialGradient id="bgVic" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f2ead9"/><stop offset="100%" stop-color="#4d3d5c"/></radialGradient></defs>
+  <rect width="240" height="240" fill="url(#bgVic)"/>
+  <path d="M48 226 C56 176 84 160 120 160 C156 160 184 176 192 226 Z" fill="#231f28" stroke="#c8b798" stroke-width="2.5"/>
+  <path d="M94 164 L120 198 L146 164 Z" fill="#eae2d2"/>
+  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
+  <path d="M90 106 C90 78 103 65 120 65 C137 65 150 78 150 106 C150 131 137 146 120 146 C103 146 90 131 90 106 Z" fill="#f7dcc7"/>
+  <path d="M84 114 C82 76 98 58 120 58 C142 58 158 76 156 114 C148 92 136 82 120 82 C104 82 92 92 84 114 Z" fill="#5e493c"/>
+  <path d="M104 58 L108 42 L120 48 L132 42 L136 58 Z" fill="#e6e6eb" stroke="#858594" stroke-width="2"/>
+  <path d="M82 64 C70 98 68 140 76 172 M158 64 C170 98 172 140 164 172" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="5"/>
+  <path d="M103 105 Q108 103 114 105 M126 105 Q132 103 137 105" fill="none" stroke="#362a24" stroke-width="2.3" stroke-linecap="round"/>
+  <path d="M114 127 L126 127" fill="none" stroke="#8b554e" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
