@@ -3,7 +3,7 @@ import { parseStoryMarkdown, renderStoryParagraphHtml } from './story-parser.js'
 import { calculateMbtiResult, matchCharactersByTheme } from './quiz.js';
 import { StoryEngine } from './story-engine.js';
 import { AmbientAudioController } from './audio.js';
-import { downloadMbtiShareCard } from './share-card.js';
+import { buildQuizSharePayload, renderMbtiShareCardPreview } from './share-card.js';
 
 const FAVICONS = {
   parchment:
@@ -30,6 +30,8 @@ const state = {
     answers: [],
     result: null,
     matches: [],
+    sharePreviewUrl: '',
+    showShareBox: false,
   },
   engine: new StoryEngine(),
   audio: new AmbientAudioController(),
@@ -105,14 +107,16 @@ async function loadAllStories() {
 }
 
 function parseHashRoute() {
-  const raw = window.location.hash.replace(/^#\/?/, '');
-  if (!raw) return { name: 'home', storyId: '' };
-  const parts = raw.split('/').filter(Boolean);
-  if (parts[0] === 'quiz') return { name: 'quiz', storyId: '' };
-  if (parts[0] === 'stories') return { name: 'stories', storyId: '' };
-  if (parts[0] === 'about') return { name: 'about', storyId: '' };
-  if (parts[0] === 'story' && parts[1]) return { name: 'story', storyId: parts[1] };
-  return { name: 'home', storyId: '' };
+  const fullHash = window.location.hash.replace(/^#\/?/, '');
+  const [rawPath, rawQuery = ''] = fullHash.split('?');
+  const params = new URLSearchParams(rawQuery);
+  if (!rawPath) return { name: 'home', storyId: '', params };
+  const parts = rawPath.split('/').filter(Boolean);
+  if (parts[0] === 'quiz') return { name: 'quiz', storyId: '', params };
+  if (parts[0] === 'stories') return { name: 'stories', storyId: '', params };
+  if (parts[0] === 'about') return { name: 'about', storyId: '', params };
+  if (parts[0] === 'story' && parts[1]) return { name: 'story', storyId: parts[1], params };
+  return { name: 'home', storyId: '', params };
 }
 
 function navigate(hashPath) {
@@ -421,6 +425,38 @@ function renderQuizResultView() {
   ];
   const dimLabels = t('quiz.resultDimensionLabels');
 
+  const sharePayload = buildQuizSharePayload({
+    lang,
+    activeTheme: state.activeTheme,
+    mbtiResult: res,
+    mbtiDesc: descObj,
+    primaryMatch: matches[0],
+  });
+
+  const shareBoxHtml = state.quiz.showShareBox
+    ? `
+      <div class="share-preview-box">
+        <h4>${escapeHtml(t('quiz.shareBoxTitle'))}</h4>
+        <div class="share-links-grid">
+          <div class="share-link-row">
+            <span class="share-link-label">${escapeHtml(t('quiz.shareResultLinkLabel'))}</span>
+            <a href="${escapeHtml(sharePayload.resultUrl)}" class="share-link-url" target="_blank" rel="noopener noreferrer">${escapeHtml(sharePayload.resultUrl)}</a>
+          </div>
+          <div class="share-link-row">
+            <span class="share-link-label">${escapeHtml(t('quiz.shareImageLinkLabel'))}</span>
+            <a href="${escapeHtml(sharePayload.imageUrl)}" class="share-link-url" target="_blank" rel="noopener noreferrer">${escapeHtml(sharePayload.imageUrl)}</a>
+          </div>
+        </div>
+        <textarea class="share-text-preview" readonly rows="5">${escapeHtml(sharePayload.text)}</textarea>
+        ${
+          state.quiz.sharePreviewUrl
+            ? `<div class="share-card-img-wrap"><img src="${state.quiz.sharePreviewUrl}" alt="Result Share Card" class="share-card-preview-img" /></div>`
+            : ''
+        }
+      </div>
+    `
+    : '';
+
   return `
     <section class="result-container">
       <div class="result-summary-card">
@@ -454,13 +490,17 @@ function renderQuizResultView() {
         </div>
 
         <div class="share-actions">
-          <button type="button" class="btn btn-primary" id="download-share-card-btn">
-            ${escapeHtml(t('quiz.shareDownloadBtn'))}
+          <button type="button" class="btn btn-primary" id="copy-share-all-btn">
+            ${escapeHtml(t('quiz.shareCopyAllBtn'))}
           </button>
-          <button type="button" class="btn btn-secondary" id="copy-share-text-btn">
-            ${escapeHtml(t('quiz.shareCopyBtn'))}
+          <button type="button" class="btn btn-secondary" id="copy-image-link-btn">
+            ${escapeHtml(t('quiz.shareCopyImageLinkBtn'))}
+          </button>
+          <button type="button" class="btn btn-secondary" id="preview-share-card-btn">
+            ${escapeHtml(t('quiz.shareNativeBtn'))}
           </button>
         </div>
+        ${shareBoxHtml}
         <p class="disclaimer-inline">${escapeHtml(t('quiz.disclaimer'))}</p>
       </div>
 
@@ -565,13 +605,27 @@ function renderStoryReaderView() {
     `
     : '';
 
+  const nonHistoricalBadgeHtml =
+    node.isHistorical === false
+      ? `<span class="non-historical-badge">${escapeHtml(t('reader.nonHistoricalBadge'))}</span>`
+      : '';
+
+  const nonHistoricalNoticeHtml =
+    node.isHistorical === false
+      ? `<div class="non-historical-notice">${escapeHtml(t('reader.nonHistoricalNotice'))}</div>`
+      : '';
+
   const choicesOrEnding = node.isEnding
     ? `
-      <div class="ending-panel">
+      <div class="ending-panel ${node.isHistorical === false ? 'is-non-historical' : ''}">
         <div class="ending-header">
-          <span class="ending-badge">${escapeHtml(node.endingBadge || t('reader.endingLabel'))}</span>
+          <div class="ending-badges-group">
+            <span class="ending-badge">${escapeHtml(node.endingBadge || t('reader.endingLabel'))}</span>
+            ${nonHistoricalBadgeHtml}
+          </div>
           <span class="ending-unlock-note">${escapeHtml(t('reader.unlockCount', { unlocked, total: totalEndings }))}</span>
         </div>
+        ${nonHistoricalNoticeHtml}
 
         ${
           node.historyNote && node.historyNote.length > 0
@@ -1066,7 +1120,18 @@ function bindEvents() {
   }
 
   const resetQuiz = () => {
-    state.quiz = { step: 0, answers: [], result: null, matches: [] };
+    state.quiz = {
+      step: 0,
+      answers: [],
+      result: null,
+      matches: [],
+      sharePreviewUrl: '',
+      showShareBox: false,
+    };
+    if (window.location.hash.includes('?')) {
+      window.location.hash = '#/quiz';
+      return;
+    }
     render();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
@@ -1076,52 +1141,99 @@ function bindEvents() {
   const retakeBtn = document.getElementById('retake-quiz-btn');
   if (retakeBtn) retakeBtn.addEventListener('click', resetQuiz);
 
-  // Share buttons
-  const dlShareBtn = document.getElementById('download-share-card-btn');
-  if (dlShareBtn) {
-    dlShareBtn.addEventListener('click', async () => {
-      const lang = state.i18n.getLang();
-      const res = state.quiz.result;
-      const primaryMatch = state.quiz.matches[0];
-      if (!res || !primaryMatch) return;
-      const themeObj = state.themes.find((th) => th.id === state.activeTheme);
-      const themeLabel = themeObj ? state.i18n.pick(themeObj.label) : '';
-      const mbtiDesc = state.questionsData.mbtiDescriptions[res.type]?.[lang] || {
-        title: res.type,
-      };
+  // Share buttons (text + link, no forced download)
+  const getShareContext = () => {
+    const lang = state.i18n.getLang();
+    const res = state.quiz.result;
+    const primaryMatch = state.quiz.matches[0];
+    if (!res || !primaryMatch) return null;
+    const themeObj = state.themes.find((th) => th.id === state.activeTheme);
+    const themeLabel = themeObj ? state.i18n.pick(themeObj.label) : '';
+    const mbtiDesc = state.questionsData.mbtiDescriptions[res.type]?.[lang] || {
+      title: res.type,
+    };
+    const payload = buildQuizSharePayload({
+      lang,
+      activeTheme: state.activeTheme,
+      mbtiResult: res,
+      mbtiDesc,
+      primaryMatch,
+    });
+    return { lang, res, primaryMatch, themeLabel, mbtiDesc, payload };
+  };
 
+  const copyAllBtn = document.getElementById('copy-share-all-btn');
+  if (copyAllBtn) {
+    copyAllBtn.addEventListener('click', async () => {
+      const ctx = getShareContext();
+      if (!ctx) return;
+      state.quiz.showShareBox = true;
       try {
-        await downloadMbtiShareCard({
-          lang,
-          themeLabel,
-          mbtiResult: res,
-          mbtiDesc,
-          primaryMatch,
-        });
-        showToast(state.i18n.t('quiz.shareDownloaded'));
-      } catch (err) {
-        console.error(err);
-        showToast(state.i18n.t('quiz.shareError'));
+        await navigator.clipboard.writeText(ctx.payload.text);
+        showToast(state.i18n.t('quiz.shareCopied'));
+      } catch {
+        // Box remains open so user can copy manually
       }
+      render();
     });
   }
 
-  const copyShareBtn = document.getElementById('copy-share-text-btn');
-  if (copyShareBtn) {
-    copyShareBtn.addEventListener('click', async () => {
-      const lang = state.i18n.getLang();
-      const res = state.quiz.result;
-      const primaryMatch = state.quiz.matches[0];
-      if (!res || !primaryMatch) return;
-      const text =
-        lang === 'en'
-          ? `In "Legends of Your Past Life", my soul archetype is ${res.type} — resonating most with ${primaryMatch.story.meta.name} (${primaryMatch.story.meta.title})! Try it out: ${window.location.origin}${window.location.pathname}`
-          : `我在《你的前世傳奇》測出前世原型是 ${res.type}，靈魂最契合的歷史傳奇是【${primaryMatch.story.meta.name}（${primaryMatch.story.meta.title}）】！你也來測測看：${window.location.origin}${window.location.pathname}`;
+  const copyImgLinkBtn = document.getElementById('copy-image-link-btn');
+  if (copyImgLinkBtn) {
+    copyImgLinkBtn.addEventListener('click', async () => {
+      const ctx = getShareContext();
+      if (!ctx) return;
+      state.quiz.showShareBox = true;
       try {
-        await navigator.clipboard.writeText(text);
-        showToast(state.i18n.t('quiz.shareCopied'));
+        await navigator.clipboard.writeText(ctx.payload.imageUrl);
+        showToast(state.i18n.t('quiz.shareImageCopied'));
       } catch {
-        showToast(text);
+        // Box remains open so user can copy manually
+      }
+      render();
+    });
+  }
+
+  const previewCardBtn = document.getElementById('preview-share-card-btn');
+  if (previewCardBtn) {
+    previewCardBtn.addEventListener('click', async () => {
+      const ctx = getShareContext();
+      if (!ctx) return;
+      try {
+        const { dataUrl, blob } = await renderMbtiShareCardPreview({
+          lang: ctx.lang,
+          themeLabel: ctx.themeLabel,
+          mbtiResult: ctx.res,
+          mbtiDesc: ctx.mbtiDesc,
+          primaryMatch: ctx.primaryMatch,
+        });
+        state.quiz.sharePreviewUrl = dataUrl;
+        state.quiz.showShareBox = true;
+        render();
+
+        if (navigator.share) {
+          const shareData = {
+            title: state.i18n.t('siteTitle'),
+            text: ctx.payload.text,
+            url: ctx.payload.resultUrl,
+          };
+          if (blob && navigator.canShare) {
+            const file = new File([blob], `legends-${ctx.res.type}.png`, { type: 'image/png' });
+            if (navigator.canShare({ files: [file] })) {
+              shareData.files = [file];
+            }
+          }
+          try {
+            await navigator.share(shareData);
+          } catch {
+            // User dismissed native share sheet; preview box stays visible
+          }
+        } else {
+          showToast(state.i18n.t('quiz.sharePreviewReady'));
+        }
+      } catch (err) {
+        console.error(err);
+        showToast(state.i18n.t('quiz.shareError'));
       }
     });
   }
@@ -1173,6 +1285,45 @@ function bindEvents() {
 function handleRouteChange() {
   state.route = parseHashRoute();
   state.showJourneyLog = false;
+
+  if (state.route.name === 'quiz' && state.route.params) {
+    const typeParam = (state.route.params.get('type') || '').toUpperCase();
+    const themeParam = state.route.params.get('theme') || '';
+    const pParam = state.route.params.get('p') || '';
+
+    if (/^[EI][SN][TF][JP]$/.test(typeParam)) {
+      if (themeParam && state.themes.some((th) => th.id === themeParam && th.enabled)) {
+        state.activeTheme = themeParam;
+      }
+      const pNums = pParam.split(',').map((n) => Math.max(0, Math.min(100, Number(n) || 50)));
+      const ePct = pNums.length === 4 ? pNums[0] : typeParam[0] === 'E' ? 67 : 33;
+      const sPct = pNums.length === 4 ? pNums[1] : typeParam[1] === 'S' ? 67 : 33;
+      const tPct = pNums.length === 4 ? pNums[2] : typeParam[2] === 'T' ? 67 : 33;
+      const jPct = pNums.length === 4 ? pNums[3] : typeParam[3] === 'J' ? 67 : 33;
+      const restoredResult = {
+        type: typeParam,
+        counts: {},
+        percentages: {
+          E: ePct,
+          I: 100 - ePct,
+          S: sPct,
+          N: 100 - sPct,
+          T: tPct,
+          F: 100 - tPct,
+          J: jPct,
+          P: 100 - jPct,
+        },
+      };
+      state.quiz.result = restoredResult;
+      state.quiz.matches = matchCharactersByTheme(
+        restoredResult,
+        state.stories,
+        state.activeTheme
+      );
+      state.quiz.showShareBox = false;
+      state.quiz.sharePreviewUrl = '';
+    }
+  }
 
   if (state.route.name === 'story') {
     const story = state.stories[state.route.storyId];

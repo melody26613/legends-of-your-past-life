@@ -1,5 +1,6 @@
 /**
- * Generates a high-resolution 1080x1350 PNG share card for MBTI quiz results.
+ * Builds shareable result links, text + image links, and renders an in-page
+ * high-resolution PNG preview card without forcing a file download.
  */
 
 function loadImageSafe(src) {
@@ -32,7 +33,54 @@ function wrapTextLines(ctx, text, maxWidth) {
   return lines;
 }
 
-export async function downloadMbtiShareCard({
+export function buildQuizSharePayload({
+  lang,
+  activeTheme,
+  mbtiResult,
+  mbtiDesc,
+  primaryMatch,
+}) {
+  const baseHref = `${window.location.origin}${window.location.pathname}`;
+  const pct = mbtiResult.percentages;
+  const pStr = [pct.E, pct.S, pct.T, pct.J].join(',');
+  const resultUrl = `${baseHref}#/quiz?type=${encodeURIComponent(mbtiResult.type)}&p=${encodeURIComponent(pStr)}&theme=${encodeURIComponent(activeTheme)}`;
+
+  const avatarRel = primaryMatch?.story?.meta?.avatar || '';
+  const imageUrl = avatarRel ? new URL(avatarRel, baseHref).href : baseHref;
+
+  const charName = primaryMatch?.story?.meta?.name || '';
+  const charTitle = primaryMatch?.story?.meta?.title || '';
+  const quote = primaryMatch?.story?.meta?.quote || '';
+
+  const text =
+    lang === 'en'
+      ? [
+          `In "Legends of Your Past Life", my soul archetype is ${mbtiResult.type} (${mbtiDesc.title})!`,
+          `Closest Historical Figure: ${charName}${charTitle ? ` — ${charTitle}` : ''}`,
+          quote ? `"${quote}"` : '',
+          `Result Link: ${resultUrl}`,
+          `Portrait Image: ${imageUrl}`,
+        ]
+          .filter(Boolean)
+          .join('\n')
+      : [
+          `我在《你的前世傳奇》測出前世原型是 ${mbtiResult.type}（${mbtiDesc.title}）！`,
+          `靈魂最契合的歷史人物：【${charName}${charTitle ? ` — ${charTitle}` : ''}】`,
+          quote ? `「${quote}」` : '',
+          `測驗結果連結：${resultUrl}`,
+          `人物圖片連結：${imageUrl}`,
+        ]
+          .filter(Boolean)
+          .join('\n');
+
+  return {
+    text,
+    resultUrl,
+    imageUrl,
+  };
+}
+
+export async function renderMbtiShareCardPreview({
   lang,
   themeLabel,
   mbtiResult,
@@ -172,13 +220,11 @@ export async function downloadMbtiShareCard({
     ctx.textAlign = 'left';
     ctx.fillText(`${negPct}% ${neg}`, barLeft + barWidth + 18, y + 16);
 
-    // Track
     ctx.fillStyle = 'rgba(138, 115, 86, 0.22)';
     ctx.beginPath();
     ctx.roundRect(barLeft, y, barWidth, 18, 9);
     ctx.fill();
 
-    // Fill from dominant side
     ctx.fillStyle = '#6b2737';
     if (posPct >= negPct) {
       ctx.beginPath();
@@ -192,7 +238,6 @@ export async function downloadMbtiShareCard({
     }
   });
 
-  // Footer disclaimer
   ctx.textAlign = 'center';
   ctx.fillStyle = '#755b3c';
   ctx.font = `400 21px ${fontSans}`;
@@ -204,21 +249,7 @@ export async function downloadMbtiShareCard({
     1274
   );
 
-  return new Promise((resolve, reject) => {
-    canvas.toBlob((blob) => {
-      if (!blob) {
-        reject(new Error('Canvas toBlob failed'));
-        return;
-      }
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `legends-${mbtiResult.type}-${primaryMatch.story.meta.id}.png`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      URL.revokeObjectURL(url);
-      resolve();
-    }, 'image/png');
-  });
+  const dataUrl = canvas.toDataURL('image/png');
+  const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));
+  return { dataUrl, blob };
 }
