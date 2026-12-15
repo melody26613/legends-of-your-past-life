@@ -41,6 +41,10 @@ def parse_story(path: Path) -> tuple[dict[str, str], dict[str, dict]]:
         trimmed = raw_line.strip()
         if "ending: true" in trimmed:
             nodes[cur_id]["is_ending"] = True
+            if "historical:" not in trimmed:
+                raise ValueError(
+                    f"{path}: Ending '{cur_id}' must explicitly specify historical: true or historical: false"
+                )
         m_choice = CHOICE_RE.match(trimmed)
         if m_choice:
             nodes[cur_id]["choices"].append(m_choice.group(2))

@@ -102,7 +102,7 @@ Though distrust lingers, fear of bread riots forces Rome into a ten-year truce�
 
 ## ending_dignity
 ### Ending: Last Dignity of the Nile (Historical Route)
-<!-- ending: true, badge: Historical Route -->
+<!-- ending: true, badge: Historical Route, historical: true -->
 In August 30 BCE, when Octavian's soldiers break through the chamber doors, they find no weeping captive—only the Queen of Egypt lying in royal regalia upon a golden couch, untouched by Roman chains.
 
 Furious at losing the centerpiece of his triumph yet struck by her poise, Octavian grants her a royal burial beside Antony. With her passing, nearly three centuries of the Ptolemaic dynasty and the Hellenistic age draw to a close.
@@ -117,7 +117,7 @@ Furious at losing the centerpiece of his triumph yet struck by her poise, Octavi
 
 ## ending_empire
 ### Ending: Maritime Jewel of Alexandria (What-If Route)
-<!-- ending: true, badge: What-If Route -->
+<!-- ending: true, badge: What-If Route, historical: false -->
 The Pharos Lighthouse burns brightly every night. By preserving Egypt's fleet and treasury at Actium, your kingdom holds a subtle equilibrium with Rome anchored in grain surpluses and Red Sea trade.
 
 Alexandria's Library and Mouseion enter a second golden age, drawing physicians, astronomers, and navigators from Greece, Persia, and India—proving that intellect and commerce can shield a civilization against raw legions.
@@ -130,7 +130,7 @@ Alexandria's Library and Mouseion enter a second golden age, drawing physicians,
 
 ## ending_polyglot
 ### Ending: Pact of the Polyglot Queen (Diplomacy Route)
-<!-- ending: true, badge: Diplomacy Route -->
+<!-- ending: true, badge: Diplomacy Route, historical: false -->
 History remembers not a gilded trophy, but the sharpest negotiator on the Mediterranean—a ruler who addressed ambassadors in nine languages without an interpreter. Through patient grain diplomacy and cultural statecraft, you preserve Egypt's dignity for another generation.
 
 #### How She Shaped History

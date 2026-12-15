@@ -119,7 +119,7 @@ Soon after, however, La Trémoille and rival courtiers quietly choke off funding
 
 ## ending_martyr
 ### Ending: The Burning Standard (Historical Route)
-<!-- ending: true, badge: Historical Route -->
+<!-- ending: true, badge: Historical Route, historical: true -->
 In 1430, while covering the retreat of townsfolk outside Compiègne, you are unhorsed, captured by Burgundian troops, and sold to the English.
 
 Through months of relentless interrogation in Rouen, no royal envoy arrives from the king you crowned. Facing hostile clerics laying theological traps, you answer with unshakeable clarity: "If I am not in God's grace, may God put me there; and if I am, may God keep me there."
@@ -137,7 +137,7 @@ On May 30, 1431, at nineteen years old, you walk to the stake in Rouen's Old Mar
 
 ## ending_peace
 ### Ending: Wind Across the Valley (What-If Route)
-<!-- ending: true, badge: What-If Route -->
+<!-- ending: true, badge: What-If Route, historical: false -->
 As the coronation bells fade in Reims, you look down at your soot-stained white banner and tell Charles VII quietly: "My lord, my mission is fulfilled."
 
 Refusing noble titles, you ask only that your home village of Domrémy be spared heavy taxation, then ride back toward Lorraine beside your father. You step away from the pyre of Rouen into quiet pastures and harvests—leaving behind a folk ballad of the young girl who saved a kingdom before twenty and walked gracefully back into peace.
@@ -151,7 +151,7 @@ Refusing noble titles, you ask only that your home village of Domrémy be spared
 
 ## ending_legacy
 ### Ending: Guardian of the White Banner (Conviction Route)
-<!-- ending: true, badge: Conviction Route -->
+<!-- ending: true, badge: Conviction Route, historical: false -->
 Rather than riding unsupported into a trap or retiring altogether, you remain alongside faithful allies like the Duke of Alençon and La Hire, molding overlooked citizen militias into a disciplined force along the Loire.
 
 When court truces inevitably unravel, the white lily banner reappears along the Seine—no longer a solitary shooting star, but the standard of a resilient movement carrying France toward its dawn.

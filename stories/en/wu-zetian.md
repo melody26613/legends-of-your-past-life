@@ -82,7 +82,7 @@ When upright minister Di Renjie is falsely accused of treason, letting harsh inq
 
 ## ending_stele
 ### Ending: The Wordless Stele (Historical Route)
-<!-- ending: true, badge: Historical Route -->
+<!-- ending: true, badge: Historical Route, historical: true -->
 In 690 CE, at age sixty-seven, you ascend the throne as Emperor of the Wu Zhou Dynasty in Luoyang—an unprecedented milestone across two millennia of imperial Chinese history.
 
 Though ruthless in political survival, your reign dismantled aristocratic monopolies, expanded civil and military exams, promoted agriculture, and stabilized borders—laying the administrative bedrock for the famed Kaiyuan Golden Age.
@@ -100,7 +100,7 @@ Following the Shenlong coup in 705 CE, you peacefully return the throne to the T
 
 ## ending_co_regent
 ### Ending: Pillar Behind the Curtain (What-If Route)
-<!-- ending: true, badge: What-If Route -->
+<!-- ending: true, badge: What-If Route, historical: false -->
 Choosing stability over a dynastic rename, you govern from Luoyang as Empress Dowager, channeling your energy into legal clarity, frontier defense, and administrative efficiency. Spared dynastic upheaval, Tang institutions mature smoothly.
 
 History books may not list your reign title in the emperor annals, yet every edict reaching the Silk Road and Jiangnan bears your unmistakable strategic signature.
@@ -113,7 +113,7 @@ History books may not list your reign title in the emperor annals, yet every edi
 
 ## ending_meritocracy
 ### Ending: Sparks From Humble Households (Reform Route)
-<!-- ending: true, badge: Reform Route -->
+<!-- ending: true, badge: Reform Route, historical: false -->
 Looking out over Luoyang's evening lanterns in your later years, what satisfies you most is not gilded palaces, but the roster of capable officials risen from modest villages.
 
 Your *Twelve Proposals on Governance*—encouraging farming, lowering taxes, curbing endless wars, and welcoming candid counsel—become concrete benchmarks for local magistrates across the realm.

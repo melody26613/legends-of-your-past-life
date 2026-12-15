@@ -45,11 +45,11 @@ function parseFrontmatter(rawYaml) {
 }
 
 function parseEndingDirective(line) {
-  // e.g. <!-- ending: true, badge: 歷史主線 -->
+  // e.g. <!-- ending: true, badge: 歷史主線, historical: false -->
   const match = line.match(/<!--\s*(.*?)\s*-->/);
   if (!match) return null;
   const content = match[1];
-  const info = { isEnding: false, badge: '' };
+  const info = { isEnding: false, badge: '', isHistorical: true };
   for (const part of content.split(',')) {
     const [k, ...rest] = part.split(':');
     if (!k || rest.length === 0) continue;
@@ -59,6 +59,8 @@ function parseEndingDirective(line) {
       info.isEnding = val === 'true';
     } else if (key === 'badge') {
       info.badge = val;
+    } else if (key === 'historical') {
+      info.isHistorical = val !== 'false';
     }
   }
   return info.isEnding ? info : null;
@@ -148,6 +150,7 @@ export function parseStoryMarkdown(markdownText, storyIdFallback = '') {
         choices: [],
         isEnding: false,
         endingBadge: '',
+        isHistorical: true,
       };
       sectionMode = 'body';
       continue;
@@ -183,6 +186,7 @@ export function parseStoryMarkdown(markdownText, storyIdFallback = '') {
       if (directive) {
         currentNode.isEnding = true;
         currentNode.endingBadge = directive.badge;
+        currentNode.isHistorical = directive.isHistorical;
       }
       continue;
     }
