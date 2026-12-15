@@ -1,0 +1,38 @@
+[
+  {
+    "id": "female-legends",
+    "label": {
+      "zh": "女性傳奇",
+      "en": "Legendary Women"
+    },
+    "description": {
+      "zh": "改寫帝國命運、戰場局勢與時代精神的非凡女性。",
+      "en": "Extraordinary women who reshaped empires, battlefields, and the spirit of their age."
+    },
+    "enabled": true
+  },
+  {
+    "id": "male-legends",
+    "label": {
+      "zh": "男性傳奇",
+      "en": "Legendary Men"
+    },
+    "comingSoonText": {
+      "zh": "敬請期待！「男性傳奇」人物篇章正在籌備中。",
+      "en": "Coming soon! The Legendary Men collection is currently in preparation."
+    },
+    "enabled": false
+  },
+  {
+    "id": "mythology",
+    "label": {
+      "zh": "神話人物",
+      "en": "Mythological Figures"
+    },
+    "comingSoonText": {
+      "zh": "敬請期待！「神話人物」篇章正在籌備中。",
+      "en": "Coming soon! The Mythological Figures collection is currently in preparation."
+    },
+    "enabled": false
+  }
+]

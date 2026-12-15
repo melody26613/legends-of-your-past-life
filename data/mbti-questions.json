@@ -1,0 +1,286 @@
+{
+  "mbtiDescriptions": {
+    "INTJ": {
+      "zh": { "title": "運籌帷幄的建築師", "desc": "你善於在混亂中看清長遠棋局，冷靜、果斷，習慣靠制度與遠見改變世界。" },
+      "en": { "title": "The Grand Strategist", "desc": "You see the long game amidst chaos—calm, decisive, and driven to reshape systems through foresight." }
+    },
+    "INTP": {
+      "zh": { "title": "破格求真的思辨者", "desc": "你不盲從既定規則，總想追問事物背後的本質，用獨立思考開闢新路。" },
+      "en": { "title": "The Unbound Thinker", "desc": "Questioning convention at every turn, you seek underlying truth and forge original paths." }
+    },
+    "ENTJ": {
+      "zh": { "title": "氣吞山河的統帥", "desc": "你天生具備主導局勢的魄力與執行力，面對危機越能果敢拍板、開疆闢土。" },
+      "en": { "title": "The Sovereign Commander", "desc": "Born to lead in crisis, you pair bold ambition with decisive execution to bend history to your will." }
+    },
+    "ENTP": {
+      "zh": { "title": "顛覆秩序的破局者", "desc": "你機智、敢於挑戰權威，擅長在僵局中用出奇不意的辯才與創意反敗為勝。" },
+      "en": { "title": "The Bold Challenger", "desc": "Quick-witted and fearless before authority, you overturn deadlocks with audacity and sharp debate." }
+    },
+    "INFJ": {
+      "zh": { "title": "洞見時代的守望者", "desc": "你表面沉靜，內心卻懷抱極深的使命感與同理心，總能在關鍵時刻引領他人走向黎明。" },
+      "en": { "title": "The Quiet Visionary", "desc": "Calm on the surface yet fueled by deep moral purpose, you guide others toward a better dawn." }
+    },
+    "INFP": {
+      "zh": { "title": "燃燒理想的吟遊者", "desc": "你忠於內心最純粹的價值與情感，即使身處逆境，也不願出賣自己的信念。" },
+      "en": { "title": "The Idealist Chronicler", "desc": "Unwaveringly loyal to your inner values, you refuse to compromise your convictions even in dark times." }
+    },
+    "ENFJ": {
+      "zh": { "title": "燃燈前行的引路人", "desc": "你能以真誠與信念點燃眾人的勇氣，讓迷惘的人群聚攏成改變歷史的洪流。" },
+      "en": { "title": "The Torchbearer", "desc": "Your fierce sincerity and conviction ignite courage in others, uniting the uncertain into an unstoppable force." }
+    },
+    "ENFP": {
+      "zh": { "title": "點亮時代的星火", "desc": "你充滿熱情、想像力與感染力，相信世界永遠還有另一種更美好的可能。" },
+      "en": { "title": "The Radiant Spark", "desc": "Overflowing with warmth and imagination, you champion bold new possibilities wherever hope seems dim." }
+    },
+    "ISTJ": {
+      "zh": { "title": "堅守崗位的定海針", "desc": "你重諾、務實且抗壓性極高，在風暴來臨時，你是眾人最信賴的最後防線。" },
+      "en": { "title": "The Steadfast Pillar", "desc": "Dutiful, pragmatic, and unshakeable under pressure, you hold the line when chaos erupts." }
+    },
+    "ISFJ": {
+      "zh": { "title": "溫柔堅韌的守護者", "desc": "你細膩察覺他人的苦痛，選擇用踏實而持久的行動，默默托住無數人的命運。" },
+      "en": { "title": "The Devoted Guardian", "desc": "Attuned to the suffering of others, you uphold countless lives through quiet, tireless devotion." }
+    },
+    "ESTJ": {
+      "zh": { "title": "立規建制的實幹家", "desc": "你重視紀律、效率與責任，擅長把混亂的現況整理成運作精密的秩序。" },
+      "en": { "title": "The Iron Administrator", "desc": "Driven by discipline, efficiency, and duty, you turn disorder into enduring structure." }
+    },
+    "ESFJ": {
+      "zh": { "title": "凝聚人心的外交官", "desc": "你懂得照顧各方需求、建立同盟與信任，是維繫群體向心力的核心人物。" },
+      "en": { "title": "The Unifying Envoy", "desc": "Skilled at reading needs and building trust, you weave alliances that keep people together." }
+    },
+    "ISTP": {
+      "zh": { "title": "臨危不亂的破陣者", "desc": "你少說多做、手眼俐落，越是緊急的危機，越能冷靜拆解眼前的難題。" },
+      "en": { "title": "The Cool Tactician", "desc": "Calm under fire and sharp in action, you dissect emergencies with unmatched composure." }
+    },
+    "ISFP": {
+      "zh": { "title": "忠於本心的行旅者", "desc": "你感性、敏銳且擁有獨特的行動美學，用自己的步調留下不可抹滅的痕跡。" },
+      "en": { "title": "The Soulful Artisan", "desc": "Sensitive, authentic, and quietly defiant, you leave an indelible mark in your own rhythm." }
+    },
+    "ESTP": {
+      "zh": { "title": "膽大心細的冒險王", "desc": "你不愛紙上談兵，敢於直接衝上第一線博弈，在瞬息萬變中搶得先機。" },
+      "en": { "title": "The Daring Vanguard", "desc": "Thirsting for decisive action over endless theory, you seize opportunity right on the front lines." }
+    },
+    "ESFP": {
+      "zh": { "title": "照亮舞台的魅力者", "desc": "你活在當下、真摯而耀眼，懂得用感染力與機智讓所有目光聚集在你身上。" },
+      "en": { "title": "The Magnetic Luminary", "desc": "Vivid, charming, and fiercely present, you command every room you walk into." }
+    }
+  },
+  "questions": [
+    {
+      "id": 1,
+      "axis": "EI",
+      "zh": {
+        "context": "場景一：風暴前夕的議事廳",
+        "prompt": "關鍵危機將至，大家意見分歧、吵成一團。這時你通常會怎麼做？",
+        "a": "站出來主持大局，大聲激勵眾人並快速凝聚共識",
+        "b": "先安靜觀察每個人的立場，私下找關鍵人物逐一溝通"
+      },
+      "en": {
+        "context": "Scene 1: The Council Before the Storm",
+        "prompt": "A crisis looms and the council is split in loud argument. What is your instinct?",
+        "a": "Step up, rally the room with conviction, and forge consensus in the open",
+        "b": "Observe quietly first, then speak one-on-one with key players behind the scenes"
+      },
+      "aDim": "E",
+      "bDim": "I"
+    },
+    {
+      "id": 2,
+      "axis": "SN",
+      "zh": {
+        "context": "場景二：未知的航海地圖",
+        "prompt": "你得到一次開創未來的機會，準備出發前你最在意哪一件事？",
+        "a": "糧草、預算、路線圖與每個落實步驟是否扎實可靠",
+        "b": "這趟旅程背後的時代意義，以及它可能開啟的全新局勢"
+      },
+      "en": {
+        "context": "Scene 2: Uncharted Waters",
+        "prompt": "You are offered a chance to pioneer something new. What matters most before you set out?",
+        "a": "Whether supplies, numbers, and concrete execution steps are rock-solid",
+        "b": "The historic vision behind the journey and the new era it could unlock"
+      },
+      "aDim": "S",
+      "bDim": "N"
+    },
+    {
+      "id": 3,
+      "axis": "TF",
+      "zh": {
+        "context": "場景三：艱難的王座抉擇",
+        "prompt": "你必須做出一項政策決定，它能迅速穩定局勢，卻會讓少數無辜的人受苦。",
+        "a": "權衡長遠利益與大局穩定，咬牙執行最有效的方案",
+        "b": "無法忽略眼前人的眼淚，堅持尋找能兼顧人情與善意的解法"
+      },
+      "en": {
+        "context": "Scene 3: A Heavy Crown",
+        "prompt": "A decisive policy will swiftly stabilize the realm, but a small group of innocents will suffer.",
+        "a": "Weigh long-term stability and outcomes—make the hard, logical call",
+        "b": "Refuse to overlook individual suffering—seek a path honoring empathy and conscience"
+      },
+      "aDim": "T",
+      "bDim": "F"
+    },
+    {
+      "id": 4,
+      "axis": "JP",
+      "zh": {
+        "context": "場景四：突如其來的夜襲",
+        "prompt": "原定計畫全被突發事件打亂，距離最後期限只剩三小時，你的心情與反應是？",
+        "a": "立刻重新排出明確時程與優先順序，按新計畫穩步推進",
+        "b": "反而覺得腎上腺素上升，邊行動邊看風向隨機應變"
+      },
+      "en": {
+        "context": "Scene 4: Midnight Disruption",
+        "prompt": "An unexpected turn shatters your careful plan with only three hours left. How do you react?",
+        "a": "Quickly draft a clear revised schedule and lock down priorities",
+        "b": "Feel a rush of energy—improvise and adapt dynamically as events unfold"
+      },
+      "aDim": "J",
+      "bDim": "P"
+    },
+    {
+      "id": 5,
+      "axis": "EI",
+      "zh": {
+        "context": "場景五：慶功宴後的夜晚",
+        "prompt": "經歷了一場高強度的任務或盛大集會，你通常如何恢復自己的能量？",
+        "a": "跟戰友或朋友繼續暢談復盤，越聊精神越好",
+        "b": "找個安靜角落獨處閱讀、寫日記或放空，把電充回來"
+      },
+      "en": {
+        "context": "Scene 5: After the Triumph",
+        "prompt": "After an intense campaign or grand gathering, how do you recharge?",
+        "a": "Stay with allies and friends—talking it through gives you even more energy",
+        "b": "Slip away to a quiet corner to read, reflect, and restore yourself in solitude"
+      },
+      "aDim": "E",
+      "bDim": "I"
+    },
+    {
+      "id": 6,
+      "axis": "SN",
+      "zh": {
+        "context": "場景六：說服懷疑你的人",
+        "prompt": "當你想推動一項沒人試過的改革時，你習慣怎麼說服別人相信你？",
+        "a": "拿出過去成功的實例、具體數據與可驗證的細節",
+        "b": "描繪一幅令人熱血沸騰的未來藍圖與核心信念"
+      },
+      "en": {
+        "context": "Scene 6: Winning Over Skeptics",
+        "prompt": "When pitching an unprecedented reform, how do you persuade doubters?",
+        "a": "Present proven examples, hard facts, and step-by-step feasibility",
+        "b": "Paint an inspiring vision of the future and the deeper meaning behind it"
+      },
+      "aDim": "S",
+      "bDim": "N"
+    },
+    {
+      "id": 7,
+      "axis": "TF",
+      "zh": {
+        "context": "場景七：盟友的背叛與辯解",
+        "prompt": "一位曾幫過你的下屬犯了大錯，他聲淚俱下請求原諒。你更看重哪一點？",
+        "a": "原則就是原則，賞罰分明才能服眾，不能開特例",
+        "b": "理解他背後的苦衷與忠誠，思考如何給他一次改過的機會"
+      },
+      "en": {
+        "context": "Scene 7: A Loyal Ally's Mistake",
+        "prompt": "A trusted subordinate made a grave error and pleads with tears. What weighs heavier?",
+        "a": "Principles must stand—fair, consistent accountability keeps the order intact",
+        "b": "Context and human loyalty matter—look for a merciful way to redeem them"
+      },
+      "aDim": "T",
+      "bDim": "F"
+    },
+    {
+      "id": 8,
+      "axis": "JP",
+      "zh": {
+        "context": "場景八：書桌上的密函",
+        "prompt": "日常處理重要事務時，哪一種工作方式會讓你覺得最自在有效率？",
+        "a": "事情早就列好清單、分門別類，提早完成才安心",
+        "b": "保留彈性空間，靈感或急件來了再一口氣高速搞定"
+      },
+      "en": {
+        "context": "Scene 8: Dispatches on the Desk",
+        "prompt": "In your daily work and important projects, which rhythm feels most natural?",
+        "a": "Structured checklists, clear milestones, and finishing ahead of time",
+        "b": "Keeping options open and surging into high gear when inspiration or urgency hits"
+      },
+      "aDim": "J",
+      "bDim": "P"
+    },
+    {
+      "id": 9,
+      "axis": "EI",
+      "zh": {
+        "context": "場景九：歷史舞台上的第一句話",
+        "prompt": "如果明天你要在萬人面前發表演說，或是寫一篇傳世宣言，你會選哪一種？",
+        "a": "走上高台現場演說，用眼神與聲音直接點燃群眾情緒",
+        "b": "關起門反覆推敲文字，讓深邃犀利的篇章流傳下去"
+      },
+      "en": {
+        "context": "Scene 9: Your Voice in History",
+        "prompt": "Would you rather address ten thousand people live, or pen a manifesto for the ages?",
+        "a": "Take the podium in person—ignite the crowd with presence and voice",
+        "b": "Craft every word in quiet focus so your written legacy speaks volumes"
+      },
+      "aDim": "E",
+      "bDim": "I"
+    },
+    {
+      "id": 10,
+      "axis": "SN",
+      "zh": {
+        "context": "場景十：閱讀史書的角度",
+        "prompt": "當你讀到一段歷史事件時，最容易吸引你目光的是什麼？",
+        "a": "當時人物真實的器物、戰術細節、生活條件與事件經過",
+        "b": "事件背後隱藏的權力結構、象徵隱喻與百年後的連鎖效應"
+      },
+      "en": {
+        "context": "Scene 10: Reading the Chronicles",
+        "prompt": "When reading about a historical turning point, what hooks you first?",
+        "a": "The tangible details—tactics, daily life, artifacts, and exact sequence of events",
+        "b": "The hidden power dynamics, symbolism, and ripple effects across centuries"
+      },
+      "aDim": "S",
+      "bDim": "N"
+    },
+    {
+      "id": 11,
+      "axis": "TF",
+      "zh": {
+        "context": "場景十一：後世對你的評價",
+        "prompt": "如果只能留下一種評價在史書上，你比較希望後人怎麼形容你？",
+        "a": "「她擁有無與倫比的智慧與手腕，讓國家變得更強大。」",
+        "b": "「她以真誠與勇氣鼓舞了無數人，讓人們看見希望。」"
+      },
+      "en": {
+        "context": "Scene 11: Ink on the Final Page",
+        "prompt": "If history remembers only one sentence about you, which would you choose?",
+        "a": "\"Her unmatched intellect and strategy forged an unbreakable legacy.\"",
+        "b": "\"Her courage and heart awakened hope in countless souls.\""
+      },
+      "aDim": "T",
+      "bDim": "F"
+    },
+    {
+      "id": 12,
+      "axis": "JP",
+      "zh": {
+        "context": "場景十二：一趟未知的遠行",
+        "prompt": "好不容易獲得一週完全屬於自己的自由時間，你會怎麼度過？",
+        "a": "安排好想去的古蹟、閱讀清單與每日節奏，充實度過",
+        "b": "只訂下出發點，走到哪算哪，把驚喜交給沿途的偶遇"
+      },
+      "en": {
+        "context": "Scene 12: A Week Unbound",
+        "prompt": "You suddenly earn a full week entirely to yourself. How do you spend it?",
+        "a": "Plan a thoughtful itinerary of places, books, and daily rhythm",
+        "b": "Leave the schedule blank and let serendipity guide every turn"
+      },
+      "aDim": "J",
+      "bDim": "P"
+    }
+  ]
+}
