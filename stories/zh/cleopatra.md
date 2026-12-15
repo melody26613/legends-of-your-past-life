@@ -1,6 +1,6 @@
 ---
 id: cleopatra
-name: 克麗奧佩脫拉七世
+name: 埃及豔后・克麗奧佩脫拉
 title: 亞歷山大港的最後法老
 theme: female-legends
 era: 69–30 BCE｜托勒密王朝・埃及
@@ -10,7 +10,7 @@ traits: [多語外交, 戰略博弈, 帝國尊嚴]
 avatar: assets/images/cleopatra.svg
 mood: regal
 estimatedMinutes: 7
-summary: 精通九種語言、博覽亞歷山大圖書館典籍的托勒密女王。她以智慧與膽識周旋於羅馬強權之間，誓言守住埃及最後的獨立與榮光。
+summary: 世稱「埃及豔后」的托勒密女王克麗奧佩脫拉七世，精通九種語言、博覽亞歷山大圖書館典籍。她以智慧與膽識周旋於羅馬強權之間，誓言守住埃及最後的獨立與榮光。
 quote: 我不會成為任何人凱旋式上的戰利品。
 ---
 

@@ -1,7 +1,7 @@
 ---
 id: cleopatra
-name: Cleopatra VII
-title: Last Pharaoh of Alexandria
+name: Cleopatra VII (Queen of Egypt)
+title: The Last Pharaoh of Alexandria
 theme: female-legends
 era: 69–30 BCE · Ptolemaic Dynasty, Egypt
 mbti: ENTJ
@@ -10,7 +10,7 @@ traits: [Polyglot Diplomacy, Strategic Mastery, Sovereign Pride]
 avatar: assets/images/cleopatra.svg
 mood: regal
 estimatedMinutes: 7
-summary: Fluent in nine languages and educated in Alexandria's great halls of learning, Cleopatra navigated Roman superpowers with sharp statecraft to defend Egypt's sovereignty.
+summary: Known famously as the Queen of Egypt (埃及豔后), Cleopatra VII spoke nine languages and mastered Alexandria's scholarship, navigating Roman superpowers to defend Egypt's sovereignty.
 quote: I will not be led in triumph as anyone's prize.
 ---
 
