@@ -20,7 +20,7 @@ import { buildQuizSharePayload, renderMbtiShareCardPreview } from './share-card.
 
 const FAVICONS = {
   parchment:
-    "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%236b2737'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5ebd6' font-family='serif'>傳</text></svg>",
+    "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%236b2737'/><text x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5ebd6' font-family='serif'>✦</text></svg>",
   gmail:
     "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='12' fill='%23ffffff' stroke='%23dadce0' stroke-width='4'/><path d='M12 20l20 15 20-15v26H12z' fill='%23ea4335'/></svg>",
   outlook:
@@ -919,7 +919,7 @@ function renderParchmentShell(mainHtml) {
       <header class="site-header">
         <div class="header-inner">
           <a href="#/" class="brand-link" data-nav="#/">
-            <span class="brand-crest" aria-hidden="true">傳</span>
+            <span class="brand-crest" aria-hidden="true">✦</span>
             <span class="brand-text">
               <strong>${escapeHtml(t('siteTitle'))}</strong>
               <small>${escapeHtml(t('siteSubtitle'))}</small>
