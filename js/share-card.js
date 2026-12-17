@@ -2,6 +2,7 @@
  * Builds shareable result links, text + image links, and renders an in-page
  * high-resolution PNG preview card without forcing a file download.
  */
+import { SITE_URL } from './config.js';
 
 function loadImageSafe(src) {
   return new Promise((resolve) => {
@@ -34,7 +35,7 @@ function wrapTextLines(ctx, text, maxWidth) {
 }
 
 export function buildQuizSharePayload({
-  lang,
+  translate,
   mbtiResult,
   mbtiDesc,
   primaryMatch,
@@ -42,32 +43,22 @@ export function buildQuizSharePayload({
   const charName = primaryMatch?.story?.meta?.name || '';
   const charTitle = primaryMatch?.story?.meta?.title || '';
   const quote = primaryMatch?.story?.meta?.quote || '';
-  const siteUrl = 'https://melody26613.github.io/legends-of-your-past-life';
+  const charTitlePart = charTitle ? ` — ${charTitle}` : '';
 
-  const text =
-    lang === 'en'
-      ? [
-          `In "Legends of Your Past Life", my soul archetype is ${mbtiResult.type} (${mbtiDesc.title})!`,
-          `Closest Historical Figure: ${charName}${charTitle ? ` — ${charTitle}` : ''}`,
-          quote ? `"${quote}"` : '',
-          `Play now: ${siteUrl}`,
-        ]
-          .filter(Boolean)
-          .join('\n')
-      : [
-          `我在《你的前世傳奇》測出前世原型是 ${mbtiResult.type}（${mbtiDesc.title}）！`,
-          `靈魂最契合的歷史人物：【${charName}${charTitle ? ` — ${charTitle}` : ''}】`,
-          quote ? `「${quote}」` : '',
-          `快來測測你的前世：${siteUrl}`,
-        ]
-          .filter(Boolean)
-          .join('\n');
+  const text = [
+    translate('share.textIntro', { mbti: mbtiResult.type, title: mbtiDesc.title }),
+    translate('share.textMatch', { name: charName, charTitlePart }),
+    quote ? translate('share.quoteWrap', { quote }) : '',
+    translate('share.textCta', { url: SITE_URL }),
+  ]
+    .filter(Boolean)
+    .join('\n');
 
   return { text };
 }
 
 export async function renderMbtiShareCardPreview({
-  lang,
+  translate,
   themeLabel,
   mbtiResult,
   mbtiDesc,
@@ -103,11 +94,7 @@ export async function renderMbtiShareCardPreview({
   ctx.fillStyle = '#6b2737';
   ctx.textAlign = 'center';
   ctx.font = `600 28px ${fontSans}`;
-  ctx.fillText(
-    lang === 'en' ? 'LEGENDS OF YOUR PAST LIFE' : '你的前世傳奇 · LEGENDS OF YOUR PAST LIFE',
-    width / 2,
-    120
-  );
+  ctx.fillText(translate('share.cardHeader'), width / 2, 120);
 
   ctx.fillStyle = '#755b3c';
   ctx.font = `500 24px ${fontSans}`;
@@ -172,7 +159,7 @@ export async function renderMbtiShareCardPreview({
 
   // Quote
   const quoteText = primaryMatch.story.meta.quote
-    ? `「${primaryMatch.story.meta.quote}」`
+    ? translate('share.quoteWrap', { quote: primaryMatch.story.meta.quote })
     : primaryMatch.story.meta.summary || '';
   ctx.fillStyle = '#3f2e1e';
   ctx.font = `italic 28px ${fontSerif}`;
@@ -227,13 +214,7 @@ export async function renderMbtiShareCardPreview({
   ctx.textAlign = 'center';
   ctx.fillStyle = '#755b3c';
   ctx.font = `400 21px ${fontSans}`;
-  ctx.fillText(
-    lang === 'en'
-      ? 'For entertainment & historical curiosity · Inspired by《玫瑰與利劍》'
-      : '趣味歷史測驗・無專業心理背書 ｜ 靈感啟發自《玫瑰與利劍》',
-    width / 2,
-    1274
-  );
+  ctx.fillText(translate('share.cardFooter'), width / 2, 1274);
 
   const dataUrl = canvas.toDataURL('image/png');
   const blob = await new Promise((resolve) => canvas.toBlob(resolve, 'image/png'));

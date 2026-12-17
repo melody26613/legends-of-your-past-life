@@ -1,3 +1,9 @@
+import {
+  GITHUB_REPO_URL,
+  BOOK_URL,
+  DEFAULT_THEME,
+  DEFAULT_SKIN,
+} from './config.js';
 import { initAnalytics, trackEvent, trackPageView } from './analytics.js';
 import { I18n } from './i18n.js';
 import { parseStoryMarkdown, renderStoryParagraphHtml } from './story-parser.js';
@@ -23,17 +29,14 @@ const FAVICONS = {
 
 const SKINS = ['parchment', 'gmail', 'outlook'];
 
-const GITHUB_REPO_URL = 'https://github.com/melody26613/legends-of-your-past-life';
-const BOOK_URL = 'https://www.books.com.tw/products/0010991847';
-
 const state = {
   i18n: null,
   themes: [],
   storyIds: [],
   stories: {}, // id -> parsed story
   questionsData: null,
-  activeTheme: 'female-legends',
-  skin: localStorage.getItem('lpl_skin') || 'parchment',
+  activeTheme: DEFAULT_THEME,
+  skin: localStorage.getItem('lpl_skin') || DEFAULT_SKIN,
   route: { name: 'home', storyId: '' },
   quiz: {
     step: 0,
@@ -51,7 +54,7 @@ const state = {
 };
 
 if (!SKINS.includes(state.skin)) {
-  state.skin = 'parchment';
+  state.skin = DEFAULT_SKIN;
 }
 
 function escapeHtml(str) {
@@ -478,7 +481,7 @@ function renderQuizResultView() {
   const stealth = isStealthSkin();
 
   const sharePayload = buildQuizSharePayload({
-    lang,
+    translate: (key, params) => state.i18n.t(key, params),
     mbtiResult: res,
     mbtiDesc: descObj,
     primaryMatch: matches[0],
@@ -620,7 +623,7 @@ async function generateShareCardPreviewIfNeeded(force = false) {
 
   try {
     const { dataUrl, blob } = await renderMbtiShareCardPreview({
-      lang,
+      translate: (key, params) => state.i18n.t(key, params),
       themeLabel,
       mbtiResult: res,
       mbtiDesc,
@@ -813,7 +816,7 @@ function renderAboutView() {
         <h2>${escapeHtml(t('about.inspirationTitle'))}</h2>
         <p>${escapeHtml(t('about.inspirationText'))}</p>
         <p>
-          <a class="btn btn-primary" href="https://www.books.com.tw/products/0010991847" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn-primary" href="${BOOK_URL}" target="_blank" rel="noopener noreferrer">
             ${escapeHtml(t('about.bookLinkText'))}
           </a>
         </p>
@@ -1254,7 +1257,7 @@ function bindEvents() {
       title: res.type,
     };
     const payload = buildQuizSharePayload({
-      lang,
+      translate: (key, params) => state.i18n.t(key, params),
       mbtiResult: res,
       mbtiDesc,
       primaryMatch,
