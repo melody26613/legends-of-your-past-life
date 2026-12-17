@@ -57,14 +57,15 @@ legends-of-your-past-life/
 │   └── stories-index.json      # 人物目錄清單（新增人物時只需在此註冊 ID）
 │
 ├── stories/
-│   ├── zh/                     # 繁體中文版故事文本（預設）
-│   │   ├── joan-of-arc.md      # 試點 1：聖女貞德
-│   │   ├── cleopatra.md        # 試點 2：埃及豔后克麗奧佩脫拉
-│   │   └── wu-zetian.md        # 試點 3：武則天
-│   └── en/                     # 英文版故事文本（選填，未翻譯時自動退回 zh）
-│       ├── joan-of-arc.md
-│       ├── cleopatra.md
-│       └── wu-zetian.md
+|   └── female/                 # 女性傳奇
+│       ├── zh/                     # 繁體中文版故事文本（預設）
+│       │   ├── joan-of-arc.md      # 試點 1：聖女貞德
+│       │   ├── cleopatra.md        # 試點 2：埃及豔后克麗奧佩脫拉
+│       │   └── wu-zetian.md        # 試點 3：武則天
+│       └── en/                     # 英文版故事文本（選填，未翻譯時自動退回 zh）
+│           ├── joan-of-arc.md
+│           ├── cleopatra.md
+│           └── wu-zetian.md
 │
 └── assets/
     ├── images/                 # 人物頭像與插畫（未提供時自動套用預設 SVG 徽章）
