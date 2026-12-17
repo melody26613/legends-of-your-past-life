@@ -414,6 +414,10 @@ a {
   opacity: 0.85;
 }
 
+.page-header {
+  margin-bottom: 24px;
+}
+
 .disclaimer-banner,
 .notice-banner {
   padding: 0.7rem 0.95rem;
