@@ -357,7 +357,6 @@ function renderHomeView() {
                   `
                 )
                 .join('')}
-              <div class="hero-archive-line" aria-hidden="true"></div>
             </div>`
           : ''
       }

@@ -243,16 +243,6 @@
   transform: rotate(-1deg);
 }
 
-[data-skin="parchment"] .hero-archive-line {
-  position: absolute;
-  left: 32px;
-  top: 48px;
-  bottom: 48px;
-  width: 1px;
-  background: #b58d4c;
-  opacity: 0.55;
-}
-
 [data-skin="parchment"] .btn-primary {
   background: #6b2737;
   color: #fdf7eb;
