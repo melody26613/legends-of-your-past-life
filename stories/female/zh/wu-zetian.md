@@ -7,7 +7,7 @@ era: 624–705｜唐・武周時期
 mbti: INTJ
 secondaryMbti: [ENTJ, INFJ]
 traits: [深謀遠慮, 制度革新, 知人善任]
-avatar: assets/images/wu-zetian.svg
+avatar: assets/images/female/wu-zetian.svg
 mood: imperial
 estimatedMinutes: 8
 summary: 從深宮才人一路走上皇位、中國歷史上唯一被正統史書承認的女皇帝。他破格重用寒門人才，延續並推進了盛唐氣象。

@@ -7,7 +7,7 @@ era: 1925–2013 · Late Cold War, Britain
 mbti: ESTJ
 secondaryMbti: [ENTJ, ISTJ]
 traits: [Conviction Politics, Market Reform, Iron Resolve]
-avatar: assets/images/margaret-thatcher.svg
+avatar: assets/images/female/margaret-thatcher.svg
 mood: heroic
 estimatedMinutes: 7
 summary: A grocer's daughter trained in Oxford chemistry and tax law who became Britain's—and Europe's—first female Prime Minister, transforming global economics and Cold War diplomacy.

@@ -7,7 +7,7 @@ era: 1925–2013｜冷戰後期・英國
 mbti: ESTJ
 secondaryMbti: [ENTJ, ISTJ]
 traits: [原則堅定, 市場改革, 鋼鐵意志]
-avatar: assets/images/margaret-thatcher.svg
+avatar: assets/images/female/margaret-thatcher.svg
 mood: heroic
 estimatedMinutes: 7
 summary: 雜貨店老闆的女兒，牛津大學化學系出身後轉攻法律與政治，成為英國也是西方主要大國第一位女首相。他以徹底的自由市場改革與強硬外交震撼冷戰世界。

@@ -7,7 +7,7 @@ era: 69–30 BCE · Ptolemaic Dynasty, Egypt
 mbti: ENTJ
 secondaryMbti: [ENFJ, ESTP]
 traits: [Polyglot Diplomacy, Strategic Mastery, Sovereign Pride]
-avatar: assets/images/cleopatra.svg
+avatar: assets/images/female/cleopatra.svg
 mood: regal
 estimatedMinutes: 7
 summary: Known famously as the Queen of Egypt (埃及豔后), Cleopatra VII spoke nine languages and mastered Alexandria's scholarship, navigating Roman superpowers to defend Egypt's sovereignty.

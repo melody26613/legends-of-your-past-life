@@ -7,7 +7,7 @@ era: 南北朝（北魏）時期｜中國歷史傳說
 mbti: ESTP
 secondaryMbti: [ISTP, ENFJ]
 traits: [忠孝膽識, 沙場應變, 不慕榮利]
-avatar: assets/images/hua-mulan.svg
+avatar: assets/images/female/hua-mulan.svg
 mood: heroic
 estimatedMinutes: 6
 summary: 〈木蘭詩〉中流傳千古的代父從軍奇女子。他在男兒為主的邊塞沙場馳騁十二年立下赫赫戰功，最終卻謝絕高官厚祿，只求換一匹快馬平安還鄉。

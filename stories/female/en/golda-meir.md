@@ -7,7 +7,7 @@ era: 1898–1978 · Nation-Building & Modern Israel
 mbti: ESFJ
 secondaryMbti: [ESTJ, ENFJ]
 traits: [Pragmatic Unity, Iron Will, Maternal Grit]
-avatar: assets/images/golda-meir.svg
+avatar: assets/images/female/golda-meir.svg
 mood: heroic
 estimatedMinutes: 7
 summary: A Kyiv refugee turned Milwaukee schoolteacher who helped build a nation from barren soil and became Israel's first female Prime Minister—hosting generals and ministers around her apartment kitchen table.

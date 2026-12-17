@@ -7,7 +7,7 @@ era: 1880–1968｜Pioneer of Modern Equality・United States
 mbti: INFP
 secondaryMbti: [INFJ, ENFP]
 traits: [Resilient Empathy, Idealism, Breaking Through Barriers]
-avatar: assets/images/helen-keller.svg
+avatar: assets/images/female/helen-keller.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: After losing both her sight and hearing to an illness in early childhood, she broke through the silence and darkness with the guidance of her teacher, Anne Sullivan. She became the first deafblind person to earn a Bachelor of Arts degree and an advocate for equality.

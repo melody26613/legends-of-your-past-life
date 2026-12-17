@@ -7,7 +7,7 @@ era: 1919–1952｜阿根廷
 mbti: ENFP
 secondaryMbti: [ENFJ, ESFP]
 traits: [熾熱共情, 群眾魅力, 為弱者發聲]
-avatar: assets/images/eva-peron.svg
+avatar: assets/images/female/eva-peron.svg
 mood: heroic
 estimatedMinutes: 6
 summary: 出身貧寒私生女與廣播劇演員，成為阿根廷第一夫人後，憑藉過人的群眾感染力創立基金會、推動婦女投票權，被千萬底層工人深情喚作「艾薇塔」（Evita）。

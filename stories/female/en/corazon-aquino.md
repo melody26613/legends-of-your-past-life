@@ -7,7 +7,7 @@ era: 1933–2009 · People Power Revolution, Philippines
 mbti: ISFP
 secondaryMbti: [INFP, ISFJ]
 traits: [Gentle Fearlessness, Nonviolent Resistance, Democratic Faith]
-avatar: assets/images/corazon-aquino.svg
+avatar: assets/images/female/corazon-aquino.svg
 mood: heroic
 estimatedMinutes: 6
 summary: Calling herself an "ordinary housewife," Cory Aquino stepped into Manila's streets in yellow after her husband's assassination, toppling a dictatorship through peaceful People Power as Asia's first elected female president.

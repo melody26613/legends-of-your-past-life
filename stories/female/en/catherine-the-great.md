@@ -7,7 +7,7 @@ era: 1729–1796 · Romanov Dynasty, Russian Empire
 mbti: ENTP
 secondaryMbti: [ENTJ, INTJ]
 traits: [Enlightenment Wit, Bold Seizure of Power, Cultural Patronage]
-avatar: assets/images/catherine-the-great.svg
+avatar: assets/images/female/catherine-the-great.svg
 mood: imperial
 estimatedMinutes: 7
 summary: Born a minor German princess, she mastered Russian and Enlightenment philosophy, seized the throne in a bloodless coup, and ushered Russia into a cultural and geopolitical golden age.

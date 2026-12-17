@@ -7,7 +7,7 @@ era: 1933–2009｜人民力量革命・菲律賓
 mbti: ISFP
 secondaryMbti: [INFP, ISFJ]
 traits: [柔韌無畏, 非暴力抗爭, 民主信念]
-avatar: assets/images/corazon-aquino.svg
+avatar: assets/images/female/corazon-aquino.svg
 mood: heroic
 estimatedMinutes: 6
 summary: 原本自認只是「平凡家庭主婦」的他，在丈夫遭暗殺後穿著象徵希望的黃色洋裝走上街頭，以和平的「人民力量革命」推翻獨裁政權，成為亞洲第一位民選女性國家元首。

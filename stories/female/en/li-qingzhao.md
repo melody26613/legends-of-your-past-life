@@ -7,7 +7,7 @@ era: 1084–c.1155 · Northern & Southern Song, China
 mbti: INFP
 secondaryMbti: [INFJ, ENFP]
 traits: [Unmatched Literary Voice, Fierce Honesty, Dignity in Exile]
-avatar: assets/images/li-qingzhao.svg
+avatar: assets/images/female/li-qingzhao.svg
 mood: imperial
 estimatedMinutes: 7
 summary: Renowned as China's greatest female poet, Li Qingzhao survived the fall of the Northern Song, rescued her family's epigraphic scholarship, and defied convention in court and verse alike.

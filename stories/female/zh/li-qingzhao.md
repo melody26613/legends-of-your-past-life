@@ -7,7 +7,7 @@ era: 1084–約1155｜兩宋之交・中國
 mbti: INFP
 secondaryMbti: [INFJ, ENFP]
 traits: [才情絕代, 忠於真情, 亂世傲骨]
-avatar: assets/images/li-qingzhao.svg
+avatar: assets/images/female/li-qingzhao.svg
 mood: imperial
 estimatedMinutes: 7
 summary: 生於北宋書香門第、歷經靖康之變南渡流離的宋代女詞人。他與丈夫趙明誠共編《金石錄》，更以「至今思項羽，不肯過江東」寫下超越性別的家國豪情，被譽為「千古第一才女」。

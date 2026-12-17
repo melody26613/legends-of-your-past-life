@@ -7,7 +7,7 @@ era: 1910–1997 · Calcutta, India
 mbti: ISFJ
 secondaryMbti: [INFJ, ESFJ]
 traits: [Selfless Vigil, Quiet Devotion, Compassion in Action]
-avatar: assets/images/mother-teresa.svg
+avatar: assets/images/female/mother-teresa.svg
 mood: default
 estimatedMinutes: 6
 summary: Leaving behind a secure convent school principalship, Mother Teresa stepped into Calcutta's poorest alleys to care for the dying and abandoned—founding the Missionaries of Charity and winning the Nobel Peace Prize.

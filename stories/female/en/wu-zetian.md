@@ -7,7 +7,7 @@ era: 624–705 · Tang & Wu Zhou Dynasties, China
 mbti: INTJ
 secondaryMbti: [ENTJ, INFJ]
 traits: [Long-Range Strategy, Institutional Reform, Judge of Talent]
-avatar: assets/images/wu-zetian.svg
+avatar: assets/images/female/wu-zetian.svg
 mood: imperial
 estimatedMinutes: 8
 summary: Rising from a low-ranking palace lady to become the only woman in Chinese history to rule as emperor in her own right, reshaping meritocratic governance for centuries.

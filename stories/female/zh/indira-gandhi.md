@@ -7,7 +7,7 @@ era: 1917–1984｜獨立後現代化時期・印度
 mbti: ISTP
 secondaryMbti: [INTJ, ENTJ]
 traits: [冷靜果決, 獨立自主, 強權博弈]
-avatar: assets/images/indira-gandhi.svg
+avatar: assets/images/female/indira-gandhi.svg
 mood: imperial
 estimatedMinutes: 7
 summary: 印度首位女性總理，出身政治世家卻在被元老低估為「乖順木偶」時反手破局。他推動農業「綠色革命」讓印度擺脫飢荒，也在戰爭與政治風暴中留下功過交織的傳奇。

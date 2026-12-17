@@ -7,7 +7,7 @@ era: 1867–1934｜科學革命時代・波蘭／法國
 mbti: INTP
 secondaryMbti: [INTJ, INFJ]
 traits: [純粹求真, 孤勇實驗, 無私開源]
-avatar: assets/images/marie-curie.svg
+avatar: assets/images/female/marie-curie.svg
 mood: default
 estimatedMinutes: 7
 summary: 在禁止女性上大學的家鄉波蘭秘密求學，赴巴黎索邦大學克難完成學業，與丈夫皮耶共同發現釙與鐳。他是歷史上第一位兩度獲得諾貝爾獎（且跨物理與化學兩領域）的科學家。

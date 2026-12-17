@@ -7,7 +7,7 @@ era: 1820–1910 · Victorian Era, Britain
 mbti: INFJ
 secondaryMbti: [INTJ, ISFJ]
 traits: [Fierce Compassion, Statistical Rigor, Medical Reform]
-avatar: assets/images/florence-nightingale.svg
+avatar: assets/images/female/florence-nightingale.svg
 mood: default
 estimatedMinutes: 7
 summary: Born into aristocratic wealth, Florence Nightingale defied social conventions to transform nursing into a respected science—using statistics and sanitation to save countless lives.

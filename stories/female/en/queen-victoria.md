@@ -7,7 +7,7 @@ era: 1819–1901 · Victorian Era, British Empire
 mbti: ISTJ
 secondaryMbti: [ISFJ, ESTJ]
 traits: [Steadfast Duty, Constitutional Poise, Industrial Age]
-avatar: assets/images/queen-victoria.svg
+avatar: assets/images/female/queen-victoria.svg
 mood: regal
 estimatedMinutes: 7
 summary: Crowned at eighteen and reigning for sixty-three years, Victoria embodied discipline, constitutional restraint, and family duty—defining the Industrial Revolution's defining century.

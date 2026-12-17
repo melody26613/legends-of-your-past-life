@@ -7,7 +7,7 @@ era: 69–30 BCE｜托勒密王朝・埃及
 mbti: ENTJ
 secondaryMbti: [ENFJ, ESTP]
 traits: [多語外交, 戰略博弈, 帝國尊嚴]
-avatar: assets/images/cleopatra.svg
+avatar: assets/images/female/cleopatra.svg
 mood: regal
 estimatedMinutes: 7
 summary: 世稱「埃及豔后」的托勒密女王克麗奧佩脫拉七世，精通九種語言、博覽亞歷山大圖書館典籍。他以智慧與膽識周旋於羅馬強權之間，誓言守住埃及最後的獨立與榮光。

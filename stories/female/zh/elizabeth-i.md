@@ -7,7 +7,7 @@ era: 1533–1603｜都鐸王朝・英格蘭
 mbti: INTJ
 secondaryMbti: [ENTJ, INTP]
 traits: [審慎權衡, 海洋格局, 獨立王權]
-avatar: assets/images/elizabeth-i.svg
+avatar: assets/images/female/elizabeth-i.svg
 mood: regal
 estimatedMinutes: 8
 summary: 歷經囚禁與宗教動盪登上王位的都鐸女王。他終身未婚，卻以極高超的外交平衡術與文化包容力，開創了莎士比亞與海上黃金時代。

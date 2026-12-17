@@ -7,7 +7,7 @@ era: 1729–1796｜羅曼諾夫王朝・俄羅斯帝國
 mbti: ENTP
 secondaryMbti: [ENTJ, INTJ]
 traits: [啟蒙思辨, 破局魄力, 文化興邦]
-avatar: assets/images/catherine-the-great.svg
+avatar: assets/images/female/catherine-the-great.svg
 mood: imperial
 estimatedMinutes: 7
 summary: 原為德意志小邦公爵之女的他，嫁入俄羅斯後通讀俄語與法蘭西啟蒙哲學，最終發動政變登基，帶領俄羅斯步入文化、法制與國力的「黃金時代」。

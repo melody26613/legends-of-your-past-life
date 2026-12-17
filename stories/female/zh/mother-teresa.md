@@ -7,7 +7,7 @@ era: 1910–1997｜加爾各答・印度
 mbti: ISFJ
 secondaryMbti: [INFJ, ESFJ]
 traits: [無私守望, 微小大愛, 堅毅奉獻]
-avatar: assets/images/mother-teresa.svg
+avatar: assets/images/female/mother-teresa.svg
 mood: default
 estimatedMinutes: 6
 summary: 放棄安穩教會學校校長職務，走進印度加爾各答最貧困的角落照顧垂死病患與孤兒。他創辦仁愛傳教修女會並獲得諾貝爾和平獎，喚醒世界對「被遺忘者」的關注。

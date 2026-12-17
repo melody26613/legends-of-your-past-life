@@ -7,7 +7,7 @@ era: 1412–1431 · Hundred Years' War, France
 mbti: ENFJ
 secondaryMbti: [INFJ, ENFP]
 traits: [Unwavering Faith, Rallying Courage, Fearless Action]
-avatar: assets/images/joan-of-arc.svg
+avatar: assets/images/female/joan-of-arc.svg
 mood: heroic
 estimatedMinutes: 7
 summary: A seventeen-year-old peasant girl who lifted the siege of Orléans, reigniting French morale and turning the tide of the Hundred Years' War.

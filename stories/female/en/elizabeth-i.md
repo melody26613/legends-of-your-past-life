@@ -7,7 +7,7 @@ era: 1533–1603 · Tudor Dynasty, England
 mbti: INTJ
 secondaryMbti: [ENTJ, INTP]
 traits: [Measured Strategy, Maritime Vision, Sovereign Independence]
-avatar: assets/images/elizabeth-i.svg
+avatar: assets/images/female/elizabeth-i.svg
 mood: regal
 estimatedMinutes: 8
 summary: Once imprisoned in the Tower of London, Elizabeth I ascended to reign for 45 years—uniting a divided kingdom through religious moderation, shrewd diplomacy, and maritime triumph.

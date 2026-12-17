@@ -7,7 +7,7 @@ era: 1917–1984 · Post-Independence India
 mbti: ISTP
 secondaryMbti: [INTJ, ENTJ]
 traits: [Cool Under Fire, Fierce Autonomy, Crisis Tactician]
-avatar: assets/images/indira-gandhi.svg
+avatar: assets/images/female/indira-gandhi.svg
 mood: imperial
 estimatedMinutes: 7
 summary: Dismissed at first by party elders as a "dumb doll," India's first female Prime Minister outmaneuvered rivals, championed the Green Revolution to end famine, and shaped South Asia's modern map.

@@ -7,7 +7,7 @@ era: 青銅時代末期｜古希臘・特洛伊傳說
 mbti: ESFP
 secondaryMbti: [ENFP, ISFP]
 traits: [絕世風華, 命運漩渦, 自我抉擇]
-avatar: assets/images/helen-of-troy.svg
+avatar: assets/images/female/helen-of-troy.svg
 mood: regal
 estimatedMinutes: 6
 summary: 斯巴達王后海倫，在神話與史詩中被稱為導致特洛伊十年戰爭的女人。然而在詩人的歌詠背後，他究竟是戰利品，還是試圖主宰自己命運的見證者？

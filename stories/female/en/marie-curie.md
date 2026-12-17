@@ -7,7 +7,7 @@ era: 1867–1934 · Scientific Revolution, Poland & France
 mbti: INTP
 secondaryMbti: [INTJ, INFJ]
 traits: [Pure Inquiry, Fearless Experimentation, Open Science]
-avatar: assets/images/marie-curie.svg
+avatar: assets/images/female/marie-curie.svg
 mood: default
 estimatedMinutes: 7
 summary: Educated secretly at Warsaw's "Flying University" when women were barred from higher education, Marie Curie moved to Paris, discovered polonium and radium, and became the first person—and only woman—to win two Nobel Prizes across physics and chemistry.

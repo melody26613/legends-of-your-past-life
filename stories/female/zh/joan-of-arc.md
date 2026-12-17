@@ -7,7 +7,7 @@ era: 1412–1431｜百年戰爭・法國
 mbti: ENFJ
 secondaryMbti: [INFJ, ENFP]
 traits: [堅定信念, 行動感召, 無畏前行]
-avatar: assets/images/joan-of-arc.svg
+avatar: assets/images/female/joan-of-arc.svg
 mood: heroic
 estimatedMinutes: 7
 summary: 十七歲率軍解圍奧爾良的農家少女，以純粹信念點燃法蘭西將士的勇氣，在百年戰爭的絕境中扭轉國運。

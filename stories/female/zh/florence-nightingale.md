@@ -7,7 +7,7 @@ era: 1820–1910｜維多利亞時代・英國
 mbti: INFJ
 secondaryMbti: [INTJ, ISFJ]
 traits: [悲憫仁心, 統計實證, 醫療革新]
-avatar: assets/images/florence-nightingale.svg
+avatar: assets/images/female/florence-nightingale.svg
 mood: default
 estimatedMinutes: 7
 summary: 出身富裕上流家庭，卻毅然投身當時備受輕視的護理工作。他不僅在克里米亞戰場提燈巡視傷兵，更用統計圖表徹底改革了現代醫院衛生與護理專業。

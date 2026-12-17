@@ -7,7 +7,7 @@ era: Late Bronze Age · Greece & Troy Legend
 mbti: ESFP
 secondaryMbti: [ENFP, ISFP]
 traits: [Radiant Allure, Eye of the Storm, Self-Determination]
-avatar: assets/images/helen-of-troy.svg
+avatar: assets/images/female/helen-of-troy.svg
 mood: regal
 estimatedMinutes: 6
 summary: Queen of Sparta remembered as the catalyst of the Trojan War. Beneath epic verses of beauty and blame, who was Helen—a prize of kings, or a witness striving to claim her own voice?

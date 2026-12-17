@@ -7,7 +7,7 @@ era: 1880–1968｜現代平權先驅・美國
 mbti: INFP
 secondaryMbti: [INFJ, ENFP]
 traits: [堅韌同理, 理想主義, 破繭前行]
-avatar: assets/images/helen-keller.svg
+avatar: assets/images/female/helen-keller.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: 幼年因病同時失去視力與聽力，卻在蘇利文老師引導下突破寂靜與黑暗，成為首位取得文學學士學位的盲聾者與平權倡議家。

@@ -7,7 +7,7 @@ era: 1919–1952 · Argentina
 mbti: ENFP
 secondaryMbti: [ENFJ, ESFP]
 traits: [Fierce Empathy, Voice of the People, Charismatic Passion]
-avatar: assets/images/eva-peron.svg
+avatar: assets/images/female/eva-peron.svg
 mood: heroic
 estimatedMinutes: 6
 summary: Born in rural poverty and rising from radio actress to First Lady of Argentina, "Evita" championed labor welfare and won women's suffrage before passing away at thirty-three.

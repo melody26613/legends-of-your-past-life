@@ -7,7 +7,7 @@ era: 1819–1901｜維多利亞時代・大英帝國
 mbti: ISTJ
 secondaryMbti: [ISFJ, ESTJ]
 traits: [恪守職責, 憲政分寸, 工業時代]
-avatar: assets/images/queen-victoria.svg
+avatar: assets/images/female/queen-victoria.svg
 mood: regal
 estimatedMinutes: 7
 summary: 十八歲登基、在位長達六十三年的英國女王。他以自律、家庭倫理與對君主立憲分寸的把握，見證並定義了工業革命與「日不落帝國」的輝煌世紀。

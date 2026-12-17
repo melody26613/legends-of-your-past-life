@@ -7,7 +7,7 @@ era: 1898–1978｜建國與中東風雲・以色列
 mbti: ESFJ
 secondaryMbti: [ESTJ, ENFJ]
 traits: [務實凝聚, 鋼鐵意志, 家國擔當]
-avatar: assets/images/golda-meir.svg
+avatar: assets/images/female/golda-meir.svg
 mood: heroic
 estimatedMinutes: 7
 summary: 幼年躲避沙俄迫害移民美國、中年移居貧瘠土地參與建國，並成為以色列史上第一位女性總理。他常在自家廚房端著咖啡召集幕僚討論國事，在戰火與危機中扛起國家存亡。

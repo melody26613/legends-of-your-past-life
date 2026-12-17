@@ -7,7 +7,7 @@ era: Northern Wei Period (4th–6th Century) · Chinese Legend
 mbti: ESTP
 secondaryMbti: [ISTP, ENFJ]
 traits: [Filial Courage, Battlefield Agility, Humble Detachment]
-avatar: assets/images/hua-mulan.svg
+avatar: assets/images/female/hua-mulan.svg
 mood: heroic
 estimatedMinutes: 6
 summary: Immortalized in the "Ballad of Mulan," a daughter disguised herself as a soldier to take her aging father's place at war—serving twelve years with valor before refusing high office to ride home.
