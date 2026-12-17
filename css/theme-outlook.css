@@ -230,6 +230,38 @@
 }
 
 /* Re-skin inner components for Outlook */
+/* Stealth Typography: Keep all headings the same size as normal text */
+[data-skin="outlook"] h1,
+[data-skin="outlook"] h2,
+[data-skin="outlook"] h3,
+[data-skin="outlook"] h4,
+[data-skin="outlook"] .hero-title,
+[data-skin="outlook"] .section-head h2,
+[data-skin="outlook"] .legend-name,
+[data-skin="outlook"] .quiz-header h1,
+[data-skin="outlook"] .page-header h1,
+[data-skin="outlook"] .about-container h1,
+[data-skin="outlook"] .quiz-prompt,
+[data-skin="outlook"] .result-mbti-badge,
+[data-skin="outlook"] .result-archetype-title,
+[data-skin="outlook"] .matched-section h2,
+[data-skin="outlook"] .matched-info h3,
+[data-skin="outlook"] .scene-title,
+[data-skin="outlook"] .history-echo-box h3,
+[data-skin="outlook"] .about-card h2,
+[data-skin="outlook"] .mail-subject {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+
+/* Optional: Keep hero-desc and story prose slightly tighter/normal */
+[data-skin="outlook"] .hero-desc,
+[data-skin="outlook"] .scene-prose p,
+[data-skin="outlook"] .btn-main-text {
+  font-size: 0.95rem;
+}
 [data-skin="outlook"] .hero-panel,
 [data-skin="outlook"] .legend-card,
 [data-skin="outlook"] .quiz-card,

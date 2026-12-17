@@ -217,6 +217,39 @@
 }
 
 /* Re-skin shared UI inside Gmail */
+/* Stealth Typography: Keep all headings the same size as normal text */
+[data-skin="gmail"] h1,
+[data-skin="gmail"] h2,
+[data-skin="gmail"] h3,
+[data-skin="gmail"] h4,
+[data-skin="gmail"] .hero-title,
+[data-skin="gmail"] .section-head h2,
+[data-skin="gmail"] .legend-name,
+[data-skin="gmail"] .quiz-header h1,
+[data-skin="gmail"] .page-header h1,
+[data-skin="gmail"] .about-container h1,
+[data-skin="gmail"] .quiz-prompt,
+[data-skin="gmail"] .result-mbti-badge,
+[data-skin="gmail"] .result-archetype-title,
+[data-skin="gmail"] .matched-section h2,
+[data-skin="gmail"] .matched-info h3,
+[data-skin="gmail"] .scene-title,
+[data-skin="gmail"] .history-echo-box h3,
+[data-skin="gmail"] .about-card h2,
+[data-skin="gmail"] .mail-subject {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: normal;
+}
+
+/* Optional: Keep hero-desc and story prose slightly tighter/normal */
+[data-skin="gmail"] .hero-desc,
+[data-skin="gmail"] .scene-prose p,
+[data-skin="gmail"] .btn-main-text {
+  font-size: 0.95rem;
+}
+
 [data-skin="gmail"] .hero-panel,
 [data-skin="gmail"] .legend-card,
 [data-skin="gmail"] .quiz-card,
