@@ -111,7 +111,8 @@
       "disclaimerTitle": "測驗與史實說明",
       "disclaimerText": "網站中的 12 題心理測驗僅供趣味與角色帶入之用，不具任何心理師或心理專業背書。故事以真實歷史事件為架構，部分角色心理獨白與分歧結局（「如果線」）為戲劇化互動敘事創作。",
       "contributeTitle": "開放協作",
-      "contributeText": "本專案採純靜態免建置架構，故事皆以 Markdown 檔案存放於 GitHub 儲存庫中，歡迎喜愛歷史與寫作的朋友一起新增人物或補充不同語言版本。"
+      "contributeText": "本專案採純靜態免建置架構，故事皆以 Markdown 檔案存放於 GitHub 儲存庫中，歡迎喜愛歷史與寫作的朋友一起新增人物或補充不同語言版本。",
+      "githubLinkText": "前往 GitHub 儲存庫查看原始碼 ↗"
     },
     "stealth": {
       "searchPlaceholder": "在郵件中搜尋（專案 / 人物 / 報告）",
@@ -134,6 +135,7 @@
     "footer": {
       "inspiredBy": "靈感啟發自《玫瑰與利劍》",
       "bookLink": "書籍介紹",
+      "githubLink": "GitHub",
       "disclaimerShort": "趣味測驗僅供娛樂・無專業心理背書"
     }
   },
@@ -249,7 +251,8 @@
       "disclaimerTitle": "Quiz & Historical Accuracy Note",
       "disclaimerText": "The 12-question MBTI-style quiz is purely for entertainment and storytelling immersion, not backed by psychological professionals. While each story is grounded in real historical milestones, inner monologues and alternate 'What-If' endings are creative dramatizations.",
       "contributeTitle": "Open Collaboration",
-      "contributeText": "Built as a zero-build static web app. Stories live as clean Markdown files in the GitHub repository so writers and history enthusiasts can easily contribute new figures or translations."
+      "contributeText": "Built as a zero-build static web app. Stories live as clean Markdown files in the GitHub repository so writers and history enthusiasts can easily contribute new figures or translations.",
+      "githubLinkText": "View Source Code on GitHub ↗"
     },
     "stealth": {
       "searchPlaceholder": "Search in mail (project / research / memo)",
@@ -272,6 +275,7 @@
     "footer": {
       "inspiredBy": "Inspired by《玫瑰與利劍》",
       "bookLink": "Book Info",
+      "githubLink": "GitHub",
       "disclaimerShort": "Entertainment quiz only · Not clinical advice"
     }
   }

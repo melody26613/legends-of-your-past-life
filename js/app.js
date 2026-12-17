@@ -22,6 +22,9 @@ const FAVICONS = {
 
 const SKINS = ['parchment', 'gmail', 'outlook'];
 
+const GITHUB_REPO_URL = 'https://github.com/melody26613/legends-of-your-past-life';
+const BOOK_URL = 'https://www.books.com.tw/products/0010991847';
+
 const state = {
   i18n: null,
   themes: [],
@@ -822,6 +825,11 @@ function renderAboutView() {
       <div class="about-card">
         <h2>${escapeHtml(t('about.contributeTitle'))}</h2>
         <p>${escapeHtml(t('about.contributeText'))}</p>
+        <p>
+          <a class="btn btn-secondary" href="${GITHUB_REPO_URL}" target="_blank" rel="noopener noreferrer">
+            ${escapeHtml(t('about.githubLinkText'))}
+          </a>
+        </p>
       </div>
     </section>
   `;
@@ -907,7 +915,8 @@ function renderParchmentShell(mainHtml) {
       <footer class="site-footer">
         <p>
           ${escapeHtml(t('footer.inspiredBy'))} ·
-          <a href="https://www.books.com.tw/products/0010991847" target="_blank" rel="noopener noreferrer">${escapeHtml(t('footer.bookLink'))}</a>
+          <a href="${BOOK_URL}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('footer.bookLink'))}</a>
+          · <a href="${GITHUB_REPO_URL}" target="_blank" rel="noopener noreferrer">${escapeHtml(t('footer.githubLink'))}</a>
           · ${escapeHtml(t('footer.disclaimerShort'))}
         </p>
       </footer>
