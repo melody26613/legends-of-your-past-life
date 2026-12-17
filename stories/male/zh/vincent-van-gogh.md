@@ -7,7 +7,7 @@ era: 1853–1890｜荷蘭後印象派畫家
 mbti: INFP
 secondaryMbti: [ISFP, INFJ]
 traits: [赤誠感知, 燃燒熱情, 孤獨靈魂]
-avatar: assets/images/vincent-van-gogh.svg
+avatar: assets/images/male/vincent-van-gogh.svg
 mood: poignant
 estimatedMinutes: 7
 summary: 一生只賣出極少畫作、長期受困於貧窮與精神風暴的荷蘭畫家，卻用最熾熱的筆觸與色彩描繪星空、向日葵與人間溫情，燃燒自己照亮了後世的藝術史。

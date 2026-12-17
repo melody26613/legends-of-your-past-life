@@ -7,7 +7,7 @@ era: 356–323 BCE｜King of Macedon・Conqueror Across Europe, Asia, and Africa
 mbti: ESTP
 secondaryMbti: [ENTJ, ENTP]
 traits: [Fearless Action, Boundless Ambition, Breaking Through Crises]
-avatar: assets/images/alexander-the-great.svg
+avatar: assets/images/male/alexander-the-great.svg
 mood: epic
 estimatedMinutes: 7
 summary: Inheriting the Macedonian throne at age twenty after studying under Aristotle, he led his army across Persia to the Indus River in a single decade—chasing the mythical edge of the world without ever losing a major battle.

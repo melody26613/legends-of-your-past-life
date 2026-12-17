@@ -7,7 +7,7 @@ era: 1584–1645｜日本江戶時代劍豪・兵法家與藝術家
 mbti: ISTP
 secondaryMbti: [INTJ, ISFP]
 traits: [冷靜實戰, 極致觀察, 獨行求道]
-avatar: assets/images/miyamoto-musashi.svg
+avatar: assets/images/male/miyamoto-musashi.svg
 mood: poignant
 estimatedMinutes: 7
 summary: 歷經六十餘次決鬥未嘗敗績的孤高劍豪，在刀光劍影與巖流島的心理博弈中淬鍊出「二天一流」，最終隱居靈巖洞寫下傳世兵法書《五輪書》。

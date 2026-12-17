@@ -7,7 +7,7 @@ era: 100–44 BCE｜Dictator of the Roman Republic・Master Strategist
 mbti: ENTJ
 secondaryMbti: [ESTP, INTJ]
 traits: [Decisive Strategy, Boundless Ambition, Command of the Board]
-avatar: assets/images/julius-caesar.svg
+avatar: assets/images/male/julius-caesar.svg
 mood: epic
 estimatedMinutes: 7
 summary: Through extraordinary strategic vision and decisive action, he conquered Gaul, defied the Senate by crossing the Rubicon, reshaped the destiny of Rome, and met a tragic betrayal at the very height of power.

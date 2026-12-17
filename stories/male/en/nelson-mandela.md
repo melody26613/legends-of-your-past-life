@@ -6,7 +6,7 @@ era: 1918–2013｜First Black President of South Africa・Nobel Peace Prize Lau
 mbti: ENFJ
 secondaryMbti: \[INFJ, ESFJ\]
 traits: \[Forgiving Grace, Inspiring Leadership, Steadfast Reconciliation\]
-avatar: assets/images/nelson-mandela.svg
+avatar: assets/images/male/nelson-mandela.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: Imprisoned for twenty-seven years in Robben Island's limestone quarry, he refused to let hatred consume his soul. Emerging as South Africa's first Black president, he used forgiveness and reconciliation to avert a catastrophic race war.

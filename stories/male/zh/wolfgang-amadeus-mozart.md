@@ -7,7 +7,7 @@ era: 1756–1791｜奧地利古典樂派作曲家・音樂奇才
 mbti: ENFP
 secondaryMbti: [ESFP, INFP]
 traits: [天賦異稟, 渴望自由, 熱情奔放]
-avatar: assets/images/wolfgang-amadeus-mozart.svg
+avatar: assets/images/male/wolfgang-amadeus-mozart.svg
 mood: playful
 estimatedMinutes: 7
 summary: 厭惡僵化宮廷束縛的音樂天才，毅然與薩爾斯堡大主教決裂成為維也納自由音樂家，在掌聲、負債與神秘委託的《安魂曲》之間，譜寫出超越時空的不朽樂章。

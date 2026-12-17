@@ -7,7 +7,7 @@ era: 602–664｜唐代高僧・佛經翻譯家與絲路旅行家
 mbti: ISFJ
 secondaryMbti: [INFJ, ISTJ]
 traits: [堅韌不拔, 謙遜謹慎, 忠於使命]
-avatar: assets/images/xuanzang.svg
+avatar: assets/images/male/xuanzang.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: 為了釐清佛經翻譯上的種種矛盾，他毅然違背朝廷禁令「偷渡」出關，獨自橫越八百里絕命沙漠，歷時十七年西行取經，最終拒絕帝王拉攏，用餘生譯出超過一千三百卷佛經。

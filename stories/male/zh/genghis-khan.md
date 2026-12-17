@@ -7,7 +7,7 @@ era: 1162–1227｜蒙古帝國奠基者・歐亞大陸的秩序重塑者
 mbti: ESTJ
 secondaryMbti: [ENTJ, ISTJ]
 traits: [嚴密法典, 鐵血紀律, 務實統帥]
-avatar: assets/images/genghis-khan.svg
+avatar: assets/images/male/genghis-khan.svg
 mood: epic
 estimatedMinutes: 7
 summary: 幼年遭部族遺棄、歷經背叛與困苦的鐵木真，憑藉嚴明的法典、十進制軍制與唯才是舉的務實精神，統一蒙古草原並建立橫跨歐亞的龐大帝國。

@@ -7,7 +7,7 @@ era: 1809–1865｜16th President of the United States・Leader of the Civil War
 mbti: ESFJ
 secondaryMbti: [ENFJ, INFJ]
 traits: [Inclusive Mediator, Moral Resolve, Guardian of Unity]
-avatar: assets/images/abraham-lincoln.svg
+avatar: assets/images/male/abraham-lincoln.svg
 mood: poignant
 estimatedMinutes: 7
 summary: In America's darkest hour of impending division, he used deep empathy, humor, and quiet endurance to unite a "team of rivals," issue the Emancipation Proclamation, and preserve a nation dedicated to freedom and union.

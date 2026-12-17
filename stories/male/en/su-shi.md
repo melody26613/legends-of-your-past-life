@@ -7,7 +7,7 @@ era: 1037–1101｜Northern Song Writer・Painter and Philosopher of Joy
 mbti: ISFP
 secondaryMbti: [ENFP, INFP]
 traits: [Luminous Aesthetics, Living in the Moment, Gentle Spine]
-avatar: assets/images/su-shi.svg
+avatar: assets/images/male/su-shi.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: Surviving the deadly Crow Terrace Poetry Trial and repeated exiles to Huangzhou, Huizhou, and remote Hainan Island, he turned hardship into immortal poetry, invented Dongpo pork, and embodied China's gentlest, most resilient spirit.

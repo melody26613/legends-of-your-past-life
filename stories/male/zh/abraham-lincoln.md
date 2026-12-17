@@ -7,7 +7,7 @@ era: 1809–1865｜美國第 16 任總統・南北戰爭領袖
 mbti: ESFJ
 secondaryMbti: [ENFJ, INFJ]
 traits: [包容協調, 道德堅定, 維繫團結]
-avatar: assets/images/abraham-lincoln.svg
+avatar: assets/images/male/abraham-lincoln.svg
 mood: poignant
 estimatedMinutes: 7
 summary: 在美國即將分裂為二的至暗時刻，他憑藉極致的同理心、幽默與堅韌，調和「敵對內閣」的衝突，簽署《解放黑奴宣言》，並用畢生力量守護了一個自由而統一的國家。

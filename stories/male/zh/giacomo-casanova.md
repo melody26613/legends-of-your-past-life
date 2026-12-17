@@ -7,7 +7,7 @@ era: 1725–1798｜威尼斯作家・冒險家與傳奇越獄者
 mbti: ESFP
 secondaryMbti: [ENTP, ENFP]
 traits: [即興魅力, 狂放自由, 機智破局]
-avatar: assets/images/giacomo-casanova.svg
+avatar: assets/images/male/giacomo-casanova.svg
 mood: playful
 estimatedMinutes: 7
 summary: 十八世紀歐洲最著名的冒險家與作家，憑藉過人魅力穿梭於貴族賭桌與情場，更成為史上唯一從威尼斯「鉛屋」監獄成功越獄的傳奇人物。

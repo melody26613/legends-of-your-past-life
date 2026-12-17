@@ -7,7 +7,7 @@ era: 1037–1101｜北宋文學家・書畫家與曠達生活家
 mbti: ISFP
 secondaryMbti: [ENFP, INFP]
 traits: [曠達審美, 隨遇而安, 溫柔風骨]
-avatar: assets/images/su-shi.svg
+avatar: assets/images/male/su-shi.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: 歷經「烏台詩案」的生死劫難，一生不斷被貶謫至黃州、惠州與天涯海角的儋州，他卻在最苦的泥濘裡寫出千古絕唱、發明東坡肉，活出了中國文化裡最溫柔而堅韌的曠達靈魂。

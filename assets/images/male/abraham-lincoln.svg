@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-lincoln" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#8c9188" />
+      <stop offset="100%" stop-color="#363833" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="256" height="256" fill="url(#bg-lincoln)" />
+
+  
+  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#262626" />
+  
+  <polygon points="104,174 152,174 128,216" fill="#f0f0ed" />
+  
+  <polygon points="116,184 128,190 116,196" fill="#1c1c1c" />
+  <polygon points="140,184 128,190 140,196" fill="#1c1c1c" />
+  <circle cx="128" cy="190" r="3" fill="#1c1c1c" />
+  
+  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
+  
+  <ellipse cx="128" cy="118" rx="31" ry="39" fill="#f4dfcc" />
+  
+  <path d="M97,118 C97,146 112,158 128,158 C144,158 159,146 159,118 L153,118 C153,140 140,148 128,148 C116,148 103,140 103,118 Z" fill="#30241d" />
+  
+  <rect x="98" y="34" width="60" height="54" rx="3" fill="#1f1f1f" />
+  
+  <rect x="98" y="76" width="60" height="10" fill="#3d3d3d" />
+  
+  <rect x="82" y="84" width="92" height="8" rx="4" fill="#1f1f1f" />
+  
+  <path d="M108,113 Q115,109 121,113" fill="none" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
+  <path d="M135,113 Q142,109 148,113" fill="none" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
+  
+  <path d="M120,134 Q128,137 136,134" fill="none" stroke="#7d4a44" stroke-width="2.6" stroke-linecap="round" />
+</svg>

@@ -7,7 +7,7 @@ era: 602–664｜Tang Dynasty Monk・Translator and Silk Road Traveler
 mbti: ISFJ
 secondaryMbti: [INFJ, ISTJ]
 traits: [Steadfast Endurance, Humble Diligence, Devoted Mission]
-avatar: assets/images/xuanzang.svg
+avatar: assets/images/male/xuanzang.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: Defying an imperial travel ban to resolve contradictions in Buddhist scriptures, he crossed the deadly Gobi desert alone on a seventeen-year pilgrimage to India—refusing high political office afterward to spend his final years translating over 1,300 scrolls.

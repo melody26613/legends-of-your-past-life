@@ -6,7 +6,7 @@ era: 259–210 BCE｜First Emperor of China・Founder of the Qin Dynasty
 mbti: ENTJ
 secondaryMbti: \[ESTJ, INTJ\]
 traits: \[Unrivaled Ambition, Iron Unification, Architect of Order\]
-avatar: assets/images/qin-shi-huang.svg
+avatar: assets/images/male/qin-shi-huang.svg
 mood: epic
 estimatedMinutes: 7
 summary: Once a scorned royal hostage in his youth, he forged Legalist iron rule and sweeping strategy into a decade-long conquest of six warring states—standardizing script, currency, and measures to launch two millennia of imperial unity.

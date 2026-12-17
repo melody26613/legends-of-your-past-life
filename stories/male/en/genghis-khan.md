@@ -7,7 +7,7 @@ era: 1162–1227｜Founder of the Mongol Empire・Reshaper of Eurasian Order
 mbti: ESTJ
 secondaryMbti: [ENTJ, ISTJ]
 traits: [Strict Law, Iron Discipline, Pragmatic Commander]
-avatar: assets/images/genghis-khan.svg
+avatar: assets/images/male/genghis-khan.svg
 mood: epic
 estimatedMinutes: 7
 summary: Abandoned on the steppe as a boy and forged by betrayal and hardship, Temüjin used strict law, a decimal military system, and pragmatic meritocracy to unite the Mongol tribes and build an empire spanning Eurasia.

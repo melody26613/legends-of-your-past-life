@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-vangogh" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#f0cb51" />
+      <stop offset="45%" stop-color="#4e7da6" />
+      <stop offset="100%" stop-color="#1e3654" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="256" height="256" fill="url(#bg-vangogh)" />
+
+  
+  <circle cx="128" cy="116" r="78" fill="none" stroke="#f5dc78" stroke-width="2.5" stroke-dasharray="18 10" opacity="0.7" />
+  <circle cx="62" cy="64" r="7" fill="#fff099" />
+  <circle cx="196" cy="76" r="5" fill="#fff099" />
+
+  
+  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#2b4f78" />
+  <polygon points="104,174 152,174 128,212" fill="#e6e2d5" />
+  
+  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
+  
+  <ellipse cx="128" cy="116" rx="31" ry="39" fill="#f4dfcc" />
+  
+  <path d="M95,112 C92,76 110,66 128,66 C146,66 164,76 161,112 C156,94 142,84 128,84 C114,84 100,94 95,112 Z" fill="#c95b2c" />
+  <path d="M97,118 C96,148 112,162 128,162 C144,162 160,148 159,118 L153,118 C153,138 140,146 128,146 C116,146 103,138 97,118 Z" fill="#c95b2c" />
+  <path d="M115,132 Q128,128 141,132" fill="none" stroke="#c95b2c" stroke-width="4" stroke-linecap="round" />
+  
+  <path d="M108,111 Q115,107 121,111" fill="none" stroke="#2b4f5e" stroke-width="3" stroke-linecap="round" />
+  <path d="M135,111 Q142,107 148,111" fill="none" stroke="#2b4f5e" stroke-width="3" stroke-linecap="round" />
+  
+  <line x1="121" y1="136" x2="135" y2="136" stroke="#8c4a3e" stroke-width="2.4" stroke-linecap="round" />
+</svg>

@@ -7,7 +7,7 @@ era: 1912–1954｜電腦科學與人工智慧之父・英國
 mbti: INTP
 secondaryMbti: [INTJ, INFP]
 traits: [極致邏輯, 孤獨先驅, 破譯真理]
-avatar: assets/images/alan-turing.svg
+avatar: assets/images/male/alan-turing.svg
 mood: poignant
 estimatedMinutes: 7
 summary: 在二戰最黑暗的時刻破解恩尼格瑪密碼、為盟軍縮短戰爭並拯救千萬生命，卻在戰後因性傾向遭受迫害，留下影響整個數位時代的圖靈機與人工智慧構想。

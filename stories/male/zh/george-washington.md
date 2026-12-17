@@ -7,7 +7,7 @@ era: 1732–1799｜美國首任總統・大陸軍總司令
 mbti: ISTJ
 secondaryMbti: [ESTJ, ISFJ]
 traits: [紀律嚴明, 責任擔當, 節制權力]
-avatar: assets/images/george-washington.svg
+avatar: assets/images/male/george-washington.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: 面對世界最強大的大英帝國，他在嚴寒與潰敗中硬生生撐起大陸軍；更在勝利後兩度主動交出至高權力、拒絕稱王，為現代民主立下最珍貴的先例。

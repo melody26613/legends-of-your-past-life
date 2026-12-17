@@ -7,7 +7,7 @@ era: 145–86 BCE｜Grand Historian of Western Han・Author of the *Shiji*
 mbti: INFJ
 secondaryMbti: [ISTJ, INFP]
 traits: [Steadfast Endurance, Solitary Mission, Fearless Truth]
-avatar: assets/images/sima-qian.svg
+avatar: assets/images/male/sima-qian.svg
 mood: poignant
 estimatedMinutes: 7
 summary: After speaking up for the defeated general Li Ling, he incurred Emperor Wu's wrath and suffered the devastating humiliation of castration. Choosing to live in shame rather than die in pride, he completed the *Shiji*—a masterpiece echoing across two millennia.

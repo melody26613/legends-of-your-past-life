@@ -7,7 +7,7 @@ era: 前 356–前 323｜馬其頓國王・橫跨歐亞非的征服者
 mbti: ESTP
 secondaryMbti: [ENTJ, ENTP]
 traits: [無畏行動, 極致野心, 危機破局]
-avatar: assets/images/alexander-the-great.svg
+avatar: assets/images/male/alexander-the-great.svg
 mood: epic
 estimatedMinutes: 7
 summary: 二十歲繼承馬其頓王位，師承亞里斯多德，十年間率軍一路打到波斯與印度河流域，在從未嘗過敗績的傳奇生涯裡，追尋傳說中的世界盡頭。

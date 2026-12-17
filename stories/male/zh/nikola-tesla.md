@@ -7,7 +7,7 @@ era: 1856–1943｜塞爾維亞裔美籍發明家・交流電之父
 mbti: INTJ
 secondaryMbti: [INTP, INFJ]
 traits: [遠見系統, 孤獨先驅, 純粹理想]
-avatar: assets/images/nikola-tesla.svg
+avatar: assets/images/male/nikola-tesla.svg
 mood: poignant
 estimatedMinutes: 7
 summary: 腦海裡早已看見整個現代電力與無線世紀的孤高天才，在「電流大戰」中擊敗愛迪生的直流電，卻在商業利益與資本家的妥協之間，為全人類的免費能源夢想燃盡一生。

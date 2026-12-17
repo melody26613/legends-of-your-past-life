@@ -7,7 +7,7 @@ era: 1869–1948｜Leader of the Indian Independence Movement・Pioneer of Nonvi
 mbti: INFJ
 secondaryMbti: [INFP, ENFJ]
 traits: [Nonviolent Conviction, Steadfast Idealism, Moral Inspiration]
-avatar: assets/images/mahatma-gandhi.svg
+avatar: assets/images/male/mahatma-gandhi.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: Once a shy young lawyer thrown off a train in South Africa, he awakened to shake the British Empire using nonviolent resistance and a pinch of sea salt—ultimately giving his life to guard peace amid division.

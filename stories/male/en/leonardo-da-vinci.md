@@ -7,7 +7,7 @@ era: 1452–1519｜Renaissance Polymath・Painter and Inventor
 mbti: ENTP
 secondaryMbti: [INTP, INFP]
 traits: [Boundless Curiosity, Cross-Disciplinary Vision, Questioning Authority]
-avatar: assets/images/leonardo-da-vinci.svg
+avatar: assets/images/male/leonardo-da-vinci.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: Moving between patrons, churches, and looming deadlines in Milan and Florence, he filled mirror-written notebooks with flying machines, anatomy, and unfinished masterpieces—becoming humanity's most dazzling polymath.

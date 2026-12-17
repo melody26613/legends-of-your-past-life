@@ -7,7 +7,7 @@ era: 1856–1943｜Serbian-American Inventor・Father of Alternating Current
 mbti: INTJ
 secondaryMbti: \[INTP, INFJ\]
 traits: \[Visionary Systems, Solitary Pioneer, Pure Idealism\]
-avatar: assets/images/nikola-tesla.svg
+avatar: assets/images/male/nikola-tesla.svg
 mood: poignant
 estimatedMinutes: 7
 summary: A solitary genius who already saw the modern electric and wireless century inside his mind—defeating Edison in the War of the Currents, yet spending his life chasing free energy for all humanity amid commercial compromise.

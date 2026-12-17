@@ -7,7 +7,7 @@ era: 前 145–前 86｜西漢太史令・《史記》作者
 mbti: INFJ
 secondaryMbti: [ISTJ, INFP]
 traits: [極致堅韌, 孤獨使命, 秉筆直書]
-avatar: assets/images/sima-qian.svg
+avatar: assets/images/male/sima-qian.svg
 mood: poignant
 estimatedMinutes: 7
 summary: 為了替戰敗的將軍李陵說一句公道話，他觸怒漢武帝並遭受奇恥大辱的宮刑；在「死節」與「忍辱活下去寫完《史記》」之間，他選擇了後者，鑄就了流傳兩千年的「史家之絕唱」。

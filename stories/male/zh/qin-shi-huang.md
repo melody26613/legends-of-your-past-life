@@ -7,7 +7,7 @@ era: 前 259–前 210｜中國首位皇帝・秦朝奠基者
 mbti: ENTJ
 secondaryMbti: [ESTJ, INTJ]
 traits: [絕世雄心, 鐵腕統一, 重塑秩序]
-avatar: assets/images/qin-shi-huang.svg
+avatar: assets/images/male/qin-shi-huang.svg
 mood: epic
 estimatedMinutes: 7
 summary: 幼年在趙國當質子受盡白眼，掌權後卻憑藉法家鐵律與遠交近攻的戰略，十年內橫掃六國，統一文字、度量衡與車軌，開啟了中國長達兩千年的大一統帝制。

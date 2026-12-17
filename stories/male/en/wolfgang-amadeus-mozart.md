@@ -6,7 +6,7 @@ era: 1756–1791｜Austrian Classical Composer・Musical Prodigy
 mbti: ENFP
 secondaryMbti: \[ESFP, INFP\]
 traits: \[Boundless Talent, Hunger for Freedom, Joyful Passion\]
-avatar: assets/images/wolfgang-amadeus-mozart.svg
+avatar: assets/images/male/wolfgang-amadeus-mozart.svg
 mood: playful
 estimatedMinutes: 7
 summary: Despising rigid court chains, he broke away from the Archbishop of Salzburg to live as a free musician in Vienna—composing timeless masterpieces between applause, debt, and the mysterious commission of the Requiem.

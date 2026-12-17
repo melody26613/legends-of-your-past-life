@@ -7,7 +7,7 @@ era: 1912–1954｜Father of Computer Science and Artificial Intelligence・Unit
 mbti: INTP
 secondaryMbti: [INTJ, INFP]
 traits: [Pure Logic, Solitary Pioneer, Deciphering Truth]
-avatar: assets/images/alan-turing.svg
+avatar: assets/images/male/alan-turing.svg
 mood: poignant
 estimatedMinutes: 7
 summary: In the darkest days of World War II, he cracked the Enigma code, shortening the war and saving millions of lives. Yet after the war he was persecuted for his sexuality, leaving behind the Turing machine and the vision of artificial intelligence that shaped the entire digital age.

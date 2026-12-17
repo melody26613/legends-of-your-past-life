@@ -7,7 +7,7 @@ era: 1869–1948｜印度獨立運動領袖・非暴力不合作運動先驅
 mbti: INFJ
 secondaryMbti: [INFP, ENFJ]
 traits: [非暴力信念, 堅定理想, 道德感召]
-avatar: assets/images/mahatma-gandhi.svg
+avatar: assets/images/male/mahatma-gandhi.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: 一位曾經膽怯害羞的律師，在南非火車上遭驅逐後覺醒，用「非暴力不合作」與一撮海鹽動搖了日不落帝國，最終卻在獨立後的宗教撕裂中以生命守護和平。

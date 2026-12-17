@@ -7,7 +7,7 @@ era: 1853–1890｜Dutch Post-Impressionist Painter
 mbti: INFP
 secondaryMbti: [ISFP, INFJ]
 traits: [Pure Perception, Burning Passion, Solitary Soul]
-avatar: assets/images/vincent-van-gogh.svg
+avatar: assets/images/male/vincent-van-gogh.svg
 mood: poignant
 estimatedMinutes: 7
 summary: Selling scarcely a painting in his lifetime and trapped between poverty and mental storms, he painted starry skies, sunflowers, and tender humanity with fierce color—burning himself out to illuminate the history of art.

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-mozart" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#e3c0b3" />
+      <stop offset="100%" stop-color="#78353b" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="256" height="256" fill="url(#bg-mozart)" />
+
+  
+  <g fill="#f7e4b5" transform="translate(182,78)">
+    <ellipse cx="6" cy="24" rx="6" ry="4.5" transform="rotate(-20 6 24)" />
+    <rect x="10" y="2" width="2.8" height="22" />
+    <path d="M10,2 Q22,6 20,16" fill="none" stroke="#f7e4b5" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  
+  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#a82c38" />
+  <polygon points="104,174 152,174 128,220" fill="#f7f4f0" />
+  <path d="M100,174 L128,224 L156,174" fill="none" stroke="#e8c264" stroke-width="3.5" />
+  
+  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
+  
+  <ellipse cx="94" cy="118" rx="13" ry="20" fill="#ebe9e6" />
+  <ellipse cx="162" cy="118" rx="13" ry="20" fill="#ebe9e6" />
+  
+  <ellipse cx="128" cy="116" rx="31" ry="39" fill="#f4dfcc" />
+  
+  <path d="M93,110 C90,72 108,62 128,62 C148,62 166,72 163,110 C156,90 144,82 128,82 C112,82 100,90 93,110 Z" fill="#f5f3f0" />
+  
+  <path d="M108,112 Q115,106 121,112" fill="none" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
+  <path d="M135,112 Q142,106 148,112" fill="none" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
+  
+  <path d="M119,134 Q128,141 137,134" fill="none" stroke="#8a3d46" stroke-width="2.6" stroke-linecap="round" />
+</svg>

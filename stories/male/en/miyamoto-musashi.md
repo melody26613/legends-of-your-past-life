@@ -7,7 +7,7 @@ era: 1584–1645｜Edo-Period Japanese Swordsman・Strategist and Artist
 mbti: ISTP
 secondaryMbti: [INTJ, ISFP]
 traits: [Cool Realism, Keen Observation, Solitary Mastery]
-avatar: assets/images/miyamoto-musashi.svg
+avatar: assets/images/male/miyamoto-musashi.svg
 mood: poignant
 estimatedMinutes: 7
 summary: An undefeated swordsman who survived more than sixty duels, forging the two-sword style Niten Ichi-ryū amid steel and psychological warfare at Ganryūjima before retreating to Reigandō Cave to write The Book of Five Rings.

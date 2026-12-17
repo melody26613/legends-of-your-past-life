@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-qin" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#8c7a62" />
+      <stop offset="100%" stop-color="#211c17" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="256" height="256" fill="url(#bg-qin)" />
+
+  
+  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#1a1817" stroke="#c9a24b" stroke-width="4" />
+  
+  <path d="M96,174 L128,218 L160,174" fill="none" stroke="#8c2323" stroke-width="9" stroke-linejoin="round" />
+  <path d="M96,174 L128,218 L160,174" fill="none" stroke="#c9a24b" stroke-width="3" stroke-linejoin="round" />
+  
+  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
+  
+  <ellipse cx="128" cy="116" rx="32" ry="40" fill="#f4dfcc" />
+  
+  <rect x="98" y="64" width="60" height="24" fill="#1f1c1a" />
+  <rect x="74" y="60" width="108" height="8" rx="2" fill="#1f1c1a" stroke="#c9a24b" stroke-width="2" />
+  
+  <g stroke="#e0c270" stroke-width="2.2" stroke-dasharray="3 3">
+    <line x1="88" y1="68" x2="88" y2="100" />
+    <line x1="104" y1="68" x2="104" y2="104" />
+    <line x1="120" y1="68" x2="120" y2="104" />
+    <line x1="136" y1="68" x2="136" y2="104" />
+    <line x1="152" y1="68" x2="152" y2="104" />
+    <line x1="168" y1="68" x2="168" y2="100" />
+  </g>
+  
+  <line x1="107" y1="112" x2="120" y2="115" stroke="#241c19" stroke-width="3" stroke-linecap="round" />
+  <line x1="149" y1="112" x2="136" y2="115" stroke="#241c19" stroke-width="3" stroke-linecap="round" />
+  
+  <line x1="120" y1="135" x2="136" y2="135" stroke="#7d4a44" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M124,144 L128,162 L132,144 Z" fill="#241c19" />
+</svg>

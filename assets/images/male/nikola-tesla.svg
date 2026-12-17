@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-tesla" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#6fa8c9" />
+      <stop offset="100%" stop-color="#192e42" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="256" height="256" fill="url(#bg-tesla)" />
+
+  
+  <circle cx="128" cy="116" r="76" fill="none" stroke="#9be8ff" stroke-width="2" stroke-dasharray="14 6" opacity="0.75" />
+  
+  <polygon points="196,136 184,158 194,158 188,176 206,152 195,152" fill="#a8f0ff" />
+
+  
+  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#1e2229" />
+  <polygon points="104,174 152,174 128,218" fill="#f0f2f5" />
+  <polygon points="124,180 132,180 130,214 126,214" fill="#2c3e50" />
+  
+  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
+  
+  <ellipse cx="128" cy="116" rx="31" ry="40" fill="#f4dfcc" />
+  
+  <path d="M96,112 C93,76 110,66 128,66 C146,66 163,76 160,112 C155,94 142,84 128,84 C114,84 101,94 96,112 Z" fill="#1f1b18" />
+  
+  <path d="M112,134 Q128,125 144,134 Q136,136 128,132 Q120,136 112,134 Z" fill="#1f1b18" />
+  
+  <path d="M108,111 Q115,107 121,111" fill="none" stroke="#2b211c" stroke-width="3" stroke-linecap="round" />
+  <path d="M135,111 Q142,107 148,111" fill="none" stroke="#2b211c" stroke-width="3" stroke-linecap="round" />
+  
+  <line x1="121" y1="139" x2="135" y2="139" stroke="#7d4a44" stroke-width="2.2" stroke-linecap="round" />
+</svg>

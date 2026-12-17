@@ -7,7 +7,7 @@ era: 1452–1519｜文藝復興通才・畫家與發明家
 mbti: ENTP
 secondaryMbti: [INTP, INFP]
 traits: [無盡好奇, 跨界創想, 挑戰權威]
-avatar: assets/images/leonardo-da-vinci.svg
+avatar: assets/images/male/leonardo-da-vinci.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: 在米蘭與佛羅倫斯的權貴、教會與期限壓力之間周旋，他用鏡像筆記本記錄下飛行器、解剖學與無數未完成的傑作，成為人類史上最耀眼的通才。

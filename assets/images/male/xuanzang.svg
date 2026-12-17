@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-xuanzang" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#f2d699" />
+      <stop offset="100%" stop-color="#a86425" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="256" height="256" fill="url(#bg-xuanzang)" />
+
+  
+  <circle cx="128" cy="116" r="78" fill="#fff5d9" opacity="0.3" />
+  <circle cx="128" cy="116" r="78" fill="none" stroke="#e8b851" stroke-width="3" />
+
+  
+  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#a82c25" />
+  
+  <path d="M168,180 L102,240 L152,240 L194,200 Z" fill="#e89a25" />
+  
+  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
+  
+  <ellipse cx="128" cy="116" rx="31" ry="39" fill="#f4dfcc" />
+  
+  <path d="M96,94 L106,68 L118,80 L128,58 L138,80 L150,68 L160,94 Z" fill="#b82c25" stroke="#f0c85b" stroke-width="2.5" stroke-linejoin="round" />
+  <path d="M94,94 Q128,82 162,94" fill="none" stroke="#f0c85b" stroke-width="4" stroke-linecap="round" />
+  
+  <path d="M108,113 Q115,108 121,113" fill="none" stroke="#3d2c24" stroke-width="2.8" stroke-linecap="round" />
+  <path d="M135,113 Q142,108 148,113" fill="none" stroke="#3d2c24" stroke-width="2.8" stroke-linecap="round" />
+  
+  <path d="M120,134 Q128,139 136,134" fill="none" stroke="#7d4a44" stroke-width="2.5" stroke-linecap="round" />
+</svg>

@@ -7,7 +7,7 @@ era: 1732–1799｜First President of the United States・Commander-in-Chief
 mbti: ISTJ
 secondaryMbti: [ESTJ, ISFJ]
 traits: [Iron Discipline, Sense of Duty, Restraint of Power]
-avatar: assets/images/george-washington.svg
+avatar: assets/images/male/george-washington.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: Facing the mighty British Empire, he held the Continental Army together through freezing winters and defeat. Even greater, after victory he surrendered supreme power twice and refused a crown, setting the most precious precedent for modern democracy.

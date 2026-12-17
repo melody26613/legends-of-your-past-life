@@ -7,7 +7,7 @@ era: 1918–2013｜南非首位黑人總統・諾貝爾和平獎得主
 mbti: ENFJ
 secondaryMbti: [INFJ, ESFJ]
 traits: [包容寬恕, 感召人心, 堅韌和解]
-avatar: assets/images/nelson-mandela.svg
+avatar: assets/images/male/nelson-mandela.svg
 mood: inspiring
 estimatedMinutes: 7
 summary: 在羅本島的石灰岩採石場被囚禁了二十七年，他卻沒有讓仇恨吞噬靈魂；出獄後成為南非首位黑人總統，以寬恕與和解奇蹟般地避免了一場種族內戰。

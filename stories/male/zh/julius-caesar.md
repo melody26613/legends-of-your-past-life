@@ -7,7 +7,7 @@ era: 前 100–前 44｜羅馬共和國獨裁官・戰略統帥
 mbti: ENTJ
 secondaryMbti: [ESTP, INTJ]
 traits: [果斷戰略, 極致野心, 掌控大局]
-avatar: assets/images/julius-caesar.svg
+avatar: assets/images/male/julius-caesar.svg
 mood: epic
 estimatedMinutes: 7
 summary: 憑藉超凡的戰略眼光與果決手腕征服高盧，在元老院逼迫下毅然跨越盧比孔河，改寫了羅馬共和國的命運，最終在權力巔峰面對背叛的悲劇。

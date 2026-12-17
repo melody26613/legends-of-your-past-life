@@ -7,7 +7,7 @@ era: 1725–1798｜Venetian Writer・Adventurer and Legendary Escape Artist
 mbti: ESFP
 secondaryMbti: [ENTP, ENFP]
 traits: [Improvisational Charm, Fierce Freedom, Witty Escape]
-avatar: assets/images/giacomo-casanova.svg
+avatar: assets/images/male/giacomo-casanova.svg
 mood: playful
 estimatedMinutes: 7
 summary: Eighteenth-century Europe's most celebrated adventurer and writer, who charmed his way through noble salons and gaming tables—and became the only man in history to escape from Venice's notorious Piombi prison.
