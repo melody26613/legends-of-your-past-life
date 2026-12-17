@@ -33,7 +33,7 @@
     "home": {
       "eyebrow": "跨時空靈魂共鳴・互動歷史小說",
       "heroTitle": "你的前世傳奇",
-      "heroDesc": "當歷史的風再次吹起，哪一位傳奇人物的抉擇最像你的靈魂？先透過 12 道情境題測出你的前世人格原型，或直接翻開傳奇人物的命運篇章，在 5–10 分鐘的互動故事中見證她們如何塑造歷史。",
+      "heroDesc": "當歷史的風再次吹起，哪一位傳奇人物的抉擇最像你的靈魂？先透過 12 道情境題測出你的前世人格原型，或直接翻開傳奇人物的命運篇章，在 5–10 分鐘的互動故事中見證他們如何塑造歷史。",
       "ctaQuiz": "開始前世心理測驗",
       "ctaQuizSub": "12 題趣味情境・約 1 分鐘",
       "ctaStories": "探索傳奇故事",
@@ -79,7 +79,7 @@
     },
     "stories": {
       "title": "傳奇人物圖鑑",
-      "subtitle": "挑選一位歷史人物，體驗她如何在關鍵時刻做出改變世界的選擇。",
+      "subtitle": "挑選一位歷史人物，體驗他如何在關鍵時刻做出改變世界的選擇。",
       "playBtn": "開始閱讀",
       "continueBtn": "繼續 / 重讀",
       "eraLabel": "時代背景",
@@ -95,7 +95,7 @@
       "endingLabel": "達成結局",
       "nonHistoricalBadge": "非史實",
       "nonHistoricalNotice": "特別標示：此為【非史實】推演結局（歷史如果線），真實歷史另有走向，歡迎查看下方史實說明或嘗試其他選擇。",
-      "historyNoteTitle": "她如何塑造歷史",
+      "historyNoteTitle": "他如何塑造歷史",
       "referencesTitle": "延伸閱讀與參考",
       "unlockCount": "本人物已解鎖 {unlocked} / {total} 個結局",
       "replayForOtherEndings": "再試一次不同選擇",
