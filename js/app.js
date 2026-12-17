@@ -1,3 +1,4 @@
+import { initAnalytics, trackEvent, trackPageView } from './analytics.js';
 import { I18n } from './i18n.js';
 import { parseStoryMarkdown, renderStoryParagraphHtml } from './story-parser.js';
 import {
@@ -203,6 +204,7 @@ function setSkin(nextSkin) {
   const prevStealth = isStealthSkin();
   state.skin = nextSkin;
   applySkinEffects(!prevStealth && isStealthSkin());
+  trackEvent('skin_change', { skin: nextSkin });
   render();
 
   if (!isStealthSkin() && state.quiz.result && !state.quiz.sharePreviewUrl) {
@@ -1141,6 +1143,7 @@ function bindEvents() {
   if (langBtn) {
     langBtn.addEventListener('click', async () => {
       const nextLang = state.i18n.toggleLang();
+      trackEvent('lang_change', { lang: nextLang });
       await loadAllStories();
       if (state.route.name === 'story' && state.route.storyId && state.stories[state.route.storyId]) {
         const curNodeId = state.engine.currentNodeId;
@@ -1188,6 +1191,11 @@ function bindEvents() {
         const res = calculateMbtiResult(questions, state.quiz.answers);
         state.quiz.result = res;
         saveQuizResult(res);
+        trackEvent('quiz_complete', {
+          mbti_type: res.type,
+          theme: state.activeTheme,
+          skin: state.skin,
+        });
         state.quiz.matches = matchCharactersByTheme(
           res,
           state.stories,
@@ -1263,6 +1271,10 @@ function bindEvents() {
       const copied = await copyTextToClipboard(ctx.payload.text);
       if (copied) {
         showToast(state.i18n.t('quiz.shareCopied'));
+        trackEvent('share_result', {
+          method: 'copy_text',
+          mbti_type: ctx.res.type,
+        });
       }
       render();
     });
@@ -1280,6 +1292,11 @@ function bindEvents() {
       }
       state.quiz.showShareBox = true;
       render();
+
+      trackEvent('share_result', {
+        method: 'native_share_card',
+        mbti_type: ctx.res.type,
+      });
 
       if (navigator.share) {
         const shareData = {
@@ -1308,6 +1325,16 @@ function bindEvents() {
     el.addEventListener('click', () => {
       const idx = Number(el.getAttribute('data-story-choice'));
       state.engine.choose(idx);
+
+      const nextNode = state.engine.getCurrentNode();
+      if (nextNode?.isEnding) {
+        trackEvent('story_ending', {
+          story_id: state.engine.story.meta.id,
+          ending_id: nextNode.id,
+          is_historical: nextNode.isHistorical !== false,
+        });
+      }
+
       state.showJourneyLog = false;
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1395,6 +1422,11 @@ function handleRouteChange() {
     if (story) {
       if (!state.engine.story || state.engine.story.meta.id !== story.meta.id) {
         state.engine.startStory(story);
+        trackEvent('story_start', {
+          story_id: story.meta.id,
+          theme: story.meta.theme,
+          skin: state.skin,
+        });
       }
       state.audio.setMood(story.meta.mood || 'default', story.meta.bgm || '');
     }
@@ -1403,6 +1435,7 @@ function handleRouteChange() {
   }
 
   render();
+  trackPageView();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -1439,6 +1472,8 @@ async function init() {
     }
 
     applySkinEffects(false);
+
+    initAnalytics();
 
     window.addEventListener('hashchange', handleRouteChange);
     window.addEventListener('keydown', (e) => {
