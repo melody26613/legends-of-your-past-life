@@ -5,7 +5,7 @@
     radial-gradient(circle at 20% 15%, rgba(255, 251, 240, 0.75) 0%, transparent 55%),
     radial-gradient(circle at 80% 85%, rgba(212, 187, 141, 0.32) 0%, transparent 55%);
   color: #2c1e13;
-  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  font-family: "Microsoft JhengHei", "微軟正黑體", "Noto Sans TC", "PingFang TC", system-ui, sans-serif;
 }
 
 [data-skin="parchment"] h1,
@@ -14,7 +14,7 @@
 [data-skin="parchment"] .scene-title,
 [data-skin="parchment"] .legend-name,
 [data-skin="parchment"] .brand-text strong {
-  font-family: "Noto Serif TC", "PMingLiU", "Georgia", "Times New Roman", serif;
+  font-family: "Microsoft JhengHei", "微軟正黑體", "Noto Sans TC", "PingFang TC", system-ui, sans-serif;
 }
 
 [data-skin="parchment"] .parchment-shell {

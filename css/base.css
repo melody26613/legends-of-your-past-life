@@ -35,7 +35,7 @@ a {
   align-items: center;
   justify-content: center;
   gap: 0.75rem;
-  font-family: system-ui, sans-serif;
+  font-family: "Microsoft JhengHei", "微軟正黑體", system-ui, sans-serif;
   color: #5c4328;
 }
 
