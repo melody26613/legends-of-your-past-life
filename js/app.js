@@ -783,7 +783,6 @@ function renderStoryReaderView() {
             .map(
               (ch, idx) => `
             <button type="button" class="choice-btn" data-story-choice="${idx}">
-              <span class="choice-arrow" aria-hidden="true">→</span>
               <span>${escapeHtml(ch.label)}</span>
             </button>
           `

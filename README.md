@@ -93,7 +93,7 @@ legends-of-your-past-life/
 在專案根目錄雙擊 `preview.bat`，系統會自動啟動本機預覽伺服器並開啟瀏覽器。
 
 #### 方法二：使用 Python（若有安裝 Python 3）
-1. 在專案資料夾按住 `Shift + 右鍵` → 選擇「在終端機中開啟」（或開啟 PowerShell 並 `cd` 到專案資料夾）。
+1. 在專案資料夾按住 `Shift + 右鍵`並選擇「在終端機中開啟」（或開啟 PowerShell 並 `cd` 到專案資料夾）。
 2. 執行以下指令：
    ```powershell
    python -m http.server 8000
@@ -102,7 +102,7 @@ legends-of-your-past-life/
 3. 打開瀏覽器前往：`http://localhost:8000`
 
 #### 方法三：純 Windows PowerShell / VS Code
-- 若使用 **VS Code**：安裝 **Live Server** 擴充套件後，右鍵點選 `index.html` → 選擇 **Open with Live Server**。
+- 若使用 **VS Code**：安裝 **Live Server** 擴充套件後，右鍵點選 `index.html`並選擇 **Open with Live Server**。
 - 若完全沒裝 Python 也不想裝 IDE：可使用 Node 的免安裝指令（若有裝 Node）`npx --yes serve -l 8000`，或執行專案附帶的 `preview.bat`（將內建 PowerShell 輕量伺服器 fallback）。
 
 ---
@@ -139,7 +139,7 @@ chmod +x preview.sh
 ## 🚀 GitHub Pages 部署方式
 
 1. 將專案推送到 GitHub Repository（建議設為 Public）。
-2. 前往 GitHub Repo 的 **Settings → Pages**。
+2. 前往 GitHub Repo 的 **Settings**，再前往 **Pages**。
 3. **Source** 選擇 `Deploy from a branch`，Branch 選擇 `main`（或你的預設分支）、資料夾選擇 `/ (root)`，點擊 **Save**。
 4. 等待約 1 分鐘即可透過 `https://<你的帳號>.github.io/<repo名稱>/` 遊玩，無需設定任何 CI/CD 建置腳本。
 

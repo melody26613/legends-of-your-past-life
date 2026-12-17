@@ -93,7 +93,7 @@ Simply serve the folder via a lightweight built-in HTTP server and open `http://
 Double-click `preview.bat` in the project root directory. It will automatically start a local preview server and open your browser.
 
 #### Method 2: Using Python (if Python 3 is installed)
-1. Hold `Shift + Right-click` inside the project folder → select "Open in Terminal" (or open PowerShell and `cd` into the project directory).
+1. Hold `Shift + Right-click` inside the project folder and select "Open in Terminal" (or open PowerShell and `cd` into the project directory).
 2. Run the following command:
    ```powershell
    python -m http.server 8000
@@ -102,7 +102,7 @@ Double-click `preview.bat` in the project root directory. It will automatically 
 3. Open your browser and go to: `http://localhost:8000`
 
 #### Method 3: Pure Windows PowerShell / VS Code
-- If using **VS Code**: Install the **Live Server** extension, right-click `index.html` → select **Open with Live Server**.
+- If using **VS Code**: Install the **Live Server** extension, right-click `index.html` and select **Open with Live Server**.
 - If you have neither Python nor an IDE: You can run the zero-install Node command (if Node is installed) `npx --yes serve -l 8000`, or run the included `preview.bat` (which will include a lightweight PowerShell server fallback).
 
 ---
@@ -139,7 +139,7 @@ chmod +x preview.sh
 ## 🚀 GitHub Pages Deployment
 
 1. Push the project to a GitHub Repository (Public recommended).
-2. Go to your GitHub Repo's **Settings → Pages**.
+2. Go to your GitHub Repo's **Settings**, then **Pages**.
 3. Under **Source**, select `Deploy from a branch`, choose the `main` branch (or your default branch) and `/ (root)` folder, then click **Save**.
 4. Wait about 1 minute and play at `https://<your-username>.github.io/<repo-name>/`—no CI/CD build scripts needed.
 

@@ -42,7 +42,7 @@
       "themeHint": "測驗結果將會自動對應目前所選主題內的人物",
       "comingSoonBadge": "籌備中",
       "featuredTitle": "已收錄傳奇人物",
-      "featuredMore": "查看全部人物 →",
+      "featuredMore": "查看全部人物",
       "minutesUnit": "分鐘",
       "endingsProgress": "已解鎖結局"
     },
@@ -51,7 +51,7 @@
       "subtitle": "想像自己置身歷史洪流與人生十字路口，憑直覺選出最符合你反應的選項。",
       "disclaimer": "娛樂性質聲明：本測驗僅為增添歷史閱讀樂趣而設計，不具備任何心理學或專業諮詢背書。",
       "progress": "第 {current} / {total} 題",
-      "prevBtn": "← 上一題",
+      "prevBtn": "上一題",
       "restartBtn": "重新測驗",
       "resultEyebrow": "靈魂共鳴結果・{theme}",
       "resultYourType": "你的傾向原型",
@@ -88,7 +88,7 @@
       "emptyTheme": "此主題目前尚無人物，敬請期待！"
     },
     "reader": {
-      "backToList": "← 返回人物列表",
+      "backToList": "返回人物列表",
       "restartStory": "重新開始本篇",
       "historyToggle": "閱讀歷程",
       "stepCount": "第 {n} 幕",
@@ -98,7 +98,7 @@
       "historyNoteTitle": "她如何塑造歷史",
       "referencesTitle": "延伸閱讀與參考",
       "unlockCount": "本人物已解鎖 {unlocked} / {total} 個結局",
-      "replayForOtherEndings": "再試一次不同選擇 →",
+      "replayForOtherEndings": "再試一次不同選擇",
       "goQuiz": "改做前世心理測驗",
       "fallbackNotice": "提示：此人物目前尚未提供英文版，已為您顯示繁體中文原版。",
       "parseError": "無法載入故事內容，請確認故事檔案格式。"
@@ -107,12 +107,12 @@
       "title": "關於《你的前世傳奇》與靈感來源",
       "inspirationTitle": "靈感來源：《玫瑰與利劍》",
       "inspirationText": "本網頁遊戲的誕生靈感來自書籍《玫瑰與利劍》。書中描繪歷史上女性在權力、信念、戰爭與愛之間的掙扎與光輝，啟發了我們透過互動選擇與心理測驗，讓更多人認識不同時代的女性如何在關鍵時刻塑造歷史。",
-      "bookLinkText": "前往博客來查看《玫瑰與利劍》書籍介紹 ↗",
+      "bookLinkText": "前往博客來查看《玫瑰與利劍》書籍介紹",
       "disclaimerTitle": "測驗與史實說明",
       "disclaimerText": "網站中的 12 題心理測驗僅供趣味與角色帶入之用，不具任何心理師或心理專業背書。故事以真實歷史事件為架構，部分角色心理獨白與分歧結局（「如果線」）為戲劇化互動敘事創作。",
       "contributeTitle": "開放協作",
       "contributeText": "本專案採純靜態免建置架構，故事皆以 Markdown 檔案存放於 GitHub 儲存庫中，歡迎喜愛歷史與寫作的朋友一起新增人物或補充不同語言版本。",
-      "githubLinkText": "前往 GitHub 儲存庫查看原始碼 ↗"
+      "githubLinkText": "前往 GitHub 儲存庫查看原始碼"
     },
     "stealth": {
       "searchPlaceholder": "在郵件中搜尋（專案 / 人物 / 報告）",
@@ -129,7 +129,7 @@
       "homeSubject": "[週報摘要] 歷史人物個案研究入口與專案進度總覽",
       "storySubjectPrefix": "Re: [個案調研] ",
       "replyHint": "快速回覆選擇（點擊執行下一步）：",
-      "mobileBackInbox": "← 返回信件列表",
+      "mobileBackInbox": "返回信件列表",
       "attachmentHidden": "（附件圖片已於隱私瀏覽模式下摺疊隱藏）"
     },
     "footer": {
@@ -190,7 +190,7 @@
       "themeHint": "Quiz results automatically match characters within the selected theme",
       "comingSoonBadge": "Coming Soon",
       "featuredTitle": "Featured Historical Figures",
-      "featuredMore": "View All Figures →",
+      "featuredMore": "View All Figures",
       "minutesUnit": "min",
       "endingsProgress": "Endings"
     },
@@ -199,7 +199,7 @@
       "subtitle": "Imagine standing at historic crossroads and life-defining moments. Follow your instincts.",
       "disclaimer": "For entertainment only: This quiz is designed purely for fun and historical curiosity, with no psychological or clinical endorsement.",
       "progress": "Question {current} / {total}",
-      "prevBtn": "← Previous",
+      "prevBtn": "Previous",
       "restartBtn": "Restart Quiz",
       "resultEyebrow": "Soul Resonance · {theme}",
       "resultYourType": "Your Archetype Tendency",
@@ -236,7 +236,7 @@
       "emptyTheme": "No figures available in this theme yet. Stay tuned!"
     },
     "reader": {
-      "backToList": "← Back to Legends",
+      "backToList": "Back to Legends",
       "restartStory": "Restart Story",
       "historyToggle": "Journey Log",
       "stepCount": "Scene {n}",
@@ -246,7 +246,7 @@
       "historyNoteTitle": "How She Shaped History",
       "referencesTitle": "Further Reading & Notes",
       "unlockCount": "Unlocked {unlocked} / {total} endings for this figure",
-      "replayForOtherEndings": "Try Different Choices →",
+      "replayForOtherEndings": "Try Different Choices",
       "goQuiz": "Take the Soul Quiz",
       "fallbackNotice": "Note: An English translation for this figure is not available yet. Showing the Traditional Chinese original.",
       "parseError": "Unable to load story content. Please check the markdown format."
@@ -255,12 +255,12 @@
       "title": "About & References",
       "inspirationTitle": "Inspired by \"Rose and Sword\" (《玫瑰與利劍》)",
       "inspirationText": "This interactive web game was inspired by the book \"Rose and Sword\" (《玫瑰與利劍》), whose portraits of women navigating power, conviction, war, and love sparked the idea of letting players step directly into pivotal historical choices.",
-      "bookLinkText": "View 《玫瑰與利劍》 on Books.com.tw ↗",
+      "bookLinkText": "View 《玫瑰與利劍》 on Books.com.tw",
       "disclaimerTitle": "Quiz & Historical Accuracy Note",
       "disclaimerText": "The 12-question MBTI-style quiz is purely for entertainment and storytelling immersion, not backed by psychological professionals. While each story is grounded in real historical milestones, inner monologues and alternate 'What-If' endings are creative dramatizations.",
       "contributeTitle": "Open Collaboration",
       "contributeText": "Built as a zero-build static web app. Stories live as clean Markdown files in the GitHub repository so writers and history enthusiasts can easily contribute new figures or translations.",
-      "githubLinkText": "View Source Code on GitHub ↗"
+      "githubLinkText": "View Source Code on GitHub"
     },
     "stealth": {
       "searchPlaceholder": "Search in mail (project / research / memo)",
@@ -277,7 +277,7 @@
       "homeSubject": "[Weekly Digest] Historical Case Studies & Research Overview",
       "storySubjectPrefix": "Re: [Case Brief] ",
       "replyHint": "Quick reply actions (click to proceed):",
-      "mobileBackInbox": "← Back to Inbox",
+      "mobileBackInbox": "Back to Inbox",
       "attachmentHidden": "(Portrait attachment collapsed in privacy mode)"
     },
     "footer": {
