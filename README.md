@@ -67,9 +67,11 @@ legends-of-your-past-life/
 │           ├── cleopatra.md
 │           └── wu-zetian.md
 │
-└── assets/
-    ├── images/                 # 人物頭像與插畫（未提供時自動套用預設 SVG 徽章）
-    └── audio/                  # 自訂背景音樂檔（可選，預設提供無版權問題的程式合成環境音）
+├── assets/
+│   ├── images/                 # 人物頭像與插畫（未提供時自動套用預設 SVG 徽章）
+│   └── audio/                  # 自訂背景音樂檔（可選，預設提供無版權問題的程式合成環境音）
+│
+└── docs/                       # 專案相關文件
 ```
 
 ---
@@ -143,30 +145,7 @@ chmod +x preview.sh
 
 ## ✍️ 故事模板預覽（給未來的協作者）
 
-每位人物對應一個 `.md` 檔，上方為角色設定（YAML），下方用 `## 節點ID` 與 `- [選項] -> 目標節點ID` 串接劇情分支：
-
-```markdown
----
-id: joan-of-arc
-name: 聖女貞德
-title: 奧爾良的少女
-theme: female-legends
-era: 1412–1431｜百年戰爭・法國
-mbti: ENFJ
-traits: [堅定信念, 行動派, 感召力]
-avatar: assets/images/joan-of-arc.png
-summary: 十七歲率軍解圍奧爾良的農家少女，以信仰與勇氣改寫百年戰爭局勢。
-quote: "我不怕，我就是為此而生的。"
-estimatedMinutes: 7
----
-
-## start
-### 奧爾良的呼喚
-1429 年的法國風雨飄搖...
-
-- [用堅定的信念說服王儲交出兵權] -> persuade_prince
-- [先向將領證明自己的膽識] -> prove_soldiers
-```
+詳細的新增步驟、YAML 欄位說明與完整模板，請參考：[新增人物故事指南](docs/adding-stories.md)
 
 ---
 
