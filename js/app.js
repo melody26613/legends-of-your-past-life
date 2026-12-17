@@ -341,7 +341,7 @@ function renderHomeView() {
         </div>
       </div>
       ${
-        themeStories.length
+        !isStealthSkin() && themeStories.length
           ? `<div class="hero-visual" aria-label="${escapeHtml(t('home.featuredTitle'))}">
               ${themeStories
                 .slice(0, 3)
