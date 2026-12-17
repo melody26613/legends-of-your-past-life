@@ -72,11 +72,11 @@ async function fetchJson(path) {
   return res.json();
 }
 
-async function loadStoryForLang(storyId, lang) {
+async function loadStoryForLang(storyId, lang, category) {
   const tryOrder = lang === 'en' ? ['en', 'zh'] : ['zh'];
   for (const l of tryOrder) {
     try {
-      const res = await fetch(`stories/${l}/${storyId}.md`);
+      const res = await fetch(`stories/${category}/${l}/${storyId}.md`);
       if (res.ok) {
         const text = await res.text();
         const parsed = parseStoryMarkdown(text, storyId);
@@ -94,8 +94,8 @@ async function loadStoryForLang(storyId, lang) {
 async function loadAllStories() {
   const lang = state.i18n.getLang();
   const entries = await Promise.all(
-    state.storyIds.map(async (id) => {
-      const parsed = await loadStoryForLang(id, lang);
+    state.storyIds.map(async ({ id, category }) => {
+      const parsed = await loadStoryForLang(id, lang, category);
       return [id, parsed];
     })
   );
@@ -1353,7 +1353,9 @@ async function init() {
     state.i18n = new I18n(i18nDict);
     state.i18n.setLang(state.i18n.getLang());
     state.themes = themes;
-    state.storyIds = indexData.stories || [];
+    state.storyIds = Object.entries(indexData).flatMap(([category, ids]) =>
+      Array.isArray(ids) ? ids.map((id) => ({ id, category })) : []
+    );
     state.questionsData = questionsData;
 
     await loadAllStories();
