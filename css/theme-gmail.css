@@ -56,7 +56,7 @@
   max-width: 520px;
   height: 40px;
   background: #eaf1fb;
-  border-radius: 999px;
+  border-radius: 8px;
   padding: 0 1rem;
   display: flex;
   align-items: center;
@@ -75,10 +75,12 @@
 [data-skin="gmail"] .skin-switcher {
   background: #e9eef6;
   border: 1px solid #d3dbe8;
+  border-radius: 8px;
 }
 
 [data-skin="gmail"] .skin-btn {
   color: #444746;
+  border-radius: 6px;
 }
 
 [data-skin="gmail"] .skin-btn.is-active {
@@ -89,6 +91,7 @@
 [data-skin="gmail"] .control-pill {
   background: #e9eef6;
   color: #444746;
+  border-radius: 8px;
 }
 
 [data-skin="gmail"] .gmail-body {
@@ -110,7 +113,7 @@
   background: #c2e7ff;
   color: #001d35;
   padding: 0.85rem 1.25rem;
-  border-radius: 16px;
+  border-radius: 8px;
   font-weight: 600;
   font-size: 0.9rem;
   margin-bottom: 0.9rem;
@@ -136,7 +139,7 @@
   align-items: center;
   justify-content: space-between;
   padding: 0.5rem 0.9rem;
-  border-radius: 999px;
+  border-radius: 8px;
   font-size: 0.88rem;
   color: #444746;
   text-align: left;
@@ -309,6 +312,29 @@
 [data-skin="gmail"] .stealth-avatar {
   background: #0b57d0;
   color: #fff;
+}
+
+[data-skin="gmail"] .stealth-avatar.portrait-sm {
+  width: 36px;
+  height: 36px;
+  font-size: 0.82rem;
+}
+
+[data-skin="gmail"] .stealth-avatar.portrait-md {
+  width: 56px;
+  height: 56px;
+  font-size: 1.25rem;
+}
+
+[data-skin="gmail"] .stealth-avatar.portrait-lg {
+  width: 72px;
+  height: 72px;
+  font-size: 1.5rem;
+}
+
+[data-skin="gmail"] .matched-card-top {
+  gap: 12px;
+  align-items: flex-start;
 }
 
 [data-skin="gmail"] .pill-mbti,

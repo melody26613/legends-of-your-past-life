@@ -40,7 +40,14 @@ a {
 }
 
 .loading-crest {
-  font-size: 2rem;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid currentColor;
+  font-size: 1.25rem;
   animation: pulse 1.6s infinite ease-in-out;
 }
 
@@ -75,7 +82,7 @@ a {
   font-size: 0.78rem;
   font-weight: 500;
   white-space: nowrap;
-  transition: all 0.18s ease;
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
 }
 
 .control-pill {
@@ -87,7 +94,7 @@ a {
   font-size: 0.78rem;
   font-weight: 500;
   white-space: nowrap;
-  transition: all 0.18s ease;
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
 }
 
 .control-pill.is-disabled {
@@ -102,8 +109,8 @@ a {
   justify-content: center;
   gap: 0.15rem;
   padding: 0.65rem 1.25rem;
-  border-radius: 10px;
-  font-weight: 600;
+  border-radius: 8px;
+  font-weight: 500;
   text-decoration: none;
   transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
 }
@@ -213,10 +220,10 @@ a {
   align-items: center;
   gap: 0.45rem;
   padding: 0.55rem 1.05rem;
-  border-radius: 999px;
+  border-radius: 8px;
   font-size: 0.92rem;
   font-weight: 600;
-  transition: all 0.18s ease;
+  transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
 }
 
 .theme-tab.is-locked {
@@ -226,7 +233,7 @@ a {
 .tab-badge {
   font-size: 0.7rem;
   padding: 0.1rem 0.45rem;
-  border-radius: 999px;
+  border-radius: 6px;
   font-weight: 600;
 }
 
@@ -310,7 +317,7 @@ a {
 }
 
 .legend-card:hover {
-  transform: translateY(-2px);
+  border-color: #b58d4c;
 }
 
 .legend-card-head {
@@ -435,7 +442,7 @@ a {
 
 .progress-bar {
   height: 8px;
-  border-radius: 999px;
+  border-radius: 4px;
   overflow: hidden;
 }
 
@@ -477,7 +484,7 @@ a {
   text-align: left;
   padding: 1rem 1.1rem;
   border-radius: 12px;
-  transition: all 0.16s ease;
+  transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
 }
 
 .option-key {
@@ -528,8 +535,8 @@ a {
 
 .result-mbti-badge {
   font-size: 1.85rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
+  font-weight: 700;
+  letter-spacing: 0;
   padding: 0.45rem 1.1rem;
   border-radius: 12px;
 }
@@ -580,7 +587,7 @@ a {
 
 .axis-track {
   height: 10px;
-  border-radius: 999px;
+  border-radius: 4px;
   position: relative;
   overflow: hidden;
 }
@@ -845,7 +852,7 @@ a {
   font-size: 0.98rem;
   font-weight: 600;
   line-height: 1.5;
-  transition: all 0.16s ease;
+  transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
 }
 
 .choice-arrow {
@@ -877,19 +884,19 @@ a {
 
 .ending-badge {
   padding: 0.28rem 0.75rem;
-  border-radius: 999px;
+  border-radius: 6px;
   font-size: 0.82rem;
   font-weight: 700;
 }
 
 .non-historical-badge {
   padding: 0.28rem 0.78rem;
-  border-radius: 999px;
+  border-radius: 6px;
   font-size: 0.82rem;
   font-weight: 800;
   background: #b45309;
   color: #fffbeb;
-  letter-spacing: 0.03em;
+  letter-spacing: 0;
 }
 
 .non-historical-notice {
@@ -1017,7 +1024,8 @@ a {
 /* Mobile Responsive */
 @media (max-width: 680px) {
   .hero-panel {
-    padding: 1.35rem;
+    grid-template-columns: 1fr;
+    padding: 24px;
   }
 
   .btn-lg {

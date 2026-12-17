@@ -52,10 +52,12 @@
 
 [data-skin="outlook"] .skin-switcher {
   background: rgba(255, 255, 255, 0.16);
+  border-radius: 8px;
 }
 
 [data-skin="outlook"] .skin-btn {
   color: #e8f3fc;
+  border-radius: 6px;
 }
 
 [data-skin="outlook"] .skin-btn.is-active {
@@ -66,6 +68,7 @@
 [data-skin="outlook"] .control-pill {
   background: rgba(255, 255, 255, 0.16);
   color: #ffffff;
+  border-radius: 8px;
 }
 
 [data-skin="outlook"] .outlook-body {
@@ -323,6 +326,29 @@
 [data-skin="outlook"] .stealth-avatar {
   background: #0f6cbd;
   color: #fff;
+}
+
+[data-skin="outlook"] .stealth-avatar.portrait-sm {
+  width: 36px;
+  height: 36px;
+  font-size: 0.82rem;
+}
+
+[data-skin="outlook"] .stealth-avatar.portrait-md {
+  width: 56px;
+  height: 56px;
+  font-size: 1.25rem;
+}
+
+[data-skin="outlook"] .stealth-avatar.portrait-lg {
+  width: 72px;
+  height: 72px;
+  font-size: 1.5rem;
+}
+
+[data-skin="outlook"] .matched-card-top {
+  gap: 12px;
+  align-items: flex-start;
 }
 
 [data-skin="outlook"] .pill-mbti,

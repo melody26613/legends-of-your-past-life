@@ -325,19 +325,42 @@ function renderHomeView() {
   return `
     ${stealthHeader}
     <section class="hero-panel">
-      <p class="hero-eyebrow">${escapeHtml(t('home.eyebrow'))}</p>
-      <h1 class="hero-title">${escapeHtml(t('home.heroTitle'))}</h1>
-      <p class="hero-desc">${escapeHtml(t('home.heroDesc'))}</p>
-      <div class="hero-actions">
-        <button type="button" class="btn btn-primary btn-lg" data-nav="#/quiz">
-          <span class="btn-main-text">${escapeHtml(t('home.ctaQuiz'))}</span>
-          <span class="btn-sub-text">${escapeHtml(t('home.ctaQuizSub'))}</span>
-        </button>
-        <button type="button" class="btn btn-secondary btn-lg" data-nav="#/stories">
-          <span class="btn-main-text">${escapeHtml(t('home.ctaStories'))}</span>
-          <span class="btn-sub-text">${escapeHtml(t('home.ctaStoriesSub'))}</span>
-        </button>
+      <div class="hero-copy">
+        <p class="hero-eyebrow">${escapeHtml(t('home.eyebrow'))}</p>
+        <h1 class="hero-title">${escapeHtml(t('home.heroTitle'))}</h1>
+        <p class="hero-desc">${escapeHtml(t('home.heroDesc'))}</p>
+        <div class="hero-actions">
+          <button type="button" class="btn btn-primary btn-lg" data-nav="#/quiz">
+            <span class="btn-main-text">${escapeHtml(t('home.ctaQuiz'))}</span>
+            <span class="btn-sub-text">${escapeHtml(t('home.ctaQuizSub'))}</span>
+          </button>
+          <button type="button" class="btn btn-secondary btn-lg" data-nav="#/stories">
+            <span class="btn-main-text">${escapeHtml(t('home.ctaStories'))}</span>
+            <span class="btn-sub-text">${escapeHtml(t('home.ctaStoriesSub'))}</span>
+          </button>
+        </div>
       </div>
+      ${
+        themeStories.length
+          ? `<div class="hero-visual" aria-label="${escapeHtml(t('home.featuredTitle'))}">
+              ${themeStories
+                .slice(0, 3)
+                .map(
+                  (story, index) => `
+                    <div class="hero-portrait-card hero-portrait-card-${index + 1}">
+                      ${renderPortraitHtml(story, 'portrait-md')}
+                      <div>
+                        <strong>${escapeHtml(story.meta.name)}</strong>
+                        <span>${escapeHtml(story.meta.era || '')}</span>
+                      </div>
+                    </div>
+                  `
+                )
+                .join('')}
+              <div class="hero-archive-line" aria-hidden="true"></div>
+            </div>`
+          : ''
+      }
     </section>
 
     <section class="theme-section">
@@ -760,7 +783,7 @@ function renderStoryReaderView() {
             .map(
               (ch, idx) => `
             <button type="button" class="choice-btn" data-story-choice="${idx}">
-              <span class="choice-arrow">✦</span>
+              <span class="choice-arrow" aria-hidden="true">→</span>
               <span>${escapeHtml(ch.label)}</span>
             </button>
           `
@@ -878,7 +901,6 @@ function renderToolbarControlsHtml() {
         class="control-pill ${audioPlaying ? 'is-playing' : ''} ${stealth ? 'is-disabled' : ''}"
         title="${escapeHtml(stealth ? t('audio.mutedByStealth') : '')}"
       >
-        ${stealth ? '🔇' : audioPlaying ? '🔊' : '🔈'}
         <span>${escapeHtml(stealth ? t('audio.mutedByStealth') : audioPlaying ? t('audio.on') : t('audio.off'))}</span>
       </button>
       <button type="button" id="lang-toggle-btn" class="control-pill" title="${escapeHtml(t('lang.label'))}">
@@ -897,7 +919,7 @@ function renderParchmentShell(mainHtml) {
       <header class="site-header">
         <div class="header-inner">
           <a href="#/" class="brand-link" data-nav="#/">
-            <span class="brand-crest">✦</span>
+            <span class="brand-crest" aria-hidden="true">傳</span>
             <span class="brand-text">
               <strong>${escapeHtml(t('siteTitle'))}</strong>
               <small>${escapeHtml(t('siteSubtitle'))}</small>
@@ -935,27 +957,27 @@ function renderStealthSidebarItemsHtml() {
   const count = Object.values(state.stories).filter((s) => s.meta.theme === state.activeTheme).length;
 
   return `
-    <button type="button" class="mail-compose-btn" data-nav="#/quiz">✎ ${escapeHtml(t('stealth.compose'))}</button>
+    <button type="button" class="mail-compose-btn" data-nav="#/quiz">${escapeHtml(t('stealth.compose'))}</button>
     <ul class="mail-folders">
       <li>
         <button type="button" class="mail-folder-btn ${r === 'home' ? 'is-active' : ''}" data-nav="#/">
-          <span>📥 ${escapeHtml(t('stealth.inbox'))}</span>
+          <span>${escapeHtml(t('stealth.inbox'))}</span>
           <span class="folder-count">${count}</span>
         </button>
       </li>
       <li>
         <button type="button" class="mail-folder-btn ${r === 'quiz' ? 'is-active' : ''}" data-nav="#/quiz">
-          <span>⭐ ${escapeHtml(t('stealth.starred'))}</span>
+          <span>${escapeHtml(t('stealth.starred'))}</span>
         </button>
       </li>
       <li>
         <button type="button" class="mail-folder-btn ${r === 'stories' || r === 'story' ? 'is-active' : ''}" data-nav="#/stories">
-          <span>📁 ${escapeHtml(t('stealth.archive'))}</span>
+          <span>${escapeHtml(t('stealth.archive'))}</span>
         </button>
       </li>
       <li>
         <button type="button" class="mail-folder-btn ${r === 'about' ? 'is-active' : ''}" data-nav="#/about">
-          <span>📝 ${escapeHtml(t('stealth.drafts'))}</span>
+          <span>${escapeHtml(t('stealth.drafts'))}</span>
         </button>
       </li>
     </ul>
