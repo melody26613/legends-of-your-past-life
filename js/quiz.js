@@ -2,6 +2,44 @@
  * MBTI 12-question calculation and theme-scoped character matcher.
  */
 
+const QUIZ_STORAGE_KEY = 'lpl_quiz_result_v1';
+
+export function saveQuizResult(result) {
+  try {
+    if (!result || !result.type || !result.percentages) return;
+    localStorage.setItem(QUIZ_STORAGE_KEY, JSON.stringify(result));
+  } catch {
+    // Ignore storage quota or privacy-mode errors
+  }
+}
+
+export function loadQuizResult() {
+  try {
+    const raw = localStorage.getItem(QUIZ_STORAGE_KEY);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (
+      parsed &&
+      /^[EI][SN][TF][JP]$/.test(parsed.type) &&
+      parsed.percentages &&
+      typeof parsed.percentages === 'object'
+    ) {
+      return parsed;
+    }
+    return null;
+  } catch {
+    return null;
+  }
+}
+
+export function clearQuizResult() {
+  try {
+    localStorage.removeItem(QUIZ_STORAGE_KEY);
+  } catch {
+    // Ignore storage errors
+  }
+}
+
 export function calculateMbtiResult(questions, answers) {
   const counts = { E: 0, I: 0, S: 0, N: 0, T: 0, F: 0, J: 0, P: 0 };
 

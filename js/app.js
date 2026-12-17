@@ -1,6 +1,12 @@
 import { I18n } from './i18n.js';
 import { parseStoryMarkdown, renderStoryParagraphHtml } from './story-parser.js';
-import { calculateMbtiResult, matchCharactersByTheme } from './quiz.js';
+import {
+  calculateMbtiResult,
+  matchCharactersByTheme,
+  saveQuizResult,
+  loadQuizResult,
+  clearQuizResult,
+} from './quiz.js';
 import { StoryEngine } from './story-engine.js';
 import { AmbientAudioController } from './audio.js';
 import { buildQuizSharePayload, renderMbtiShareCardPreview } from './share-card.js';
@@ -1172,6 +1178,7 @@ function bindEvents() {
       } else {
         const res = calculateMbtiResult(questions, state.quiz.answers);
         state.quiz.result = res;
+        saveQuizResult(res);
         state.quiz.matches = matchCharactersByTheme(
           res,
           state.stories,
@@ -1196,6 +1203,7 @@ function bindEvents() {
   }
 
   const resetQuiz = () => {
+    clearQuizResult();
     state.quiz = {
       step: 0,
       answers: [],
@@ -1407,6 +1415,19 @@ async function init() {
     state.questionsData = questionsData;
 
     await loadAllStories();
+
+    const savedQuiz = loadQuizResult();
+    if (savedQuiz) {
+      state.quiz.result = savedQuiz;
+      state.quiz.matches = matchCharactersByTheme(
+        savedQuiz,
+        state.stories,
+        state.activeTheme
+      );
+      if (!isStealthSkin()) {
+        generateShareCardPreviewIfNeeded();
+      }
+    }
 
     applySkinEffects(false);
 
