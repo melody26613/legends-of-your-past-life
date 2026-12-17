@@ -66,6 +66,42 @@ function showToast(message) {
   }, 2600);
 }
 
+async function copyTextToClipboard(text) {
+  // 1. use modern Clipboard API first (for HTTPS / localhost)
+  if (navigator.clipboard && window.isSecureContext) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch {
+      // go to fallback
+    }
+  }
+
+  // 2. Fallback: use textarea + execCommand('copy') (for HTTP and iOS Safari)
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.setAttribute('readonly', '');
+  ta.style.position = 'fixed';
+  ta.style.top = '-9999px';
+  ta.style.left = '-9999px';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+
+  // iOS Safari need to set range
+  ta.focus();
+  ta.select();
+  ta.setSelectionRange(0, text.length);
+
+  let ok = false;
+  try {
+    ok = document.execCommand('copy');
+  } catch {
+    ok = false;
+  }
+  document.body.removeChild(ta);
+  return ok;
+}
+
 async function fetchJson(path) {
   const res = await fetch(path);
   if (!res.ok) throw new Error(`Failed to fetch ${path}: ${res.status}`);
@@ -159,6 +195,10 @@ function setSkin(nextSkin) {
   state.skin = nextSkin;
   applySkinEffects(!prevStealth && isStealthSkin());
   render();
+
+  if (!isStealthSkin() && state.quiz.result && !state.quiz.sharePreviewUrl) {
+    generateShareCardPreviewIfNeeded();
+  }
 }
 
 function renderPortraitHtml(story, sizeClass = 'portrait-md') {
@@ -424,38 +464,39 @@ function renderQuizResultView() {
     ['J', 'P'],
   ];
   const dimLabels = t('quiz.resultDimensionLabels');
+  const stealth = isStealthSkin();
 
   const sharePayload = buildQuizSharePayload({
     lang,
-    activeTheme: state.activeTheme,
     mbtiResult: res,
     mbtiDesc: descObj,
     primaryMatch: matches[0],
   });
 
-  const shareBoxHtml = state.quiz.showShareBox
+  // 非隱私模式直接顯示圖卡；隱私模式需按按鈕產生 sharePreviewUrl 後才顯示
+  const shouldShowCard = !stealth || Boolean(state.quiz.sharePreviewUrl);
+  const cardPreviewHtml = shouldShowCard
     ? `
       <div class="share-preview-box">
-        <h4>${escapeHtml(t('quiz.shareBoxTitle'))}</h4>
-        <div class="share-links-grid">
-          <div class="share-link-row">
-            <span class="share-link-label">${escapeHtml(t('quiz.shareResultLinkLabel'))}</span>
-            <a href="${escapeHtml(sharePayload.resultUrl)}" class="share-link-url" target="_blank" rel="noopener noreferrer">${escapeHtml(sharePayload.resultUrl)}</a>
-          </div>
-          <div class="share-link-row">
-            <span class="share-link-label">${escapeHtml(t('quiz.shareImageLinkLabel'))}</span>
-            <a href="${escapeHtml(sharePayload.imageUrl)}" class="share-link-url" target="_blank" rel="noopener noreferrer">${escapeHtml(sharePayload.imageUrl)}</a>
-          </div>
-        </div>
-        <textarea class="share-text-preview" readonly rows="5">${escapeHtml(sharePayload.text)}</textarea>
         ${
           state.quiz.sharePreviewUrl
             ? `<div class="share-card-img-wrap"><img src="${state.quiz.sharePreviewUrl}" alt="Result Share Card" class="share-card-preview-img" /></div>`
+            : `<p class="share-card-loading">正在產生圖卡預覽…</p>`
+        }
+        ${
+          state.quiz.showShareBox
+            ? `<textarea class="share-text-preview" readonly rows="4">${escapeHtml(sharePayload.text)}</textarea>`
             : ''
         }
       </div>
     `
-    : '';
+    : state.quiz.showShareBox
+      ? `
+      <div class="share-preview-box">
+        <textarea class="share-text-preview" readonly rows="4">${escapeHtml(sharePayload.text)}</textarea>
+      </div>
+    `
+      : '';
 
   return `
     <section class="result-container">
@@ -493,14 +534,17 @@ function renderQuizResultView() {
           <button type="button" class="btn btn-primary" id="copy-share-all-btn">
             ${escapeHtml(t('quiz.shareCopyAllBtn'))}
           </button>
-          <button type="button" class="btn btn-secondary" id="copy-image-link-btn">
-            ${escapeHtml(t('quiz.shareCopyImageLinkBtn'))}
-          </button>
-          <button type="button" class="btn btn-secondary" id="preview-share-card-btn">
-            ${escapeHtml(t('quiz.shareNativeBtn'))}
-          </button>
+          ${
+            stealth && !state.quiz.sharePreviewUrl
+              ? `
+                <button type="button" class="btn btn-secondary" id="preview-share-card-btn">
+                  ${escapeHtml(t('quiz.shareNativeBtn'))}
+                </button>
+              `
+              : ''
+          }
         </div>
-        ${shareBoxHtml}
+        ${cardPreviewHtml}
         <p class="disclaimer-inline">${escapeHtml(t('quiz.disclaimer'))}</p>
       </div>
 
@@ -548,6 +592,36 @@ function renderQuizResultView() {
       </div>
     </section>
   `;
+}
+
+async function generateShareCardPreviewIfNeeded(force = false) {
+  const res = state.quiz.result;
+  const primaryMatch = state.quiz.matches[0];
+  if (!res || !primaryMatch) return;
+  if (!force && (isStealthSkin() || state.quiz.sharePreviewUrl)) return;
+
+  const lang = state.i18n.getLang();
+  const themeObj = state.themes.find((th) => th.id === state.activeTheme);
+  const themeLabel = themeObj ? state.i18n.pick(themeObj.label) : '';
+  const mbtiDesc = state.questionsData.mbtiDescriptions[res.type]?.[lang] || {
+    title: res.type,
+  };
+
+  try {
+    const { dataUrl, blob } = await renderMbtiShareCardPreview({
+      lang,
+      themeLabel,
+      mbtiResult: res,
+      mbtiDesc,
+      primaryMatch,
+    });
+    state.quiz.sharePreviewUrl = dataUrl;
+    render();
+    return { dataUrl, blob };
+  } catch (err) {
+    console.error(err);
+    return null;
+  }
 }
 
 function renderStoryReaderView() {
@@ -1103,6 +1177,8 @@ function bindEvents() {
           state.stories,
           state.activeTheme
         );
+        state.quiz.sharePreviewUrl = '';
+        generateShareCardPreviewIfNeeded();
       }
       render();
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -1141,7 +1217,7 @@ function bindEvents() {
   const retakeBtn = document.getElementById('retake-quiz-btn');
   if (retakeBtn) retakeBtn.addEventListener('click', resetQuiz);
 
-  // Share buttons (text + link, no forced download)
+  // Share buttons (text only, no links)
   const getShareContext = () => {
     const lang = state.i18n.getLang();
     const res = state.quiz.result;
@@ -1154,7 +1230,6 @@ function bindEvents() {
     };
     const payload = buildQuizSharePayload({
       lang,
-      activeTheme: state.activeTheme,
       mbtiResult: res,
       mbtiDesc,
       primaryMatch,
@@ -1168,27 +1243,9 @@ function bindEvents() {
       const ctx = getShareContext();
       if (!ctx) return;
       state.quiz.showShareBox = true;
-      try {
-        await navigator.clipboard.writeText(ctx.payload.text);
+      const copied = await copyTextToClipboard(ctx.payload.text);
+      if (copied) {
         showToast(state.i18n.t('quiz.shareCopied'));
-      } catch {
-        // Box remains open so user can copy manually
-      }
-      render();
-    });
-  }
-
-  const copyImgLinkBtn = document.getElementById('copy-image-link-btn');
-  if (copyImgLinkBtn) {
-    copyImgLinkBtn.addEventListener('click', async () => {
-      const ctx = getShareContext();
-      if (!ctx) return;
-      state.quiz.showShareBox = true;
-      try {
-        await navigator.clipboard.writeText(ctx.payload.imageUrl);
-        showToast(state.i18n.t('quiz.shareImageCopied'));
-      } catch {
-        // Box remains open so user can copy manually
       }
       render();
     });
@@ -1199,41 +1256,32 @@ function bindEvents() {
     previewCardBtn.addEventListener('click', async () => {
       const ctx = getShareContext();
       if (!ctx) return;
-      try {
-        const { dataUrl, blob } = await renderMbtiShareCardPreview({
-          lang: ctx.lang,
-          themeLabel: ctx.themeLabel,
-          mbtiResult: ctx.res,
-          mbtiDesc: ctx.mbtiDesc,
-          primaryMatch: ctx.primaryMatch,
-        });
-        state.quiz.sharePreviewUrl = dataUrl;
-        state.quiz.showShareBox = true;
-        render();
-
-        if (navigator.share) {
-          const shareData = {
-            title: state.i18n.t('siteTitle'),
-            text: ctx.payload.text,
-            url: ctx.payload.resultUrl,
-          };
-          if (blob && navigator.canShare) {
-            const file = new File([blob], `legends-${ctx.res.type}.png`, { type: 'image/png' });
-            if (navigator.canShare({ files: [file] })) {
-              shareData.files = [file];
-            }
-          }
-          try {
-            await navigator.share(shareData);
-          } catch {
-            // User dismissed native share sheet; preview box stays visible
-          }
-        } else {
-          showToast(state.i18n.t('quiz.sharePreviewReady'));
-        }
-      } catch (err) {
-        console.error(err);
+      const result = await generateShareCardPreviewIfNeeded(true);
+      if (!result) {
         showToast(state.i18n.t('quiz.shareError'));
+        return;
+      }
+      state.quiz.showShareBox = true;
+      render();
+
+      if (navigator.share) {
+        const shareData = {
+          title: state.i18n.t('siteTitle'),
+          text: ctx.payload.text,
+        };
+        if (result.blob && navigator.canShare) {
+          const file = new File([result.blob], `legends-${ctx.res.type}.png`, { type: 'image/png' });
+          if (navigator.canShare({ files: [file] })) {
+            shareData.files = [file];
+          }
+        }
+        try {
+          await navigator.share(shareData);
+        } catch {
+          // User dismissed native share sheet; preview box stays visible
+        }
+      } else {
+        showToast(state.i18n.t('quiz.sharePreviewReady'));
       }
     });
   }

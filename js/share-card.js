@@ -35,22 +35,14 @@ function wrapTextLines(ctx, text, maxWidth) {
 
 export function buildQuizSharePayload({
   lang,
-  activeTheme,
   mbtiResult,
   mbtiDesc,
   primaryMatch,
 }) {
-  const baseHref = `${window.location.origin}${window.location.pathname}`;
-  const pct = mbtiResult.percentages;
-  const pStr = [pct.E, pct.S, pct.T, pct.J].join(',');
-  const resultUrl = `${baseHref}#/quiz?type=${encodeURIComponent(mbtiResult.type)}&p=${encodeURIComponent(pStr)}&theme=${encodeURIComponent(activeTheme)}`;
-
-  const avatarRel = primaryMatch?.story?.meta?.avatar || '';
-  const imageUrl = avatarRel ? new URL(avatarRel, baseHref).href : baseHref;
-
   const charName = primaryMatch?.story?.meta?.name || '';
   const charTitle = primaryMatch?.story?.meta?.title || '';
   const quote = primaryMatch?.story?.meta?.quote || '';
+  const siteUrl = 'https://melody26613.github.io/legends-of-your-past-life';
 
   const text =
     lang === 'en'
@@ -58,8 +50,7 @@ export function buildQuizSharePayload({
           `In "Legends of Your Past Life", my soul archetype is ${mbtiResult.type} (${mbtiDesc.title})!`,
           `Closest Historical Figure: ${charName}${charTitle ? ` — ${charTitle}` : ''}`,
           quote ? `"${quote}"` : '',
-          `Result Link: ${resultUrl}`,
-          `Portrait Image: ${imageUrl}`,
+          `Play now: ${siteUrl}`,
         ]
           .filter(Boolean)
           .join('\n')
@@ -67,17 +58,12 @@ export function buildQuizSharePayload({
           `我在《你的前世傳奇》測出前世原型是 ${mbtiResult.type}（${mbtiDesc.title}）！`,
           `靈魂最契合的歷史人物：【${charName}${charTitle ? ` — ${charTitle}` : ''}】`,
           quote ? `「${quote}」` : '',
-          `測驗結果連結：${resultUrl}`,
-          `人物圖片連結：${imageUrl}`,
+          `快來測測你的前世：${siteUrl}`,
         ]
           .filter(Boolean)
           .join('\n');
 
-  return {
-    text,
-    resultUrl,
-    imageUrl,
-  };
+  return { text };
 }
 
 export async function renderMbtiShareCardPreview({
