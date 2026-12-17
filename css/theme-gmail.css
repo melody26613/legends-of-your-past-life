@@ -2,7 +2,7 @@
 [data-skin="gmail"] body {
   background: #f6f8fc;
   color: #1f1f1f;
-  font-family: "Google Sans", "Noto Sans TC", "Segoe UI", Roboto, Arial, sans-serif;
+  font-family: "Microsoft JhengHei", "微軟正黑體", "Google Sans", "Noto Sans TC", "Segoe UI", Roboto, Arial, sans-serif;
 }
 
 [data-skin="gmail"] .gmail-shell {
@@ -366,9 +366,22 @@
 }
 
 @media (max-width: 900px) {
-  .gmail-sidebar,
-  .gmail-search {
+  [data-skin="gmail"] .gmail-sidebar,
+  [data-skin="gmail"] .gmail-search {
     display: none;
+  }
+
+  [data-skin="gmail"] .gmail-topbar {
+    height: auto;
+    min-height: 56px;
+    padding: 0.6rem 0.75rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  [data-skin="gmail"] .toolbar-controls {
+    width: 100%;
+    justify-content: flex-start;
   }
 
   [data-skin="gmail"] .gmail-body {

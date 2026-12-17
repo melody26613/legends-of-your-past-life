@@ -2,7 +2,7 @@
 [data-skin="outlook"] body {
   background: #f3f2f1;
   color: #201f1e;
-  font-family: "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", system-ui, sans-serif;
+  font-family: "Microsoft JhengHei", "微軟正黑體", "Segoe UI", "Noto Sans TC", system-ui, sans-serif;
 }
 
 [data-skin="outlook"] .outlook-shell {
@@ -383,21 +383,40 @@
   [data-skin="outlook"] .outlook-search {
     display: none;
   }
+
+  [data-skin="outlook"] .outlook-topbar {
+    height: auto;
+    min-height: 48px;
+    padding: 0.6rem 0.75rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  [data-skin="outlook"] .toolbar-controls {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
   [data-skin="outlook"] .outlook-body {
     grid-template-columns: 1fr;
   }
+
   [data-skin="outlook"] .outlook-shell.mobile-show-detail .outlook-list-pane {
     display: none;
   }
+
   [data-skin="outlook"] .outlook-shell.mobile-show-list .outlook-reading-pane {
     display: none;
   }
+
   [data-skin="outlook"] .outlook-mobile-bar {
     display: block;
   }
+
   [data-skin="outlook"] .outlook-reading-pane {
     padding: 0.65rem;
   }
+
   [data-skin="outlook"] .outlook-paper {
     padding: 1rem;
   }
