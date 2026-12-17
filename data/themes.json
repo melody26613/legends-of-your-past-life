@@ -17,11 +17,11 @@
       "zh": "男性傳奇",
       "en": "Legendary Men"
     },
-    "comingSoonText": {
-      "zh": "敬請期待！「男性傳奇」人物篇章正在籌備中。",
-      "en": "Coming soon! The Legendary Men collection is currently in preparation."
+    "description": {
+      "zh": "開創時代秩序、突破思想邊界與改寫歷史走向的非凡男性。",
+      "en": "Legendary men who advanced civilization, defied the limits of their era, and altered the course of history."
     },
-    "enabled": false
+    "enabled": true
   },
   {
     "id": "mythology",

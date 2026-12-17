@@ -18,5 +18,25 @@
     "eva-peron",
     "corazon-aquino",
     "helen-keller"
+  ],
+  "male": [
+    "alan-turing",
+    "alexander-the-great",
+    "genghis-khan",
+    "george-washington",
+    "giacomo-casanova",
+    "abraham-lincoln",
+    "julius-caesar",
+    "leonardo-da-vinci",
+    "mahatma-gandhi",
+    "miyamoto-musashi",
+    "nelson-mandela",
+    "nikola-tesla",
+    "qin-shi-huang",
+    "sima-qian",
+    "su-shi",
+    "vincent-van-gogh",
+    "wolfgang-amadeus-mozart",
+    "xuanzang"
   ]
 }
