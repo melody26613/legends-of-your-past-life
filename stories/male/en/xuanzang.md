@@ -1,148 +1,154 @@
 ---
 id: xuanzang
 name: Xuanzang
-title: The Pilgrim Who Would Rather Die One Step West
-theme: male-legends
-era: 602–664｜Tang Dynasty Monk・Translator and Silk Road Traveler
+title: Tripitaka Master of the Tang
+theme: explorers-and-scholars
+era: 602–664｜Tang Dynasty・China to India
 mbti: ISFJ
 secondaryMbti: [INFJ, ISTJ]
-traits: [Steadfast Endurance, Humble Diligence, Devoted Mission]
-avatar: assets/images/male/xuanzang.svg
-mood: inspiring
-estimatedMinutes: 7
-summary: Defying an imperial travel ban to resolve contradictions in Buddhist scriptures, he crossed the deadly Gobi desert alone on a seventeen-year pilgrimage to India—refusing high political office afterward to spend his final years translating over 1,300 scrolls.
-quote: I would rather die taking one step west than live turning half a step back east.
+traits: [Steadfast Guardian, Rigorous Truth-Seeker, Compassionate & Faithful]
+avatar: assets/images/explorers/xuanzang.svg
+mood: contemplative
+estimatedMinutes: 8
+summary: Defying a Tang imperial ban to seek the original scriptures, he trekked 50,000 li alone over seventeen years. He returned not only with priceless texts, but with history's most detailed encyclopedia of the ancient Silk Road.
+quote: Better to die walking one step westward than to live taking half a step back east.
 ---
 
 ## start
-### Act I: Night Wind Beyond Jade Gate Pass, 627
-In the first year of Zhenguan (627 CE), the newly rising Tang Empire forbade private travel beyond its western frontier. At just twenty-six years old, you had already studied under renowned masters in Chang'an and Luoyang—yet the more you read, the deeper your confusion grew: different translations of the very same Buddhist concepts flatly contradicted one another.
+### Act I: Nightfall Outside Chang'an and the Imperial Ban
+In the first year of the Zhenguan era (627 CE), the newly founded Tang Empire imposed a strict decree to guard against Turkic forces in the west: **no citizen was permitted to leave the border without official consent**.
 
-“I must travel to India myself and read the original Sanskrit texts.”
+At just twenty-seven, you—monk Xuanzang—are already a respected young scholar in Chang'an. Yet one knot remains untangled in your heart: the Buddhist scriptures circulating in China come from countless translations that constantly contradict one another, leaving scholars locked in endless debate. You long to travel to *Tianzhu* (India), the birthplace of Buddhism, to find the original Sanskrit texts.
 
-The court rejected your petition, and your frightened companions backed out one by one. Late one night, leading a thin red horse beneath the final watchtower beyond Jade Gate Pass, the border officer spotted you—yet instead of arresting you, he looked at your clear eyes and murmured: “Master, beyond this gate lie eight hundred miles of waterless desert. Will you truly go?”
+Your formal petition to travel west was denied by the court. Tonight, autumn wind sweeps across the gates of Chang'an. Your pack holds only a few scrolls and dried rations. Step beyond this line, and you become a wanted fugitive. Stay behind, and the truth remains buried beneath flawed translations.
 
-- [Join your palms in a deep bow and answer calmly: “Until I reach India, I will never turn east.” Step into the dark] -> desert_vow
-- [Humbly ask the officer about watchtower spacing and hidden springs, memorizing every life-saving detail] -> careful_step
+- [Slip away under cover of darkness, traveling alone by night and hiding by day] -> slip_away
+- [Approach the border watchtower and speak honestly of your vow to seek the Dharma] -> watchtower_confrontation
 
-## desert_vow
-### Act II: Life and Death in the Eight-Hundred-Mile Desert
-The Moheyan Desert offered no birds in the sky and no beasts on the earth—only shifting dunes and sun-bleached bones left by earlier travelers.
+## slip_away
+### Act II: Eight Hundred Li of Shifting Sands
+Hiding by day and moving by night to evade patrol checkpoints, you reach the westernmost edge of the Tang Empire: the Jade Gate Pass. Yet the true trial has only just begun. Before you stretches the *Moheyan Desert* (the Gobi wasteland between modern Gansu and Xinjiang)—a desolate expanse with "no birds flying above, no beasts walking below, and no water or grass." Your only landmarks are the bleached bones and dried dung left by travelers who came before.
 
-On the third day, in a moment of haste, you accidentally spilled your leather waterskin, watching precious drops vanish into scorching sand. Walking four days and five nights without a single sip, your lips cracked and bled until exhaustion dropped you onto the dunes beneath the blazing sun.
+Beneath the scorching sun, your strength drains away. At your lowest moment, as you pause to drink, your hand slips. Your waterskin tumbles onto the sand, bursting open as every last drop of life-saving water vanishes into the blistering dunes.
 
-In the last flicker before darkness, you remembered your vow: **“I would rather die taking one step west than live turning half a step back east.”**
+In desperation, you recall your vow, yet your body pulls you back toward the last oasis. After barely a dozen steps eastward, you suddenly stop—
 
-- [Rise again in the cool night air on sheer conviction, trusting your thin red horse to lead you to a lifesaving oasis] -> gobi_miracle
-- [Quietly recite the *Heart Sutra* at the edge of heatstroke, letting go of fear until your mind clears like still water] -> heart_sutra
+- ["Better to die walking one step westward than to live taking half a step back east!" Turn your horse back toward the west.] -> desert_miracle
+- [Take shelter in the shadow of a dune to conserve strength and wait for nightfall to navigate by the stars] -> desert_patience
 
-## careful_step
-### Act II: The Gentle, Careful Seeker
-You refused reckless haste, tracking every watchtower and star path across the night sky. Yet the desert's cruelty still surpassed every plan: crossing the barren expanse, your waterskin overturned anyway, plunging you into four days and five nights without a drop to drink.
+## watchtower_confrontation
+### Act II: An Arrow at the First Watchtower
+Instead of circling wide around the border, you approach the first watchtower outside the Jade Gate Pass under darkness to draw water. Suddenly, an arrow whistles past your knee. A sentry shouts: "Who goes there?"
 
-When even your weary old horse halted with labored breath, you gently stroked its neck. If fate ended here, so be it; so long as breath remained, you would keep walking west.
+Dragged inside, you face Garrison Commander Wang Xiang. He raises a torch, eyeing your monk's robes with cold suspicion. "By imperial order, anyone who crosses the border without leave is executed without mercy. What business does a monk have wandering out in this godforsaken wasteland at midnight?"
 
-- [On the fifth night, the old horse suddenly bolted forward, carrying you miraculously to a clear desert spring] -> gobi_miracle
-- [Discover amid endless yellow sand the living meaning of “free from hindrance, free from fear”] -> heart_sutra
+- [Press your palms together calmly and confess your unwavering determination to seek the scriptures in India] -> guard_mercy
+- [Share the sutras you have copied and offer your clearest insights into the Dharma, hoping to move his heart] -> guard_mercy
 
-## gobi_miracle
-### Act III: The King of Gaochang's Plea
-Staggering alive out of the desert, you reached the oasis kingdom of Gaochang (near modern Turpan). King Qu Wentai revered you deeply—hosting grand feasts, then weeping as he begged you to stay forever as royal preceptor and abandon your westward journey.
+## guard_mercy
+### Act III: The King of Gaochang's Plea and a Sacred Vow
+To your astonishment, Commander Wang Xiang is a devout Buddhist. Moved deeply by your resolve, he not only spares you, but spends the night refilling your waterskins, packing rations, and drawing a route around the remaining watchtowers—allowing you to miraculously cross the eight-hundred-li desert.
 
-Facing gold and royal comfort, you replied only with quiet calm: “Your Majesty may keep my bones, but never my spirit.” With that, you sat cross-legged and **refused food and water for three full days and nights.**
+After enduring brutal hardship, you arrive in the prosperous Silk Road kingdom of *Gaochang* (modern Turpan, Xinjiang). King Qu Wentai admires you immensely and offers an extraordinary temptation: he wishes to name you National Preceptor, supported by the entire kingdom, if only you will stay in Gaochang forever.
 
-On the fourth morning, moved to tears by your resolve, the King finally relented—granting you thirty horses, four attendants, and royal letters of introduction to twenty-four kingdoms along the Silk Road.
+When you gently decline, his expression hardens. "Master, either you remain here, or I shall have my soldiers escort you back to Chang'an!" Facing a monarch who holds power over your life and death, your heart remains strangely calm—
 
-- [Thank the King warmly, cross the snow-crowned Pamir Mountains, and press south toward India's sacred lands] -> nalanda_path
-- [Carefully record the climate, customs, and distances of every kingdom along the way for future generations] -> records_journey
+- [Begin a hunger strike, refusing food and water for three full days to prove your resolve with your life] -> gaochang_vow
+- [Speak gently yet firmly, promising to return to Gaochang and lecture on the sutras for three years on your journey home] -> gaochang_vow
 
-## heart_sutra
-### Act III: Across Snow Peaks and Shifting Fire
-Sustained by quiet, water-like endurance, you stepped free of the deadly desert, parted from the king of Gaochang, and climbed the treacherous Tian Shan and Pamir ranges.
+## desert_miracle
+### Act III: A Desert Spring and a King's Demand
+Sustained by your vow to die rather than retreat, you endure four nights and five days in the sea of sand without a drop of water. Just as your consciousness fades and you nearly collapse from the saddle, your old horse suddenly catches a scent and bolts in a new direction. You follow for several li, and a miracle unfolds—lush green grass and a crystal-clear spring appear before your eyes. You have escaped death by a hair's breadth.
 
-Icy peaks pierced the clouds and sudden blizzards swallowed companions—yet every dawn you recited sutras faithfully and carefully shielded your growing bundles of Sanskrit manuscripts.
+Soon after, you reach the thriving oasis kingdom of *Gaochang*. Moved to tears by your journey, King Qu Wentai insists you stay to serve as the kingdom's spiritual master, threatening to block your path westward if you refuse.
 
-After nearly four years and tens of thousands of miles, you finally beheld Asia's greatest seat of Buddhist learning: **Nalanda Monastery.**
+Your heart aches with urgency—your pilgrimage has barely begun. You must persuade this fiercely devoted king to let you pass—
 
-- [Bow humbly beneath the century-old master Silabhadra, mastering Sanskrit and Yogacara philosophy from the ground up] -> nalanda_path
-- [Pair deep scriptural study with careful notes on Central and South Asian history and geography] -> records_journey
+- [Go on a hunger strike, telling him: "Your Majesty may detain my bones, but you cannot hold my spirit."] -> gaochang_vow
+- [Appeal to his heart, swearing brotherhood with the king and vowing to return for three years of teaching on your way home] -> gaochang_vow
 
-## nalanda_path
-### Act IV: Eighteen Days Undefeated at Kannauj
-During five years at Nalanda, you lit your lamp before dawn each day until you stood among the monastery's finest masters of Sanskrit and philosophy.
+## desert_patience
+### Act III: Beneath the Stars and the Dilemma in Gaochang
+You force yourself to stay composed, resting through the blazing noon hours and navigating by the cool night breeze and the North Star. Step by step, you survive the deadliest stretch of the desert until fortune leads you to a passing merchant caravan willing to share a few precious swallows of water.
 
-In 642 CE, King Harsha convened a grand assembly at Kannauj attended by eighteen kings and thousands of scholars. Hanging your thesis at the gate, you declared with humble resolve: **“If anyone can refute a single word here, I will gladly surrender my head.”**
+Soon afterward, you enter *Gaochang*. King Qu Wentai, an ardent Buddhist, is desperate to keep you at his court. He delivers an ultimatum: "If you do not stay, I will send you back to the Tang border under guard!"
 
-Eighteen full days passed—not one challenger broke your argument. All India hailed you as *Mahāyānadeva*. Yet at the peak of fame, your heart turned homeward toward Chang'an, still waiting for clear scriptures.
+Facing a ruler whose hospitality has turned into a cage, your tone remains gentle yet unyielding—
 
-- [Graciously decline royal gifts and honors, packing 657 Sanskrit texts onto the long road back east] -> return_tang
-- [Send an honest letter ahead to Emperor Taizong, confessing your illegal departure years before and begging pardon] -> royal_letter
+- [Close your eyes in silent meditation, refusing food and water for three days to reveal your unbreakable vow] -> gaochang_vow
+- [Explain sincerely that you seek the Dharma for all sentient beings, and promise to return for three years of preaching once your quest is done] -> gaochang_vow
 
-## records_journey
-### Act IV: Measuring Half of Asia on Foot
-You walked not merely as a monk, but as a patient observer—crossing Afghanistan, Pakistan, Kashmir, and the Ganges valley, noting city walls, weather, crops, and ancient legends. Centuries later, modern archaeologists relied on your book to rediscover Nalanda and Bodh Gaya.
+## gaochang_vow
+### Act IV: The Great Debate at Nalanda
+Your purity and resolve completely overwhelm King Qu Wentai. Weeping, he swears brotherhood with you, funding your journey with gold, horses, attendants, and twenty-four letters of introduction to open doors across Central Asia. He asks for only one promise in return: on your way home, you must return to Gaochang and preach for three years. You solemnly agree.
 
-After triumphing at Kannauj, India longed to keep the remarkable scholar from Tang—yet your promise pulled you steadily home.
+After crossing treacherous icy peaks and surviving bandit ambushes, in 631 CE you finally arrive at the pinnacle of Buddhist learning—**Nalanda Monastery** (in eastern India). Here dwell the greatest philosophical minds of the age. Studying under the centenarian master Silabhadra, you immerse yourself day and night in Sanskrit, finally unlocking the doctrinal puzzles that had haunted Chinese scholars for centuries.
 
-- [Carefully guard twenty horses carrying 657 priceless scrolls as you cross the Indus toward China] -> return_tang
-- [Send word ahead to Emperor Taizong before reaching Dunhuang, humbly asking forgiveness] -> royal_letter
+Five years later, your scholarship astounds all of India. King Harsha, the dominant ruler of northern India, convenes a grand assembly at Kanauj attended by kings of eighteen nations and thousands of scholars from rival schools. You post your treatise at the monastery gate with a fearless declaration: **"If anyone can find a single flawed word in my argument, I will cut off my head to apologize!"**
 
-## return_tang
-### Act V: One Quiet Lamp in Chang'an
-In 645 CE, when you stepped back through the gates of Chang'an, hundreds of thousands lined the streets with flowers and incense. The young monk who had slipped out in secret returned seventeen years later carrying truth home.
+For eighteen full days, not a single scholar dares step forward to refute you. Yet you have now been away from home for more than a decade, and China is ruled by the wise Emperor Taizong.
 
-Emperor Taizong admired your courage and learning so deeply that he repeatedly urged you to **leave monastic life and serve as a top minister** guiding the empire.
+- [Politely decline King Harsha's pleas to stay, departing for home with 657 priceless Sanskrit manuscripts] -> return_to_chang_an
+- [Worry that the fragile scrolls may be damaged in transit; remain in India a few more years to translate and carefully copy key texts first] -> stay_in_india
 
-Before the highest worldly power imaginable, you simply joined your palms with a gentle, unshakable smile and declined: “I wish only to spend my remaining years translating these 657 scriptures.”
+## return_to_chang_an
+### Act V: Return to Chang'an and a Lifelong Regret
+In 645 CE, seventeen years after slipping past the border in secret, you finally set foot on the road home. Yet as you eagerly cross the Western Regions to fulfill your promise of three years' teaching to King Qu Wentai, devastating news awaits you—**Gaochang has fallen to the Tang army, and King Qu Wentai has passed away**.
 
-- [Translate tirelessly for nineteen years beneath the Giant Wild Goose Pagoda until passing peacefully in 664] -> ending_history
-- [Imagine accepting Taizong's plea to enter government—how might Tang history have unfolded?...] -> ending_minister
+Standing amid the ruins of the once-vibrant palace, you realize you can never fulfill your vow to your sworn brother. You silently chant sutras for his spirit, carrying a grief that will never fully fade.
 
-## royal_letter
-### Act V: A Translation Hall for All Ages
-Far from punishing you, Emperor Taizong marveled at your endurance and sent ministers to welcome you home in glory.
+When you reach Chang'an, you expect arrest for your illegal departure years ago. Instead, Emperor Taizong welcomes you not as a criminal, but as a hero, dispatching an imperial procession while citizens line the streets in awe. Fascinated by your travels, the Emperor asks personally: **"Master, why not return to lay life and help me govern the empire?"**
 
-For the next nineteen years, you never took a single step into court politics. Rising before dawn and working late into the night inside your quiet translation hall, you turned dense Sanskrit into luminous Chinese—while dictating *Great Tang Records on the Western Regions*.
+- ["Xuanzang wishes only to devote the rest of his life to translation, so that truth may endure for generations." Decline office and enter the translation bureau.] -> ending_history
+- [Pause to consider, then accept the role of advisor on Western Regions diplomacy, putting your hard-won knowledge to work for the empire] -> ending_diplomat
 
-In 664 CE, even as strength faded, you refused to rest until finishing the final scroll of the *Perfection of Wisdom Sutra*.
+## stay_in_india
+### Act V: Lamps in a Foreign Land and the Call of Home
+You choose to remain a little longer within the familiar, peaceful halls of Nalanda, working beside your teachers to carefully organize and annotate the core Sanskrit scriptures. Here, kings honor you and scholars revere you; you could easily live out your days in comfort and acclaim.
 
-- [Pass peacefully at Yuhua Temple, leaving humanity an irreplaceable treasure of culture and faith] -> ending_history
-- [Pass your rigorous translation craft and gentle compassion down to disciples like Kuiji] -> ending_legacy
+Yet whenever night falls and you gaze up at the stars, your thoughts drift back to the scholars in Chang'an still arguing over contradictory translations—and to the young monk who once risked death in the burning sands of the Gobi.
+
+- ["I did not seek the Dharma for my own glory, but to bring truth back to my homeland." Set out boldly on the road home.] -> ending_history
+- [Choose to spend the rest of your life at Nalanda, becoming the first Chinese master to leave an enduring legacy in India] -> ending_scholar
 
 ## ending_history
-### Ending: The Tang Translator Who Lit a Millennium (Historical Path)
-<!-- ending: true, badge: Historical Main Path, historical: true -->
-In 664 CE, you passed away peacefully at Yuhua Temple at sixty-two years old. Across Chang'an, ordinary citizens wept openly; Emperor Gaozong canceled court for three days, grieving: “I have lost a national treasure!”
+### Ending: The Translator Beneath the Giant Wild Goose Pagoda (Historical Path)
+<!-- ending: true, badge: Historical Route, historical: true -->
+You decline Emperor Taizong's offer of high office and step quietly into the translation hall. For the next nineteen years, you scarcely rest a single day—translating by daylight, proofreading by lamplight—until your final breath. In total, you translate **1,335 scrolls** of Buddhist scripture, setting a golden standard for Chinese translation (including the beloved *Heart Sutra* and its immortal line: "Form is emptiness, emptiness is form").
 
-You had no Monkey King, no magic staff, and no supernatural powers. You were simply a real human being who—through quintessential ISFJ **endurance, humility, care, and devotion to duty**—walked fifty thousand miles alone and translated **1,335 scrolls** by quiet lamplight.
+Beyond the sutras, you dictate your firsthand observations of 138 kingdoms—their climates, customs, geography, and legends—into the *Great Tang Records on the Western Regions*. Over a thousand years later, this very book will guide modern archaeologists to rediscover lost wonders of ancient India.
 
-#### How He Shaped History
-- **Real-life Silk Road legend**: Traveled 17 years across more than a hundred kingdoms, bringing foundational Buddhist texts back to China.
-- **Unmatched translation legacy**: Translated 75 works totaling 1,335 scrolls over 19 years, founding the East Asian Yogacara (*Faxiang*) school.
-- **Priceless historical record**: Dictated *Great Tang Records on the Western Regions*, an indispensable primary source for modern Indian and Central Asian archaeology.
-
-#### Further Reading and References
-- Primary text: Xuanzang, *Great Tang Records on the Western Regions*
-- Classic biography: *Biography of the Tripitaka Master of the Great Ci'en Monastery*
-
-## ending_minister
-### Ending: The Monk-Minister of Chang'an (What-If Path)
-<!-- ending: true, badge: Historical What-If Path, historical: false -->
-In another imaginative parallel universe, Emperor Taizong's plea to serve millions moved you to set aside your robes and enter the highest council.
-
-You turned deep knowledge of Central Asia and India into tolerant trade and diplomacy, bringing unprecedented peace along the Silk Road—yet late at night beside untranslated palm-leaf scrolls, you occasionally exhaled a soft sigh.
+In 664 CE, you pass away peacefully at your desk. You had no Sun Wukong, Zhu Bajie, or Sha Wujing to protect you. With nothing more than straw sandals and a gentle, unyielding heart, you walked the greatest solitary journey in Chinese history.
 
 #### How He Shaped History
-- In real history, Emperor Taizong twice strongly urged Xuanzang to leave monastic life for politics, yet Xuanzang gently and firmly refused to guard his translation mission.
-- This “what-if path” underscores how rare it is to stay utterly clear-eyed before supreme power and glory.
+- **A Bridge Between Civilizations**: Xuanzang's rigorous, graceful translations resolved centuries of textual confusion in Chinese Buddhism and founded the Yogacara school in China, shaping philosophy and culture across East Asia (China, Japan, Korea, and Vietnam).
+- **A Living Map of the Silk Road**: *Great Tang Records on the Western Regions* remains one of history's rarest firsthand sources on ancient Central Asia and India. Modern rediscoveries of sites like Nalanda relied directly on his descriptions.
+- **Inspiration for Literary Legend**: Though the real Xuanzang was resolute, brilliant, and extraordinarily capable, his epic pilgrimage inspired Wu Cheng'en centuries later to write the beloved classic *Journey to the West*.
 
-## ending_legacy
-### Ending: Eternal Flame Beneath the Giant Wild Goose Pagoda (A Path of Enduring Conviction)
-<!-- ending: true, badge: Compassionate Legacy Path, historical: false -->
-During your final years, you not only reviewed every translated line yourself, but built a warm, disciplined team system—scribes, polishers, verifiers, and editors—guiding Kuiji and hundreds of scholars to thrive together.
+#### Further Reading & References
+- Primary Source: *Great Tang Records on the Western Regions* (*Da Tang Xiyu Ji*), dictated by Xuanzang and compiled by Bianji
+- Biography: *Biography of the Tripitaka Master of the Great Ci'en Monastery* (*Da Ci'en Si Sanzang Fashi Zhuan*) by Huili and Yancong
 
-Centuries later, the Giant Wild Goose Pagoda still watches quietly over southern Xi'an. No matter how loud the world grows, the *Heart Sutra* you translated still comforts weary hearts across every generation.
+## ending_diplomat
+### Ending: Envoy of the Silk Road (What-If Path)
+<!-- ending: true, badge: Historical What-If, historical: false -->
+You choose to set aside full-time translation and accept Emperor Taizong's invitation to become the Tang court's foremost advisor on the Western Regions.
+
+Drawing upon your rare fluency in languages, your firsthand grasp of Central Asian politics, and the deep friendships you forged with foreign kings, you help the empire avert needless border wars and weave a peaceful, thriving network of Silk Road diplomacy and trade.
+
+Though this path dramatically reduces the number of sutras you translate, you witness firsthand how mutual understanding spares ordinary people from the devastation of war—perhaps, in its own quiet way, another fulfillment of compassion.
 
 #### How He Shaped History
-- Xuanzang embodied the gentlest strength of the ISFJ spirit: quiet yet unbreakable, humble yet towering in responsibility, devoted silently without chasing fame.
-- He remains one of East Asia's greatest travelers, scholars, and spiritual pilgrims.
+- In real history, Emperor Taizong genuinely valued Xuanzang's strategic insights and repeatedly urged him to leave monkhood for politics. Xuanzang always kept his monastic vows, offering counsel only from outside the court.
+- This ending highlights another side of his practical (S) and compassionate (F) nature: not merely a cloistered scholar, but a gifted communicator and visionary diplomat.
+
+## ending_scholar
+### Ending: An Eastern Lamp in India (Scholar's Path)
+<!-- ending: true, badge: Scholar's Legacy, historical: false -->
+You choose to remain at Nalanda Monastery, dedicating your remaining years to organizing, annotating, and teaching Sanskrit scriptures—becoming the most revered Eastern master of the ancient university after Silabhadra.
+
+You mentor generations of young monks from across Asia, allowing the wisdom of China and India to meet and flourish along the banks of the Ganges. Years later, younger pilgrims from the Tang Empire follow your letters and footsteps westward, carrying your teachings and manuscripts back home bit by bit.
+
+#### How He Shaped History
+- Historically, Xuanzang achieved extraordinary renown in India, honored with titles such as "Mahayanadeva" (*God of the Great Vehicle*) and "Mokshadeva" (*God of Liberation*).
+- This ending pays tribute to the pure devotion of a lifelong seeker: wherever a true scholar stands, so long as the lamp remains lit, wisdom will always find a way to cross borders and time.

@@ -1,150 +1,125 @@
 ---
 id: vincent-van-gogh
 name: Vincent van Gogh
-title: The Solitary Painter of a Burning Starry Night
-theme: male-legends
-era: 1853–1890｜Dutch Post-Impressionist Painter
+title: The Painter of Burning Starry Nights
+theme: art-masters
+era: 1853–1890 | Post-Impressionism・Netherlands / France
 mbti: INFP
-secondaryMbti: [ISFP, INFJ]
-traits: [Pure Perception, Burning Passion, Solitary Soul]
-avatar: assets/images/male/vincent-van-gogh.svg
-mood: poignant
+secondaryMbti: [INFJ, ISFP]
+traits: [Deep Empathy, Color Obsession, Solitary Soul]
+avatar: assets/images/art/vincent-van-gogh.svg
+mood: melancholic
 estimatedMinutes: 7
-summary: Selling scarcely a painting in his lifetime and trapped between poverty and mental storms, he painted starry skies, sunflowers, and tender humanity with fierce color—burning himself out to illuminate the history of art.
-quote: I dream my painting, and then I paint my dream.
+summary: A Dutch painter who chased light through poverty and loneliness, capturing suffering and starry skies with blazing brushstrokes. Though he sold almost nothing in his lifetime, he forever transformed the language of color in modern art.
+quote: I dream my painting and I paint my dream.
 ---
 
 ## start
-### Act I: Sunshine in Arles and the Yellow House
-In February 1888, you left gray, crowded Paris behind and boarded a train south to Arles in Provence. Stepping out of the station, the fierce Mediterranean sunlight nearly dazzled your eyes—cobalt sky overhead, blazing golden fields rolling across the horizon.
+### Act I: The Preacher in the Coal Dust
+In 1879, the Borinage mining district in southern Belgium is shrouded in coal dust and damp cold year-round. At twenty-six, after failed attempts as an art dealer, bookseller, and teacher, you arrive here as a lay preacher.
 
-You rented a small house painted bright yellow outside and wrote excitedly to your brother Theo in Paris: **“The colors here are extraordinary! If we gather artist friends together here, we can build a Studio of the South.”**
+To truly stand with the impoverished miners, you give away your warm bed and clothes to the poor, sleeping on bare wooden boards with coal soot smudged across your face. Yet church officials condemn your behavior as "too extreme and undignified for the clergy," revoking your appointment.
 
-The very first person you longed to invite was the brilliant yet prickly painter **Paul Gauguin**.
+On the night you are dismissed, you sit beneath a dim oil lamp, watching the silhouettes of exhausted miners trudging home. Suddenly, you realize that God and truth may not reside in high pulpits, but in these raw, forgotten lives. You pick up a piece of charcoal, determined to love the world in a different way—
 
-- [Paint twelve radiant *Sunflowers* to line the guest room, welcoming Gauguin with your warmest colors] -> sunflower_room
-- [Walk quietly into the night streets first, capturing gas lamps and stars in *Café Terrace at Night*] -> night_cafe
+- ["I will draw the hands of miners and peasants, so the world sees the dignity in their suffering."] -> netherlands_earth
+- [Write to your most trusted brother, Theo, confessing your longing and anxiety about turning to art] -> theo_letter
 
-## sunflower_room
-### Act II: Two Burning Stars Collide
-Gauguin arrived. At first, you painted side by side across Provence's fields, drank absinthe, and argued passionately about art late into the night. You dared to believe you were no longer alone.
+## netherlands_earth
+### Act II: A Glimmer in Earthy Tones
+Back in the Netherlands, you teach yourself drawing and oil painting with frantic devotion. You love painting dirt-crusted potatoes, rough peasant hands, and dimly lit cottages. In your first major work, *The Potato Eaters*, you deliberately reject the polished brightness favored by Parisian salons, choosing deep browns and olive greens to portray the solemn dignity of laborers sharing a meal.
 
-Yet two geniuses saw art in clashing ways: Gauguin painted from simplified memory and imagination, while you stood stubbornly beneath the blistering sun, squeezing thick ridges of pigment straight onto canvas to catch the living pulse of every flower and gust of wind.
+Yet when you send the painting to your brother Theo, an art dealer in Paris, it does not receive the praise you hoped for. Parisian collectors complain that it is too dark and the figures too coarse—nothing like the elegant tastes of the time.
 
-Arguments sharpened like the fierce Mistral wind. By December 1888, the air inside the Yellow House felt ready to snap.
+> "If a peasant picture smells of bacon, smoke, potato steam—all right, that's not unhealthy!"
 
-- [Terrified of losing your only friend, desperately beg Gauguin to stay as your mind unravels] -> ear_crisis
-- [Try retreating calmly to your studio, pouring your swirling anxiety into a letter to Theo] -> theo_letter
-
-## night_cafe
-### Act II: A Night Painted Without Black
-You always believed the night held richer color than the day. Sitting beside the square in Arles, you wove glowing yellow lantern light, deep Prussian blue, and flickering orange stars until the cobblestone street seemed to hum right off the canvas.
-
-Soon Gauguin arrived, funded by your brother Theo. You joyfully gave him the best bedroom—never guessing how quickly the small town and your fierce intensity would suffocate him.
-
-When he said coldly, “I think I will return to Paris,” the fragile castle of dreams you had built began crumbling brick by brick.
-
-- [Overwhelmed by fear of abandonment once more, rush out of the Yellow House in panic and despair] -> ear_crisis
-- [Swallow your tears and pour every tremor of loneliness into self-portraits and late-night letters] -> theo_letter
-
-## ear_crisis
-### Act III: Bandages in the Winter of 1888
-On the night of December 23, 1888, a violent mental storm swallowed you whole. In confusion and collapse, you severed part of your left ear, wrapped it in newspaper, and handed it to a young woman nearby. Terrified, Gauguin fled Arles the very next day and never returned.
-
-Frightened neighbors petitioned the town council to drive you away. Wearing a thick white bandage, you gazed into the mirror and painted *Self-Portrait with Bandaged Ear*—melancholy eyes still glowing unmistakably clear.
-
-Knowing you needed a quiet refuge safe from the outside world, in May 1889 you voluntarily entered the asylum of Saint-Paul-de-Mausole in Saint-Rémy.
-
-- [Gaze out through the iron bars before dawn and paint the breathtaking *The Starry Night*] -> starry_night
-- [Step into the quiet garden among irises and olive trees, seeking stillness through gentle brushwork] -> asylum_flowers
+- [Stand by your style, refusing to paint pretty, hollow pictures just to please the market] -> paris_light
+- [Follow Theo's advice, pack your brushes, and travel to Paris to see the world of Impressionism firsthand] -> paris_light
 
 ## theo_letter
-### Act III: Theo, Your Only Light
-You wrote to your brother: “Without your support, I could not buy a single canvas or tube of paint.” In a cold world unwilling to purchase your work, Theo was the lone fragile thread linking you to life.
+### Act II: The Letter and Promise from Paris
+Your brother Theo is the only person in the world who has never stopped believing in you. His reply arrives quickly, tucked with a few franc notes and overflowing with quiet warmth: "Vincent, I will send you money for paint and canvas. Just focus on becoming the painter you were meant to be."
 
-Even so, the shadow of your seizures caught up with you. In the spring of 1889, following clashes at the Yellow House and rejection from neighbors, you admitted yourself to the asylum at Saint-Rémy.
+Living on the modest allowance Theo spares from his own salary, you paint day and night in the Dutch countryside. Still, the quiet villages and conservative relatives begin to suffocate you. Theo's letters constantly speak of an artistic revolution unfolding in Paris—painters like Monet and Renoir, the "Impressionists," are abandoning dark studios to step into the sunlight and capture fleeting moments of light.
 
-Your doctor allowed you to keep painting whenever calm returned—for you knew that **without painting, living held no meaning.**
+You look down at the heavy browns, blacks, and ochres on your palette and wonder if you are missing a whole new world of color.
 
-- [Seize every lucid dawn, turning swirling sky and cypress trees outside your window into *The Starry Night*] -> starry_night
-- [Kneel gently in the asylum courtyard, painting every swaying petal of the purple *Irises*] -> asylum_flowers
+- [Board the train to Paris and dive into the vibrant capital of art] -> paris_light
+- [Stay in the countryside a little longer to sharpen your drawing fundamentals before heading north] -> paris_light
 
-## starry_night
-### Act IV: Turning Pain into Swirling Starlight
-In June 1889, from your second-floor room at the asylum, you gazed at the unusually bright morning star before dawn. The air seemed to ripple, stars seemed to burn, and the whole cosmos spun gracefully before your eyes.
+## paris_light
+### Act III: Sunlight, Ukiyo-e, and the Southern Dream
+In 1886, you move to Paris to live with Theo. The city overwhelms and transforms you. You meet the Impressionists and fall deeply in love with Japanese *ukiyo-e* woodblock prints—bold, vivid blocks of color and clean, expressive lines free of gloomy shadows.
 
-Rather than painting a cold sky, you poured every longing for eternity, love, and home into flowing eddies of cobalt and gold: ***The Starry Night***.
+Your palette explodes. You begin experimenting with bright cobalt blue, fiery red, and chrome yellow, piling thick paint onto the canvas like sculpture. Yet the noise, crowds, and endless debates of the Parisian art scene quickly drain your spirit. Your health falters, and you begin to yearn for the blazing Mediterranean sun of the south.
 
-By early 1890, critics finally began noticing your canvases; you even sold *The Red Vineyard* in Brussels. That spring you left Saint-Rémy for the quiet village of Auvers-sur-Oise near Paris, hoping to begin anew.
+In February 1888, you board a southbound train alone and arrive in Arles, southern France. Here, sunlight pours down like liquid gold. You rent a small house painted buttercup yellow—"The Yellow House." Full of hope, you write to your friend, the avant-garde painter Paul Gauguin, inviting him to join you and build a "Studio of the South" together.
 
-- [Paint furiously across the wheatfields of Auvers, finishing more than seventy works in seventy days] -> auvers_wheat
-- [Try slowing down beside kind Dr. Gachet and the warmth of Theo's young family] -> gachet_hope
+- [Paint feverishly to welcome Gauguin, filling his guest room with twelve glowing sunflowers] -> yellow_house
+- [Capture the night sky and glowing café terraces along the Rhône before the southern night fades] -> yellow_house
 
-## asylum_flowers
-### Act IV: Gentle Miracles in the Soil
-Whenever anxiety crept close at Saint-Rémy, you carried your easel out into the asylum garden. Purple irises nodded softly in the breeze as you traced every petal with tenderness—no fury, only quiet grace.
+## yellow_house
+### Act IV: Fire and Fractures in the Yellow House
+In October, Gauguin finally arrives at the Yellow House. At first, you walk together in the sunlight and argue passionately about art—it is the closest you have ever come to realizing your dream. You believe artists should live like brothers, supporting one another to forge a new era of painting.
 
-In the spring of 1890, feeling steadier, you moved to peaceful Auvers-sur-Oise, surrounded by golden wheat, red-tiled roofs, and art-loving Dr. Gachet. At last, you hoped the dark years were passing behind you.
+Yet your philosophies clash sharply. You prefer standing directly before nature, painting straight from raw intuition and emotion. Gauguin insists an artist should close his eyes and distill the image from memory and imagination. Two proud, fiercely sensitive, and stubborn souls continually collide inside the cramped yellow walls.
 
-- [Carry your easel daily into blazing wheatfields to paint the turbulent *Wheatfield with Crows*] -> auvers_wheat
-- [Write warmly to Theo, dreaming of returning south together beneath bright skies] -> gachet_hope
+In the freezing December of 1888, the relentless Mistral wind blows through Arles, fraying everyone's nerves. After a bitter argument, Gauguin coldly announces he has had enough and begins packing to leave. In an instant, every dream in your mind collapses—loneliness, terror, and spiraling anguish rush over you like a tidal wave.
 
-## auvers_wheat
-### Act V: Wheatfield and Crows, July 1890
-In the summer of 1890, you learned Theo was struggling financially and in poor health, even thinking of quitting his gallery job. Crushing guilt washed over you—feeling like an endless burden dragging down the brother you loved most.
+- [Lose control in utter despair and commit an irreversible act of self-harm in the dead of night] -> saint_remy
+- [Force yourself to stay calm, try to persuade Gauguin to stay, and pour every ounce of pain onto the canvas] -> saint_remy_calm
 
-In July you stepped into the vast golden fields outside Auvers and painted *Wheatfield with Crows*: brooding storm-blue sky, restless amber grain, and three dirt paths leading nowhere certain.
+## saint_remy
+### Act V: Starry Nights and the Last Gaze at the Wheatfield
+After the incident with your ear, the townspeople of Arles grow fearful and sign a petition to have you removed. In May 1889, you voluntarily enter the psychiatric asylum in Saint-Rémy-de-Provence.
 
-On July 27, 1890, you raised a revolver inside the wheatfield—then stumbled wounded all the way back to the village inn.
+Behind the barred window of your small room, you paradoxically find a fragile peace. Whenever an episode passes, you immediately reach for your brushes. Beyond the glass, swaying cypresses, swirling clouds, and blazing stars twist into a vortex that shakes the soul—you paint *The Starry Night*.
 
-- [Lie in Theo's arms whispering your final words: “The sadness will last forever (*La tristesse durera toujours*).”] -> ending_history
-- [Imagine lowering the gun that dusk, carrying your wet canvas home for a warm dinner instead...] -> ending_survive
+In May 1890, you travel north to the village of Auvers-sur-Oise, near Paris, hoping to be closer to Theo. You still paint at an astonishing pace, sometimes completing a masterpiece in a single day. Yet guilt weighs heavily on your chest: you fear you will never sell a painting, that you will forever be a burden to Theo, and that the shadow of madness might swallow you whole at any moment.
 
-## gachet_hope
-### Act V: A Dawn Arriving Too Late
-Summer breeze rippled through the wheat of Auvers as a fragile spark of hope stirred inside your chest. Theo had just welcomed a baby son—named Vincent after you.
+On a scorching July afternoon, golden wheat ripples in the wind as a flock of crows bursts into the sky. Standing beneath the blazing sun, you face the final choice of your soul—
 
-You wrote to your brother: “I wish I could show you how much love for life hides inside these paintings.” Yet the hands of fate already neared the final hour.
+- ["The sadness will last forever." Step into the wheatfield and end a life that burned too fiercely] -> ending_history
+- [Set your brushes down and return to Theo and your sister-in-law Johanna to seek long-term rest and care] -> ending_if
 
-- [After burning bright and brief, close your eyes in the summer of 1890, leaving an eternal legacy] -> ending_history
-- [For little Vincent's sake—and to watch the world finally understand your art—choose to love life one more time] -> ending_gallery
+## saint_remy_calm
+### Act V: The Yellow House Still Standing
+Though Gauguin ultimately leaves Arles, you pull yourself back from the brink without harming yourself, channeling every drop of despair into furious creation. Theo rushes down after reading your anxious letters, and the two of you embrace tightly inside the Yellow House.
+
+Theo brings surprising news: the Parisian critic Albert Aurier has just published a glowing essay praising your work, calling you a "burning sun." People still cannot afford to buy your paintings, yet for the first time, someone truly sees you.
+
+You decide to spend time resting in Saint-Rémy anyway, stepping away from conflict to record the starry skies, olive groves, and wheatfields filling your mind. In the spring of 1890, the wheat in Auvers ripens to gold, stretching beneath a deep blue sky.
+
+- [Unable to shake the dread of poverty and the future, drift toward your historical end in solitude] -> ending_history
+- [Accept the care of Theo and his wife, keeping your brushes ready for the day the world finally understands you] -> ending_if
 
 ## ending_history
-### Ending: The Forever Burning Starry Night (Historical Path)
-<!-- ending: true, badge: Historical Main Path, historical: true -->
-On July 29, 1890, with Theo holding your hand, you passed away at just thirty-seven years old. Six months later, overwhelmed by grief, Theo followed you; the two brothers rest side by side in the quiet cemetery at Auvers.
+### Ending: The Forever-Burning Starry Night (Historical Path)
+<!-- ending: true, badge: Historical Mainline, historical: true -->
+On July 27, 1890, you shoot yourself beside the wheatfields of Auvers. Two days later, you pass away in your brother Theo's arms at just thirty-seven years old.
 
-While you lived, the world dismissed you as an eccentric, penniless failure. Within decades of your death, *The Starry Night*, *Sunflowers*, and *Wheatfield with Crows* became some of humanity's most treasured art.
+In extreme poverty and isolation, you created over 2,000 artworks (including roughly 860 oil paintings), yet only one—*The Red Vineyard*—is definitively known to have sold during your lifetime. Six months later, heartbroken and ill, Theo follows you in death.
 
-With a purely incandescent INFP soul, you burned through ten fierce years of creation to leave light that never dims: **“There is nothing more truly artistic than to love people.”**
-
-#### How He Shaped History
-- **Pioneer of Post-Impressionism and Expressionism**: Shattered rigid realism using bold color, thick impasto, and rhythmic brushwork to paint raw emotion directly onto canvas.
-- **Extraordinary creative output**: Produced over 2,000 artworks in just ten years (roughly 860 oil paintings), with many masterpieces created in his final two and a half years.
-- **Unforgettable letters**: Hundreds of heartfelt letters to Theo (*The Letters of Vincent van Gogh*) endure as one of world literature's most moving portraits of the human soul.
-
-#### Further Reading and References
-- Primary writings: *The Letters of Vincent van Gogh*
-- Classic novelized biography: Irving Stone, *Lust for Life*
-
-## ending_survive
-### Ending: Watching the Sunflowers Bloom in Old Age (What-If Path)
-<!-- ending: true, badge: Historical What-If Path, historical: false -->
-In a gentler parallel universe, you paused inside that golden wheatfield in July 1890. A warm breeze brushed the grain, reminding you of newborn little Vincent—so you lowered the revolver, shouldered your easel, and walked home to the inn.
-
-Five years later, galleries in Paris and Amsterdam finally recognized the fire inside your paint. At fifty, still wearing your plain blue work coat and red beard, you watched strangers weep silently before *The Starry Night*—no longer alone at last.
+Fortunately, Theo's widow, Johanna van Gogh-Bonger, refuses to let your shared dream fade. She spends decades organizing hundreds of brothers' letters and stacks of canvases, introducing them to exhibitions in Paris, Amsterdam, and across the world. At last, the world hears the cry you painted in color.
 
 #### How He Shaped History
-- In real history, it was Theo's widow, Jo van Gogh-Bonger, who worked tirelessly after both brothers died to share Vincent's art and letters with the world.
-- This “what-if path” grants readers' gentlest wish: that the painter who gave the world so much light could feel warmly held by it himself.
+- **Liberating the Emotional Power of Color**: Van Gogh stopped merely copying the visible world's colors. Using swirling brushwork and bold contrasts (such as yellow and blue), he expressed inner anxiety, ecstasy, and love directly—laying the groundwork for **Expressionism** and **Fauvism**.
+- **An Icon of the Modern Artist**: The more than 800 surviving letters between Vincent and Theo remain one of the most intimate and invaluable records of artistic psychology and 19th-century European society.
+- **Redefining Success**: His life reminds us that true value sometimes takes time to be recognized, and that even in the darkest night, we can still look up at the blazing stars.
 
-## ending_gallery
-### Ending: Warm Lamps in the Studio of the South (A Path of Enduring Conviction)
-<!-- ending: true, badge: Artistic Soul Path, historical: false -->
-Choosing to stay alive, you traveled back south with Theo's family. Inside the freshly painted Yellow House in Arles, your Studio of the South finally opened—welcoming not only masters, but lonely, uncertain young painters longing to create.
+#### Further Reading & References
+- Official letter archive of the Van Gogh Museum: [Van Gogh Letters](https://vangoghletters.org/)
+- Van Gogh Museum in Amsterdam: [Van Gogh Museum](https://www.vangoghmuseum.nl/)
 
-No longer locking every feeling solely on canvas, you smiled and clapped young artists on the shoulder: “Feel the warmth of the sun! So long as we meet one another honestly, no darkness is too thick to paint through.”
+## ending_if
+### Ending: The Day the Sunflowers Bloom (What-If Path)
+<!-- ending: true, badge: What-If Path, historical: false -->
+You take a deep breath, pulling your gaze away from the crows circling the wheatfield, and walk toward Theo, who is waiting nearby for you to come home for dinner.
+
+This time, you do not burn out at thirty-seven. Under Johanna's patient care, you weather the hardest years of the 1890s. Though melancholy still visits from time to time, you learn to set your brushes down when you are weary. Ten years later, as Impressionism and Post-Impressionism finally win the hearts of European collectors, your *Sunflowers* and *Starry Night* spark a sensation in the galleries.
+
+Approaching fifty, you stand quietly in the corner of a crowded hall, watching young artists and ordinary citizens shed tears before your canvases. This time, you do not have to rely on anyone's memory—you hear the world whisper directly to you: *"Thank you, Vincent."*
 
 #### How He Shaped History
-- Van Gogh embodied the most moving light of the INFP spirit: acute emotional sensitivity, fierce sincerity toward beauty and love, and the courage to paint brightness straight out of deep pain.
-- “Even in the deepest night, I still see the brightest stars.”
+- In real history, within a decade of Van Gogh's death, his work surged to prominence across Europe, cementing his place as a pioneer of 20th-century art.
+- Even though his actual life ended in 1890, this alternate path echoes a universal wish: that every creator burning brightly in the dark might live to see their own dawn.

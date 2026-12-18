@@ -1,150 +1,123 @@
 ---
 id: giacomo-casanova
 name: Giacomo Casanova
-title: A Free Spirit Beneath the Leads
-theme: male-legends
-era: 1725–1798｜Venetian Writer・Adventurer and Legendary Escape Artist
+title: The Legendary Libertine of Venice
+theme: enlightenment-rogues
+era: 1725–1798｜The Enlightenment・Venice & Europe
 mbti: ESFP
-secondaryMbti: [ENTP, ENFP]
-traits: [Improvisational Charm, Fierce Freedom, Witty Escape]
+secondaryMbti: [ESTP, ENTP]
+traits: [Living in the Moment, Charismatic, Quick-Witted]
 avatar: assets/images/male/giacomo-casanova.svg
-mood: playful
+mood: adventurous
 estimatedMinutes: 7
-summary: Eighteenth-century Europe's most celebrated adventurer and writer, who charmed his way through noble salons and gaming tables—and became the only man in history to escape from Venice's notorious Piombi prison.
-quote: I have loved only two things in my life: the joy of the present moment, and a freedom no cage can hold.
+summary: Eighteenth-century Venice's most famous adventurer, writer, and libertine. He miraculously escaped the heavily guarded Piombi prison, helped design the French national lottery with his sharp financial instincts, and in his final years penned the monumental memoir *History of My Life*, capturing the spirit of the Enlightenment.
+quote: As long as the mind remains young, every adventure in life is a feast worth savoring.
 ---
 
 ## start
-### Act I: The Midnight Knock Beneath Venetian Masks
-On July 25, 1755, the summer night in Venice smelled of canal water and lingering carnival revelry. After an all-night round of cards and spirited poetry debates, you had barely collapsed into bed when an urgent knock shook your door before dawn.
+### Act I: Masks and Shadows of the Venetian Carnival
+Venice, 1755. Mist clings to the canals, and the air is thick with the scents of spices, wine, and sea salt. It is Carnival season in the maritime republic—everyone wears a white mask, temporarily casting aside class and restraint.
 
-Outside stood forty agents of Venice's secret State Inquisitors, led by the *Messer Grande*. Without stating a single charge, they confiscated your forbidden books on magic and Enlightenment philosophy and marched you onto a gondola.
+Your name is Giacomo Casanova, thirty years old. Born to a family of actors, you have been a cleric, a military officer, and a violinist, and you are now the most sought-after figure in Venetian high society. Yet your reckless spending, romantic escapades, and habit of privately reading banned Enlightenment books have long drawn the eye of Venice's secret police: the State Inquisitors.
 
-The boat sliced across the black, silent canal and stopped beneath the roof of the Doge's Palace. Up there waited the dreaded *Piombi*—“The Leads”—a prison baking like an oven in summer and freezing like a tomb in winter, from which no one had ever escaped alive.
+Late one night, just as you leave a lavish salon gathering, a trusted friend pulls you aside in panic: "The Inquisitors have ordered a search of your home. They accuse you of witchcraft and possessing forbidden books—and they mean to throw you into the Piombi!"
 
-- [Keep smiling calmly, chat up the guards with wit and charm, and quietly study the layout of your cell and corridor] -> charm_guard
-- [Step into the cell obediently while mentally measuring the lead roofing plates and every seam in the floorboards] -> measure_roof
+> The Piombi ("The Leads") sits directly beneath the roof of the Doge's Palace. Covered in thick lead plates, it is an oven in summer and an icebox in winter. No one has ever escaped it alive.
 
-## charm_guard
-### Act II: Charm Is the Finest Key
-You knew fear only shrinks a man, while humor lowers every guard. Even inside a sweltering attic cell, you kept your polished manners, persuading the jailer Lorenzo to bring you books and wine—and secretly passing notes inside Bible margins to a neighboring monk, Father Balbi.
+- [Pack your valuables immediately and flee the city by gondola under cover of night] -> flee_attempt
+- [Calmly return home to burn the sensitive books, trusting your wit and connections to smooth things over] -> stay_and_face
 
-Days rolled by with no word of your charge or sentence. Slowly you realized: inside Venice's secret chambers, waiting for justice meant waiting forever. You had to create your own miracle.
+## flee_attempt
+### Act II: A Chase on the Canals and a Locked Cell
+You decide to trust your instincts, slip into a discreet cloak, and head for a small boat to leave Venice. Yet the moment you push open your front door, several dark-hatted agents of the Inquisitors are already waiting at the canal dock.
 
-One morning, during a brief walk in the corridor, you spotted a rusted iron bar lying half-hidden in a corner.
+"Signor Casanova," the lead agent says with a cold smile, "the Inquisitors would like to invite you to be their 'guest' at the Doge's Palace."
 
-- [Smoothly cover the iron bar with your boot, planning to sharpen it into a tool to pry open the floorboards and ceiling] -> dig_escape
-- [Persuade Father Balbi to join forces, using his looser watch to break through from above] -> balbi_pact
+Before you can run, you are escorted straight into the legendary Piombi. There is no trial, no formal charge, and no release date. In the stifling summer heat, the attic cell feels like a steamer crawling with rats and fleas. Despair quickly consumes most prisoners, but you take a deep breath and begin studying this supposedly unbreakable prison.
 
-## measure_roof
-### Act II: The Improvisational Engineer in the Attic
-Even without tools, your mind ticked forward like a bright pocket watch. You tapped the floorboards to map the hollow space beneath, gazed up at the sun-baked lead sheets overhead, and memorized the exact rhythm of every guard shift.
+- [During exercise time, search the piles of junk in the attic corridor for metal that could serve as a tool] -> find_spike
+- [Bribe the jailer with your remaining money to improve your meals and gather details on the palace layout] -> bribe_jailer
 
-During a brief stroll down the hall, your sharp eye caught a discarded scrap of black marble and a stray iron bolt.
+## stay_and_face
+### Act II: The Silent Doge's Palace and the Test of the Piombi
+You overestimated the tolerance of the Venetian nobility. At dawn the next morning, guards from the Doge's Palace kick open your door and confiscate your volumes of Voltaire along with several occult manuscripts. In the eyes of the Inquisitors, that—combined with your scandalous reputation—is more than enough to lock you away for life.
 
-Hiding them inside your cloak, you smuggled both back into your cell and worked through the night—turning the marble into an oil-lamp base and grinding the bolt into a sharp spike you fondly nicknamed your “chisel.”
+You are thrown into the Piombi beneath the palace roof. Denied any chance to defend yourself, you listen as the heavy iron door slams shut with a thunderous boom. After a few days, you realize waiting for mercy is pointless—if you do not want to spend the rest of your life in this sweltering attic, you will have to save yourself.
 
-- [Decide to cut straight down through your own floor into the Inquisitors' office below] -> dig_escape
-- [Decide going alone is too risky, and smuggle a note inviting Father Balbi next door to break out across the roof together] -> balbi_pact
+- [Start observing the jailer who brings your food each day, looking for weaknesses in his character to befriend him] -> bribe_jailer
+- [Use your exercise time to secretly gather scrap iron bars and broken pieces of wood] -> find_spike
 
-## dig_escape
-### Act III: A Ruined Masterpiece and a Wild Laugh
-For weeks you crouched beside a dim oil lamp, carving inch by inch through thick timber while hiding every speck of sawdust inside your mattress. At last the floor grew thin enough to reveal faint light from the office below—and you picked the perfect night to vanish: the Feast of Saint Augustine.
+## find_spike
+### Act III: An Iron Bolt and a Daring Escape Plan
+In a corner of the corridor, you find a thick, rusted iron bolt. You hide it inside your clothing, bring it back to your cell, and spend weeks slowly sharpening it against the marble floor.
 
-Three days before your escape, however, the jailer burst in beaming: “Good news, Giacomo! I'm moving you to a bigger cell with a lovely window and fresh air!”
+Your plan is to dig through the wooden floor of your cell, drop into the Inquisitors' office below, and slip out of the Doge's Palace. Yet just as you are nearly finished, the jailer suddenly announces you are being moved to a larger, brighter cell! Your hard work is on the verge of being ruined, but you improvise on the spot: you hollow out a massive religious tome to conceal the iron bolt, then find a way to "lend" the book to Father Balbi, the prisoner in the neighboring cell.
 
-For a heartbeat you nearly fainted. Weeks of labor were gone in a single sentence—and your sharpened iron spike still sat hidden inside your old armchair.
+Under your direction, the priest digs through his ceiling into the palace attic, where you rendezvous with him on the decisive night. In the early hours of November 1, 1756, the two of you climb out onto the steep, slick lead-plated roof of the Doge's Palace. Far below lies the illuminated St. Mark's Square—one wrong step means falling to your death.
 
-- [Calmly request before the move: “Bring that old armchair too,” and plan a second escape straight through the new ceiling] -> roof_breakout
-- [Slip the spike inside the spine of a religious book and trick the jailer into carrying it to Father Balbi next door] -> balbi_pact
+- [Grip the seams between the lead plates and risk breaking through a high window into the palace hall] -> grand_escape
+- [Crawl slowly along the eaves in the thick fog, searching for a drainpipe leading down to the canal dock] -> risky_roof
 
-## balbi_pact
-### Act III: An Absurd, Glorious Two-Man Breakout
-Father Balbi was timid and loved to complain, yet under your infectious enthusiasm he finally agreed to the mad scheme. You tucked the sharpened spike inside the spine of a thick Bible, heaped a plate of buttered macaroni on top, and charmed the hungry jailer into delivering the whole bundle straight to Balbi.
+## bribe_jailer
+### Act III: Wine, Intelligence, and an Alliance with a Priest
+Calling on your natural social charm, you use entertaining stories and generous tips to quickly win over Lorenzo, the greedy and bored jailer. Not only do you secure wine, fine meals, and candlelight, you also use him to secretly pass notes to Father Balbi in the cell next door.
 
-On the night of October 31, 1756, as Halloween bells echoed across Venice, Balbi broke through his ceiling, crawled across the dusty rafters, and tapped the agreed signal right above your head.
+The priest initially has zero faith in escaping, but your infectious optimism and careful planning persuade him. You slip the metal tool hidden inside a Bible past the unwitting jailer to Balbi and set the escape for the eve of All Saints' Day. That night, a heavy fog blankets Venice as the two of you break through the ceiling and climb onto the dizzying lead roof.
 
-Within half an hour, the ceiling cracked wide open. Coated in sawdust and cobwebs, the two of you grinned at each other like runaway cats emerging from a chimney.
+- [Boldly break a window to enter the Doge's Palace corridors, change into fine clothes, and pose as a lost visitor] -> grand_escape
+- [Attempt to rappel straight down to the ground from the outer scaffolding on the roof] -> risky_roof
 
-- [Fearlessly pry open the outer lead sheets and step out onto the slippery roof of the Doge's Palace beneath the stars] -> roof_breakout
-- [Pause to twist bedsheets into rope and slip into your finest velvet coat—“even an escape deserves style”] -> velvet_escape
+## grand_escape
+### Act IV: The "Lost Nobleman" Walking Out the Front Gate
+You successfully break through a window and drop into the palace's ornate archives and corridors. You quickly change into a hidden silk coat and feathered hat—even after crawling out of a ceiling, you still look like an elegant gentleman fresh from a masquerade ball.
 
-## roof_breakout
-### Act IV: Graceful Acrobatics Above the Plaza
-Thick November fog blanketed the night as you climbed onto the steep, moss-slick roof. Far below waited the stone piazza; one careless slip would turn a brilliant breakout into tragedy.
+At daybreak, the palace guards open the doors for their morning rounds and jump in surprise at seeing you and the disheveled priest standing inside. Instead of panicking and running, you put on your most authoritative, impatient aristocratic tone: "We were locked in here last night—open the door and let us out at once!"
 
-Tying Balbi securely with twisted bedsheet rope, you eased your way toward a skylight and dropped smoothly into the grand halls of the Doge's Palace. Just as you caught your breath, early-morning passersby spotted you through a window and shouted: “Open up! There are thieves inside!”
+Completely intimidated by your presence, the guard respectfully unlocks the main gate! You stroll calmly across St. Mark's Square, hop into a gondola, and row straight toward the mainland border without looking back. Your escape from the Piombi instantly becomes the most sensational story in all of Europe.
 
-Danger closed in from every side!
+After fleeing to Paris, you discover the French treasury is nearly empty, and the government is desperate to raise money to build a military academy. Drawing on the probabilistic intuition you honed at the gambling tables, you pitch an unprecedented idea to the finance minister: **launching a French national lottery**.
 
-- [Straighten your wig and collar, stride right down to the main gate, and call out like a noble leaving a late banquet: “Open up—the servants locked me in!”] -> bluff_gate
-- [Duck behind a table before guards arrive, grab a cloak, and slip straight into the morning crowd of gondoliers] -> canal_flight
+- [Dedicate yourself fully to the lottery and finance, reinventing yourself as a respected Parisian banker] -> ending_banker
+- [Take your massive lottery earnings and keep traveling across Europe, befriending celebrities and savoring life] -> ending_history
 
-## velvet_escape
-### Act IV: Fooling Death with Theater
-“Escape is an art, Balbi—never scuttle away like a rat.” You had even packed a curled wig, a lace cravat, and your richest crimson velvet coat.
+## risky_roof
+### Act IV: Close Calls in the Fog and New Fortune in Paris
+Crawling across the slick lead plates nearly costs you your life when a sudden gust of wind almost blows you off the edge into St. Mark's Square. At the last second, you catch the iron frame of a skylight and tumble awkwardly with the priest into the palace archives.
 
-When you reached the grand entrance hall of the Doge's Palace, the massive doors stood bolted while a sleepy guard yawned outside. Brute force would bring the entire Venetian watch down on your heads in seconds.
+Despite the harrowing ordeal, your nerve and quick thinking let you bluff past the guards and escape Venice by boat. Overnight, your jailbreak makes you famous across the continent—even Voltaire and European monarchs want to meet you.
 
-Drawing a deep breath, you flashed the brightest, most effortlessly aristocratic smile of your life.
+Arriving in Paris, your sharp business instincts and charm convince the French government to adopt your proposal for a wildly successful state lottery. You grow rich overnight as gold pours into your pockets. Yet deep down, a quiet restlessness sets in—should you keep chasing the thrill, or finally settle down?
 
-- [Knock briskly and order the guard to open the door in a haughty, polished voice—performing the boldest improvisation of your life] -> bluff_gate
-- [Slip down a side corridor into the mist of St. Mark's Square and leap into the first gondola pulling up to the quay] -> canal_flight
-
-## bluff_gate
-### Act V: History's Most Stylish Escape Artist
-Half-asleep, the guard swung open the heavy door. Seeing a poised gentleman in crimson velvet looking entirely unbothered, he never dared question you—bowing politely as he waved you out and even pointing the way to the canal!
-
-As your gondola oars sliced through the morning mist, the alarm bells of the Doge's Palace finally erupted behind you. Too late: beneath the rising Adriatic sun, you were already racing toward the salons of Paris, the gaming tables of London, and the royal courts of all Europe.
-
-- [Live out your legendary adventures, recording your loves, gambles, and breakout in your immortal memoir *History of My Life*] -> ending_history
-- [Imagine if you had stayed in Venice instead of fleeing to Paris, working quietly to spark reform inside the republic...] -> ending_rebel
-
-## canal_flight
-### Act V: The Kaleidoscope of Europe
-The skiff darted through the misty waterways, leaving the palace bells far behind. Over the next thirty years, your footsteps crossed Paris, London, Vienna, and Saint Petersburg.
-
-You won a fortune helping launch the French state lottery, laughed over wine with Voltaire, Mozart, and Catherine the Great, and tasted every joy the century offered. Outsiders saw only a dashing rake—never guessing how fiercely your heart loved music, mathematics, literature, and freedom.
-
-- [Retire in later life as librarian of Dux Castle in Bohemia, calmly finishing *History of My Life*] -> ending_history
-- [Set aside the wandering life and open an academy blending philosophy, art, and free thought] -> ending_academy
+- [Invest your money in stable business ventures and writing, aiming to settle permanently into European high society] -> ending_banker
+- [Ride the wave of good fortune to keep adventuring, meeting Frederick the Great of Prussia and Catherine the Great of Russia] -> ending_history
 
 ## ending_history
-### Ending: Autobiography of a Free Soul (Historical Path)
-<!-- ending: true, badge: Historical Main Path, historical: true -->
-In 1798, you died peacefully at Dux Castle in Bohemia at the age of seventy-three.
+### Ending: The Libertine and Witness of a Century (Historical Route)
+<!-- ending: true, badge: Historical Mainline, historical: true -->
+In the end, you could never be bound by a quiet, settled life. Using the fortune made from the lottery, your footsteps span London, Berlin, St. Petersburg, and Madrid. You collaborate on opera with Mozart, debate philosophy with Voltaire, and—of course—leave behind countless passionate love affairs.
 
-Though posterity often remembers only your nickname as a great lover, what truly made you immortal was your sprawling three-thousand-page memoir, *History of My Life* (*Histoire de ma vie*). With wit, candor, and vivid sensory detail, you preserved eighteenth-century court intrigue, Enlightenment ideas, ordinary street life, and your unforgettable breakout from *The Leads*.
+Yet time spares no one. As the wave of the French Revolution sweeps across Europe and the glittering aristocratic world you knew begins to crumble, an aging Casanova accepts a post as librarian at Duchcov Castle in Bohemia.
 
-Like a shooting star no iron cage could trap, your story reminds every generation: **live vividly in the present, love life fiercely, and always guard your freedom.**
-
-#### How He Shaped History
-- **The only man to escape *The Leads***: His daring 1756 breakout from the Doge's Palace astonished all of Europe and remains one of history's most celebrated escapes.
-- **Preserved a living portrait of the 18th century**: *History of My Life* is treasured as one of the richest first-hand windows into European society, culture, and the Enlightenment.
-- **A restless polymath**: Beyond adventurer and writer, he worked as a violinist, secret agent, lottery designer, and enthusiastic amateur mathematician.
-
-#### Further Reading and References
-- Classic memoir: Giacomo Casanova, *History of My Life*
-- Historical account: Giacomo Casanova, *The Story of My Escape*
-
-## ending_rebel
-### Ending: The Smiling Revolutionary of the Lagoon (What-If Path)
-<!-- ending: true, badge: Historical What-If Path, historical: false -->
-In another theatrical parallel universe, after breaking out of *The Leads* you refused to flee abroad. Instead, you slipped between Venetian masquerade balls and secret salons, publishing razor-sharp satirical poems exposing the corruption and hidden prisons of the State Inquisitors.
-
-Within a few years, young Venetians marched across St. Mark's Square wearing your white mask, forcing the republic to abolish its secret cells early. You still loved wine and music—only this time, you helped win freedom for the entire city.
+There, in solitude and quiet, you begin writing your massive French-language autobiography, *History of My Life* (*Histoire de ma vie*). The book records not only your jailbreak and romances, but preserves with astonishing detail the daily life, cuisine, politics, and Enlightenment currents of eighteenth-century Europe. In 1798, you pass away peacefully at the castle.
 
 #### How He Shaped History
-- In real history, Casanova was repeatedly watched by Venetian authorities over banned books and freethinking ideas, yet preferred escaping with personal wit rather than sparking revolution.
-- This “what-if path” imagines the ESFP spirit turning its hatred of rigid cages into a bright rebellion for everyone.
+- **Literary and Historical Value**: Posterity often reduces Casanova to a mere "womanizer," yet his memoir *History of My Life* is in fact one of the most important primary sources for studying eighteenth-century European social history, cultural life, and the Enlightenment.
+- **Pioneer of the Modern Lottery**: He genuinely participated in the founding and promotion of the 1757 French Royal Military School Lottery (*Loterie de l'École royale militaire*), a system that directly influenced modern state-run charity lotteries.
+- **Cultural Icon**: To this day, his name remains synonymous with a charming adventurer who cherishes freedom and sensory pleasure.
 
-## ending_academy
-### Ending: Mentor of Joyful Philosophy (A Path of Enduring Conviction)
-<!-- ending: true, badge: Free Humanities Path, historical: false -->
-In your later years, instead of relying on cards and daring escapes, you used your fortune and connections from Paris to open a Salon of Free Humanities. Without rigid dogma or harsh punishment, students discovered the world through music, theater, lively debate, and travel.
+#### Further Reading & References
+- Primary Memoir: *Histoire de ma vie* (*History of My Life*), written between 1789 and 1798.
+- Overview: [Wikipedia: Giacomo Casanova](https://en.wikipedia.org/wiki/Giacomo_Casanova)
 
-You often told them with a smile: “Never let books turn you into dry machines—feel the wind, listen to people's stories, and dare to live completely as yourselves.”
+## ending_banker
+### Ending: The Legendary Rogue Kept by High Finance (What-If Route)
+<!-- ending: true, badge: Historical What-If, historical: false -->
+You decide to rein in your urge to wander and gamble, pouring your first fortune from the lottery into Parisian commerce and publishing. With your unmatched social charm, sharp reading of human nature, and fluency in multiple languages, you swiftly become European royalty's most trusted secret financial advisor.
+
+You avoid the fate of growing old alone in a remote Bohemian castle, remaining a vibrant fixture in Paris's most fashionable salons, surrounded by philosophers, artists, and young admirers. You might even have helped sponsor the *Encyclopédie*, becoming the Enlightenment's most pleasure-loving patron.
+
+Still, without those frantic years of fleeing across borders and spending fortunes in a single night, your memoirs might lack a bit of breathless drama—yet as you raise a glass of champagne with a smile, you decide this ending is not bad at all.
 
 #### How He Shaped History
-- Casanova embodied quintessential ESFP brilliance: swift improvisation, vivid sensory awareness, and a passion for turning every crisis into a grand stage.
-- His life proved that truly living in the moment can leave behind a cultural legacy enduring for centuries.
+- In real history, Casanova genuinely possessed first-rate business acumen and connections; had he not loved freedom so fiercely, acted so impulsively, and struggled to endure institutional restraint, he could easily have become one of the eighteenth century's most influential financiers or diplomats.
+- This what-if route highlights the tension within an ESFP figure between "thrill-seeking adventure" and "seizing practical opportunity."

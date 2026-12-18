@@ -1,152 +1,158 @@
 ---
 id: abraham-lincoln
 name: Abraham Lincoln
-title: Keeper of a Fractured Union
-theme: male-legends
-era: 1809–1865｜16th President of the United States・Leader of the Civil War
+title: Honest Abe
+theme: great-leaders
+era: 1809–1865 | American Civil War
 mbti: ESFJ
-secondaryMbti: [ENFJ, INFJ]
-traits: [Inclusive Mediator, Moral Resolve, Guardian of Unity]
-avatar: assets/images/male/abraham-lincoln.svg
-mood: poignant
-estimatedMinutes: 7
-summary: In America's darkest hour of impending division, he used deep empathy, humor, and quiet endurance to unite a "team of rivals," issue the Emancipation Proclamation, and preserve a nation dedicated to freedom and union.
-quote: We are not enemies, but friends. We must not be enemies.
+secondaryMbti: [INFJ, ENFJ]
+traits: [Principled, Empathetic and Inclusive, Pragmatic Visionary]
+avatar: assets/images/leaders/abraham-lincoln.svg
+mood: solemn
+estimatedMinutes: 8
+summary: The 16th President of the United States, born in a log cabin in Kentucky, held the Union together through humor, resilience, and extraordinary political skill during the Civil War, when the nation teetered on the brink of division. By signing the Emancipation Proclamation, he forever changed the course of American history.
+quote: A house divided against itself cannot stand.
 ---
 
 ## start
-### Act I: A "Team of Rivals" Inside the White House
-In the spring of 1861, as you took the oath as the sixteenth President of the United States, the nation felt like a porcelain bowl moments from shattering. Seven Southern states had declared secession, and the guns around Fort Sumter could ignite civil war at any heartbeat.
+### Act I: Cracks on the White House Desk
+In March 1861, you have just been sworn in as the 16th President of the United States. But waiting on your White House desk is not celebratory champagne—it is a map of a nation on the verge of falling apart.
 
-Even more baffling to outsiders was your cabinet—filled with political rivals who had attacked you fiercely and looked down on your humble origins: William Seward, Salmon Chase, and Edwin Stanton.
+Because of your opposition to the expansion of slavery, seven Southern states had already declared their secession from the Union before your inauguration, establishing the Confederate States of America. In April, Confederate forces fired the first shots of the Civil War at Fort Sumter in South Carolina. Your cabinet is in chaos: hardliners demand immediate military action, while moderates warn that using force could push even more border states into the South's arms.
 
-During that afternoon's cabinet meeting, Seward slapped the table and loftily implied that he should take charge and "steer the ship." Every pair of eyes turned toward you, waiting to see how this country lawyer from Illinois would respond.
+You, the tall, lanky man who once split logs, worked as a ferryman, and practiced law in rural communities, gaze out at the gloomy Potomac River. You must make your first major decision—
 
-- [Diffuse the tension calmly with a humorous story, then write Seward a gentle yet unmistakable private note affirming that you are the one who decides] -> team_of_rivals
-- [Soothe Seward's pride first and invite every cabinet member to speak honestly about the crisis, searching for common ground] -> careful_consensus
+- ["The Union must never be divided." Call up 75,000 volunteers to defend the Constitution and preserve the Union] -> call_troops
+- [Prioritize reassuring the border slave states that have not yet seceded, using political negotiations to buy time and secure allies] -> border_states
 
-## team_of_rivals
-### Act II: Winning Over the Sharpest Rivals with Grace
-You did not lose your temper, and you did not dismiss Seward. You simply sent him a steady, unmistakable letter: "If this must be done, I must do it."
+## call_troops
+### Act II: Reality After the First Shots
+Your mobilization order ignites enthusiasm across the North. Young men line up to enlist, believing the war will be over in just a few months. But the First Battle of Bull Run (First Manassas) in July delivers a crushing blow. The poorly equipped and inadequately trained Union army suffers a humiliating defeat. Even Washington politicians who came to watch the battle as if it were a picnic flee back to the city in disgrace.
 
-Your generosity and quiet wisdom swiftly won the respect of these proud elites. Soon even Secretary of War Stanton—who had once mocked you aloud as a "long-armed ape"—was won over by your sincerity and became your most loyal partner.
+Meanwhile, four more Southern states, including Virginia, actually secede from the Union. The White House is filled with accusations that you have acted too hastily. But you know that avoiding the war would only leave the country permanently divided in two.
 
-Yet the true storm broke in the summer of 1862. Civil War casualties mounted horribly, Union armies suffered setback after setback in the East, and the question of whether to free enslaved people in the South threatened to tear both the Union and your cabinet in two.
+- [Replace the overly cautious generals, study military strategy yourself, and strengthen the Northern army's logistics and discipline] -> war_strategy
+- [Expand the war's objective beyond simply "preserving the Union" and secretly begin drafting a document to abolish slavery] -> draft_emancipation
 
-- [Draft the Emancipation Proclamation, yet heed Seward's advice: wait until the Union wins a major battle before announcing it] -> wait_victory
-- [Worry that the border slave states might defect to the South; place "saving the Union" first while carefully testing public sentiment] -> preserve_union
+## border_states
+### Act II: A President Walking a Tightrope
+"I hope to have God on my side, but I must have Kentucky," you tell your advisers, half joking but entirely serious. Border states such as Maryland, Kentucky, and Missouri are caught between North and South. If they side with the Confederacy, Washington, D.C., could find itself surrounded by hostile territory.
 
-## careful_consensus
-### Act II: Listening Inside Every Fracture
-You listened patiently through every sharp criticism. In a nation teetering on collapse, you understood better than anyone: if your own cabinet split first, the Union was finished.
+You strategically suspend habeas corpus in certain areas to prevent rebellion, while assuring the border states that Union troops will not interfere with their existing property rights and institutions for the time being. This earns you fierce criticism from Northern abolitionists, who accuse you of being weak and compromising. Yet it also allows you to retain crucial railways and population centers.
 
-Like a skilled tuner of strings, you eased tension with humor and bound together talented rivals who barely liked one another by reminding them of shared duty.
+- [With the situation somewhat stabilized, shift your focus to reorganizing the Union army, which has suffered repeated defeats on the front lines] -> war_strategy
+- [Stand firm against internal pressure and prepare to turn emancipation into a moral weapon that could change the course of the war] -> draft_emancipation
 
-Yet by the summer of 1862, heartbreaking casualty lists arrived from the front day after day. Abolitionists scolded you for moving too slowly, while conservatives and border states warned that emancipation would trigger immediate rebellion. Alone inside the White House telegraph office, you lay awake through the night.
+## war_strategy
+### Act III: The Bloody Dawn of Antietam
+By the autumn of 1862, the war has dragged on for more than a year, with tens of thousands dead and wounded. Although you originally knew almost nothing about military affairs, you spend every night in the telegraph office, studying books on military strategy with the same determination you once applied to teaching yourself law.
 
-- [Lift the war onto higher moral ground by drafting the Emancipation Proclamation] -> wait_victory
-- [Write an open letter explaining that your paramount goal is saving the Union, buying precious breathing room for deeper reform] -> preserve_union
+In September, Confederate General Robert E. Lee attempts to invade Maryland. If he succeeds, Britain and France may recognize the Confederacy and intervene in the war. The Union army clashes with Confederate forces along Antietam Creek in what becomes the bloodiest single day in American history. Although the Union commander fails to completely destroy the enemy army, Lee is finally forced to retreat.
 
-## wait_victory
-### Act III: The Blood-Red Dawn of Antietam
-You locked the finished draft of the Emancipation Proclamation inside your desk drawer and waited anxiously for a victory—without one, the proclamation would look to the world like a desperate cry of defeat.
+Your cabinet falls silent as it examines the casualty lists. But you reach into your pocket and pull out a document you have been revising for weeks.
 
-On September 17, 1862, the Battle of Antietam erupted: the bloodiest single day in American history, leaving more than twenty-two thousand dead and wounded. Union forces barely held the field, forcing Robert E. Lee's army to retreat.
+- [Seize this hard-won "limited victory" and officially announce the Emancipation Proclamation] -> emancipation_act
+- [Worried that the proclamation will anger the border states and white soldiers, wait for a truly decisive military victory before announcing it] -> delay_declaration
 
-The moment had arrived. When you spread the document across the cabinet table, your palms felt faintly damp. Once the ink dried and copies flew across the nation, this war would no longer be fought merely for territory—it would be fought for the ultimate truth that all people are created equal.
+## draft_emancipation
+### Act III: Thunder in the Desk Drawer
+You have long despised slavery. "If slavery is not wrong, nothing is wrong." But as President, your foremost responsibility is to preserve the Union.
 
-- [Firmly sign the Emancipation Proclamation on New Year's Day 1863, bringing the dawn of freedom to nearly four million enslaved people] -> emancipation_day
-- [At the same time, begin pushing for the Thirteenth Amendment so slavery can never return once the war ends] -> amendment_fight
+Secretary of State William Seward warns you: "Mr. President, if we issue the Emancipation Proclamation while our armies are suffering defeat after defeat, people will see it as nothing more than a desperate last resort." You nod, lock the draft in your desk drawer, and patiently wait for a turning point on the battlefield.
 
-## preserve_union
-### Act III: A Painful Balance Under Crushing Weight
-"If I could save the Union without freeing any slave I would do it, and if I could save it by freeing all the slaves I would do it." Your honesty ached to read.
+In September 1862, the Battle of Antietam finally stops Lee's advance into the North. Although the outcome is far from perfect, the opportunity has arrived.
 
-Many condemned you as cold or overly cautious; only you knew how the young faces of fallen soldiers haunted your dreams every night. At last, after Antietam halted Lee's advance in the autumn of 1862, you refused to delay any longer.
+- [Now is the time! Issue the Emancipation Proclamation and transform this war into a struggle for freedom] -> emancipation_act
+- [Delay the announcement and concentrate resources on finding generals who are truly willing to fight] -> delay_declaration
 
-You understood clearly: unless the poison of slavery was pulled out by its roots, even a stitched-together map would never bring lasting peace.
+## emancipation_act
+### Act IV: The Two-Minute Speech at Gettysburg
+On January 1, 1863, you officially sign the Emancipation Proclamation, declaring that enslaved people in the rebellious states "shall be then, thenceforward, and forever free." This not only strikes a major blow against the Southern economy but also makes European nations such as Britain and France, which oppose slavery, reluctant to openly support the Confederacy. It also enables nearly 200,000 African American soldiers to join the Union army.
 
-- [Formally sign the Emancipation Proclamation, transforming the Civil War into a new birth of freedom] -> emancipation_day
-- [Rally every persuadable lawmaker in Congress, vowing to pass a constitutional amendment abolishing slavery forever before the guns fall silent] -> amendment_fight
+That July, Union forces win a decisive victory at Gettysburg, and the tide of the war finally turns. In November, you are invited to attend the dedication ceremony of the Soldiers' National Cemetery at Gettysburg. The keynote speaker delivers an impassioned address lasting two full hours. When your turn comes, you take out a few hundred words written on a small piece of paper and read them in a calm but resolute voice in just two minutes.
 
-## emancipation_day
-### Act IV: Two Minutes at Gettysburg
-On January 1, 1863, your hand trembled faintly from shaking hands with hundreds of New Year's visitors. You paused for one second before signing and smiled: "If my name ever goes into history, it will be for this act."
+> ...that this nation, under God, shall have a new birth of freedom—and that government of the **people, by the people, for the people**, shall not perish from the earth.
 
-That summer, Union forces won a decisive turning point at Gettysburg. In November, you were invited to speak at the dedication of the national cemetery. The featured orator spoke passionately for two hours; when your turn came, you held only two sheets of paper and delivered just two hundred and seventy-two words in a hoarse, warm voice lasting barely two minutes:
+The audience is initially so quiet that the silence feels awkward. You even wonder whether your speech has been a complete failure. But a few days later, newspapers publish the entire address, and the whole nation is deeply moved.
 
-"...that government of the people, by the people, for the people, shall not perish from the earth."
+- [Launch a full-scale offensive while pushing for the Thirteenth Amendment to the Constitution to abolish slavery throughout the nation] -> final_push
+- [With victory seemingly within reach, begin considering how to rebuild the South peacefully and avoid endless resentment] -> reconstruction_plan
 
-- [Carry that conviction through the final two years of war until the moment of surrender at Appomattox] -> victory_grace
-- [Extend an olive branch to the South in your second inaugural address: "with malice toward none, with charity for all"] -> charity_for_all
+## delay_declaration
+### Act IV: Finding a General Who Dares to Fight
+You decide to postpone the proclamation and devote all your energy to fixing the military command structure. General George McClellan, commanding the army in the East, is excellent at training troops but consistently too cautious and hesitant to act. You even find yourself writing him a sarcastic letter: "Dear General, if you are not planning to use your army anytime soon, may I borrow it?"
 
-## amendment_fight
-### Act IV: A Battle Harder Than the Battlefield
-You knew the Emancipation Proclamation was a wartime executive measure—once peace returned, courts or a future president might try to overturn it.
+After countless disappointments, you finally discover Ulysses S. Grant on the Western front. When others report that Grant drinks too much, you laugh and ask: "What brand of whiskey does he drink? Tell me, so I can send a barrel to every other general!"
 
-To carve freedom into America's very soul, you personally met wavering representatives, listened to their fears, struck pragmatic deals, and kept your aides running through the night. You told your cabinet: "This amendment must pass—it is the hope of all humanity."
+In the summer of 1863, Grant captures Vicksburg, while the Union also wins a major victory at Gettysburg. The balance of victory begins to shift. But debates in Congress over the future of slavery have already reached a boiling point.
 
-On January 31, 1865, the House of Representatives narrowly passed the Thirteenth Amendment permanently abolishing slavery. Cheers shook the chamber rafters as Black spectators in the gallery wept and embraced one another.
+- [Push the Thirteenth Amendment to the Constitution with all your strength before the war ends, leaving no unfinished business] -> final_push
+- [To end the bloodshed as quickly as possible, favor conditional peace negotiations and compromises with the South] -> ending_compromise
 
-- [With peace close at hand, begin shaping a gentle plan to heal the wounds of both North and South] -> charity_for_all
-- [Prepare for the historic spring morning in 1865 when General Lee surrenders at Appomattox] -> victory_grace
+## final_push
+### Act V: The Handshake at Appomattox and the Night at the Theater
+In April 1865, after four devastating years of civil war, the Confederate army is exhausted and running out of supplies. General Lee surrenders to Grant at Appomattox Court House. You insist on generous surrender terms for Confederate soldiers: let them keep their horses and their dignity, and allow them to return home to farm. "Do not be too harsh with them. We must make them our fellow countrymen again."
 
-## victory_grace
-### Act V: Spring Wind and a Theater in April 1865
-On April 9, 1865, Confederate General Robert E. Lee surrendered, bringing four agonizing years of civil war to an end.
+With your forceful advocacy, Congress has also passed the Thirteenth Amendment, which completely abolishes slavery. After enduring the loss of your son and four years of immense pressure, your deeply lined face finally shows a rare expression of relief.
 
-That evening, a joyful crowd gathered outside the White House as a band asked what tune to play. Smiling, you requested the beloved Southern song *Dixie*, saying: "We have fairly captured it—it belongs to all of us now."
+On the evening of April 14, your wife suggests going to Ford's Theatre to watch a lighthearted comedy, Our American Cousin. You are feeling rather tired, but the war is finally over. Perhaps you deserve one relaxing evening—
 
-On the night of April 14, Good Friday, you and Mary took a rare evening to relax at Ford's Theatre and watch a comedy. The air outside the box was quiet. For the first time in years, you exhaled softly, smiling as you thought about how to rebuild a battered nation.
+- [Go to Ford's Theatre as planned and enjoy a long-awaited evening of peace alongside the citizens] -> ending_history
+- [Heed the security warnings from your bodyguards and cabinet, stay at the White House, and strengthen security] -> ending_survived
 
-- [Amid the laughter of the theater, meet the bullet that altered American history, remembered forever as a martyr for union] -> ending_history
-- [Imagine if you had heeded your guard's advice, stayed home that night, and lived to guide Reconstruction yourself...] -> ending_reconstruct
+## reconstruction_plan
+### Act V: With Malice Toward None
+In your second inaugural address in March 1865, you do not boast about the approaching military victory. Instead, you calmly call upon the wounded nation to heal:
 
-## charity_for_all
-### Act V: Victory Without Malice
-In your Second Inaugural Address, you refused to boast of Northern triumph. Instead, you framed the terrible war as a shared reckoning borne by North and South alike.
+> With malice toward none, with charity for all... let us strive on to finish the work we are in, to bind up the nation's wounds.
 
-"With malice toward none, with charity for all," you said. Inside your heart stood a clear blueprint for Reconstruction: no vengeance, no humiliation of the South—only outstretched hands helping a bruised family mend its roof.
+One month later, the Civil War officially ends. You already have a blueprint for postwar Reconstruction in mind: ensure that newly freed African Americans enjoy basic rights while avoiding the further division of Northern and Southern society through vengeful punishment.
 
-On the night of April 14, 1865, you stepped into your box at Ford's Theatre wearing a rare, peaceful smile.
+On the evening of April 14, the White House is brightly lit. You are preparing to leave for a relaxing evening at Ford's Theatre when you suddenly remember that a draft proposal concerning the reconstruction of the South is still sitting on your desk, awaiting your final decision.
 
-- [Five days into peace, let the final light of your life seal America's greatest lesson in grace] -> ending_history
-- [Stay in history to fulfill your promise of "charity for all," walking beside the nation as it slowly heals] -> ending_healing
+- [Set the paperwork aside and go to Ford's Theatre. You can continue changing the country tomorrow] -> ending_history
+- [Cancel tonight's outing and stay at the White House to finalize the Reconstruction legislation with your advisers] -> ending_survived
 
 ## ending_history
-### Ending: A Nation of All the People (Historical Path)
-<!-- ending: true, badge: Historical Main Path, historical: true -->
-On the morning of April 15, 1865, you drew your final breath inside a small boardinghouse across from Ford's Theatre, at the age of fifty-six. Tears glistened in Secretary Stanton's eyes as he whispered: **"Now he belongs to the ages."**
+### Ending: Now He Belongs to the Ages (Historical Timeline)
+<!-- ending: true, badge: Historical Mainline, historical: true -->
+At around 10 p.m. on April 14, 1865, inside a private box at Ford's Theatre, John Wilkes Booth, a radical Confederate sympathizer from the South, slips into the box while the audience is laughing at the comedy and shoots you in the back of the head.
 
-Though you never lived to see Reconstruction finished, your empathy and endurance held the United States back from the edge of the abyss. You not only preserved the Union—through the Emancipation Proclamation and the Thirteenth Amendment, you turned freedom and equality from a distant promise into constitutional law.
+You are carried across the street to a boarding house for emergency treatment, but your injuries are too severe. You pass away at 7:22 the following morning, at the age of 56. Standing beside your bed, Secretary of War Edwin Stanton wipes away his tears and softly utters the immortal words: "Now he belongs to the ages."
+
+You never live to see the postwar peace and racial equality you dreamed of. But you give your life to preserve a united nation without slavery.
 
 #### How He Shaped History
-- **Preserved the American Union**: Provided steady leadership through four brutal years of Civil War, preventing the United States from splitting into two rival nations.
-- **Ended slavery in the United States**: Issued the Emancipation Proclamation and spearheaded the Thirteenth Amendment, permanently abolishing slavery in law.
-- **Left democracy's most enduring speech**: The *Gettysburg Address* articulated "government of the people, by the people, for the people," inspiring democratic ideals around the world.
+- **Preserving the American Union**: During the greatest crisis of division in American history, Lincoln's determination and political skill helped the Union win the Civil War, establishing the constitutional principle that the Union is indivisible.
+- **Ending Slavery in America**: From the Emancipation Proclamation to the Thirteenth Amendment, he helped secure freedom for millions of African Americans and laid the legal foundation for the civil rights movements that followed.
+- **Redefining the Spirit of Democracy**: His famous Gettysburg Address distilled America's founding ideals into the phrase "government of the people, by the people, for the people," a statement that remains one of the most frequently quoted expressions in democratic politics around the world.
 
 #### Further Reading and References
-- Classic biography: Doris Kearns Goodwin, *Team of Rivals: The Political Genius of Abraham Lincoln*
-- Historical texts: Abraham Lincoln, *The Gettysburg Address* and *Second Inaugural Address*
+- Historic Speech: [Full Text of the Gettysburg Address (U.S. National Archives)](https://www.archives.gov/milestone-documents/gettysburg-address)
+- Historical Document: [Background on the Emancipation Proclamation](https://www.archives.gov/exhibits/featured-documents/emancipation-proclamation)
 
-## ending_reconstruct
-### Ending: A Century Ahead on the Road to Healing (What-If Path)
-<!-- ending: true, badge: Historical What-If Path, historical: false -->
-In a gentler parallel universe, you stayed at the White House that evening with your young son Tad, escaping the assassin's bullet at Ford's Theatre.
+## ending_survived
+### Ending: The Continuation of Unfinished Work (Alternate History)
+<!-- ending: true, badge: Alternate History, historical: false -->
+That night, you never enter Ford's Theatre. The following day, the Secret Service and the War Department uncover a coordinated assassination plot targeting the President, Vice President, and Secretary of State, shocking the entire nation.
 
-Over the next four years, your patience and gift for mediation restrained vengeance in Congress while firmly protecting voting rights and education for newly freed Black citizens. Through careful listening and steady compromise, North and South spared themselves a century of harsh segregation and bitterness, healing far sooner.
+Having narrowly escaped death, you are able to personally lead the most difficult period of postwar Reconstruction. Balancing moderate reconciliation with unwavering principles, you prevent Northern radicals from imposing excessive revenge on the South. At the same time, you use federal authority to stop Southern states from introducing discriminatory laws designed to restrict African Americans' rights to vote and receive an education.
 
-#### How He Shaped History
-- In real history, after Lincoln's assassination, his successor Andrew Johnson lacked Lincoln's moral authority and unifying skill, plunging Reconstruction into turmoil and lasting racial injustice.
-- This "what-if path" reveals the irreplaceable strength of ESFJ leadership: empathetic listening joined with steady principle can mend a broken society better than any weapon.
-
-## ending_healing
-### Ending: The Carpenter's Son Who Mended the Cracks (A Path of Enduring Conviction)
-<!-- ending: true, badge: Path of Reconciliation, historical: false -->
-You never forgot that you were a frontier boy who once split rails and mended fences with his own hands. In the postwar years, you treated the entire Union like an old house battered by a storm, patiently repairing it brick by brick.
-
-You visited battered Southern towns and newly opened schools for freed children alike. A century later, visitors standing before your memorial remembered not only the liberator, but a gentle father who insisted on meeting the fiercest hatred with charity.
+Four years later, when your second term ends, you finally fulfill a dream you had cherished since your youth on the Illinois prairie: returning quietly to your hometown of Springfield. You still wear your tall stovepipe hat and stand on your porch, telling passing neighbors simple yet humorous stories.
 
 #### How He Shaped History
-- Lincoln embodied the warmest side of the ESFJ spirit: acutely attuned to others' feelings, humble enough to listen to rivals, and brave enough to protect the whole community when history demanded it.
-- His leadership proved that true strength never lies in crushing enemies, but in bringing former enemies back to the same table.
+- In real history, after Lincoln's assassination, his successor, President Andrew Johnson, adopted policies that were extremely lenient toward the old Southern establishment. As a result, African Americans continued to suffer under racial segregation, including Jim Crow laws, for nearly another century.
+- If Lincoln had lived several more years and personally directed Reconstruction, America's progress toward racial equality and reconciliation between North and South might have avoided many painful setbacks.
+
+## ending_compromise
+### Ending: A Fragile Ceasefire (Compromise Timeline)
+<!-- ending: true, badge: Realpolitik Compromise, historical: false -->
+To bring the nation's young men home as soon as possible, you accept a painful political compromise during the final years of the war: the Union is restored, but Southern states are granted extensive autonomy and allowed to determine their own timetables for the "gradual abolition of slavery."
+
+The war ends a year early, saving tens of thousands of soldiers' lives. Many people praise you as a pragmatic peacemaker.
+
+However, this ceasefire agreement plants the seeds of long-term problems. Over the following decades, Southern states repeatedly delay reform, and promises of freedom and equality are broken again and again. Under your decision, history takes a path that is less bloody but considerably longer and more turbulent.
+
+#### How He Shaped History
+- This path reflects Lincoln's genuine internal dilemma: he deeply despised slavery, yet cherished human life and respected constitutional procedures.
+- In reality, Lincoln ultimately chose to resolve the problem completely rather than postpone it for the next generation. He understood that peace without addressing fundamental contradictions is ultimately just the prelude to another storm.

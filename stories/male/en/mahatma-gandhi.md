@@ -1,154 +1,160 @@
 ---
 id: mahatma-gandhi
 name: Mahatma Gandhi
-title: The Gentle Pilgrim of Freedom
-theme: male-legends
-era: 1869–1948｜Leader of the Indian Independence Movement・Pioneer of Nonviolence
+title: The Great Soul
+theme: peaceful-revolutionaries
+era: 1869–1948｜British Raj・India
 mbti: INFJ
-secondaryMbti: [INFP, ENFJ]
-traits: [Nonviolent Conviction, Steadfast Idealism, Moral Inspiration]
+secondaryMbti: [ENFJ, INFP]
+traits: [Nonviolence, Pursuit of Truth, Self-Discipline]
 avatar: assets/images/male/mahatma-gandhi.svg
-mood: inspiring
-estimatedMinutes: 7
-summary: Once a shy young lawyer thrown off a train in South Africa, he awakened to shake the British Empire using nonviolent resistance and a pinch of sea salt—ultimately giving his life to guard peace amid division.
+mood: serene
+estimatedMinutes: 8
+summary: The Father of the Indian Nation who traded his lawyer's suit for homespun cloth, wielding nonviolent resistance and truth to lead hundreds of millions peacefully out of British colonial rule.
 quote: Be the change that you wish to see in the world.
 ---
 
 ## start
-### Act I: A Freezing Platform in Pietermaritzburg
-On June 7, 1893, the South African winter night cut to the bone. At just twenty-three years old, freshly qualified as a lawyer in London, you wore a crisp suit and held a lawful first-class train ticket bound for Pretoria.
+### Act I: The First-Class Carriage on a Cold South African Night
+In the winter of 1893, the night wind in Pietermaritzburg, South Africa, cuts to the bone. You are a young Indian man who has just earned his law degree in London, dressed in a sharp suit, clutching a legally purchased **first-class train ticket**.
 
-Yet when the train pulled into Pietermaritzburg station, a white passenger walked into your compartment, pointed at your skin, and shouted: “Colored men are not allowed in first class!”
+The conductor walks up, staring coldly at the color of your skin: "People of color are not allowed in first class. Move to the baggage car in the back." Calmly, you show your ticket and try to reason with him. A second later, several police officers rush in and violently throw you and your luggage off the train onto the platform.
 
-The conductor ordered you to move to third class. Holding up your ticket, you protested—and in the next second, police dragged you out and hurled both you and your luggage onto the dark, freezing platform. Shivering alone in the waiting room, humiliation and anger surged inside you.
+The train thunders away, leaving you shivering alone in the freezing waiting room. For the first time, you feel the raw sting of colonial rule and racial discrimination. Staring into the pitch-black sky, a single thought rises within you—
 
-- [Refuse to flee back to India or turn to violence; stay in South Africa to defend dignity through law and peaceful resistance] -> satyagraha_birth
-- [Swallow the immediate insult and write quietly in your notebook: “Violence only breeds stronger violence—there must be another weapon.”] -> quiet_resolve
+- [Buy a ticket back to India immediately, fleeing this land of humiliation and injustice] -> flee_south_africa
+- [Stay in South Africa, using the law and peaceful protest to speak for your oppressed compatriots] -> stay_south_africa
 
-## satyagraha_birth
-### Act II: The Awakening of Nonviolence
-Over twenty-one years in South Africa, you transformed completely. The young lawyer who once trembled too hard to speak in court forged a strength that frightened an entire empire—you called it ***Satyagraha***, “holding firmly to truth.”
+## flee_south_africa
+### Act II: The Call of the Homeland and Inner Struggle
+You originally planned to pack your bags and return to Bombay for a comfortable middle-class life as a lawyer. Yet on the eve of your departure, you read in the newspaper that the South African government is preparing to strip Indian immigrants of their right to vote. The helpless eyes of your compatriots flash through your mind.
 
-In 1915, you traded your Western suit for homespun white cloth and returned to India. British colonial rule taxed the people ruthlessly, even monopolizing salt—so poor villagers could be arrested simply for scooping natural salt from the sea.
+You suddenly realize that if even you—with your higher education—choose silence and escape, who will those illiterate, exploited laborers turn to for help? You tear up your return ticket and decide to stay for one month to help them organize protests. You never imagined that one month would turn into twenty-one years.
 
-Anger boiled across India as young radicals demanded armed rebellion. Yet you calmly picked up a bamboo staff and fixed your gaze on the Arabian Sea, 240 miles away.
+In South Africa, you gradually discover that legal lawsuits alone are far from enough—the law itself is often written by those in power.
 
-- [Launch the Salt March: walk to the sea yourself and lift a handful of natural sea salt] -> salt_march
-- [First spread the spinning-wheel movement across India, helping every household break free from British cloth] -> khadi_movement
+- [Propose "Satyagraha" (Holding onto Truth): even if beaten or imprisoned, never strike back with violence] -> return_india
+- [Call for a mass strike and publicly burn the discriminatory "registration passes," forcing the government to face reality] -> burn_passes
 
-## quiet_resolve
-### Act II: A Silent Revolution of Spinning Wheels
-Returning to India, you did not rush onto political stages. Instead, you walked into remote villages and listened to farmers' hunger and tears. You knew that unless ordinary people felt dignity, independence would be merely a game for elites.
+## stay_south_africa
+### Act II: The Birth of Satyagraha
+You do not board the ship home. Instead, you found a newspaper and organize the Natal Indian Congress to fight for the dignity of local Indian laborers and merchants. Yet as the colonial government grows harsher—introducing a law forcing Indians to register their fingerprints—peaceful petitions fail completely.
 
-Each day you worked the wooden spinning wheel (*charkha*) and refused imported British cloth. Soon that gentle, stubborn force swept the nation—millions set aside foreign garments for plain white homespun *khadi*.
+Enraged compatriots shake their fists at a rally, shouting: "We must take up arms!" You step onto the podium, your voice quiet yet unyielding: "Hatred cannot be defeated by hatred; only love and truth can do that." You name this form of nonviolent resistance **Satyagraha (Holding onto Truth)**.
 
-In 1930, when the British still refused to lift the unjust Salt Tax, the eyes of all India turned toward you.
+- [Lead the crowd in peaceful marches and strikes, even if you are the first to walk into prison] -> return_india
+- [Step back temporarily to negotiate a compromise with the government for milder terms] -> burn_passes
 
-- [Lead seventy-eight followers out of Sabarmati Ashram on the Salt March that will astonish the world] -> salt_march
-- [Send the British Viceroy a polite yet unmistakable warning letter, offering one final chance for justice] -> khadi_movement
+## burn_passes
+### Act III: Shedding the Suit, Walking into Rural India
+In 1915, carrying the belief in nonviolent non-cooperation forged in South Africa, you return to your long-missed homeland of India. The elites of the Indian National Congress welcome you warmly, hoping you will immediately deliver fiery speeches demanding the British hand over power.
+
+However, your mentor, Gokhale, offers you a piece of advice: "Keep your mouth shut for a year, and travel by third-class train to see the real India." You follow his words. You shed your expensive English suit for rough, hand-spun Indian cloth (**Khadi**) and walk through impoverished villages. You see peasants forced to pay heavy taxes just to buy a piece of clothing or eat a pinch of salt.
+
+In 1930, the British government tightens its grip further, monopolizing **salt**—a basic necessity of life—making it illegal even to pick it up from the seashore. The Congress Party argues endlessly, unsure how to fight back.
+
+- [Announce that you will walk to the sea yourself to make salt, challenging the entire British Empire with a single pinch] -> salt_march
+- [Launch a nationwide strike and boycott of British goods, avoiding direct clashes with the police for now] -> boycott_british
+
+## return_india
+### Act III: On the Eve of a Salt Revolution
+Back in India, you do not stay in a luxurious Bombay mansion. Instead, you move into a humble **Ashram** (spiritual retreat), cleaning toilets with your own hands and spinning yarn on a wooden wheel. Many followers call you **Mahatma (The Great Soul)**, a title that weighs heavily on your shoulders.
+
+At this moment, the Indian people's anger toward the British Empire is nearing a boiling point. Young revolutionaries begin secretly plotting bombings and assassinations. You know deep down that if India descends into violent revolution, it will only invite more brutal, bloody crackdowns from the British army. You must find a symbol of resistance that even the poorest, illiterate peasant woman can understand and join.
+
+Your eyes fall upon the humblest thing on every dining table—**salt**.
+
+- [Launch the "Salt March," walking hundreds of kilometers on foot to the Arabian Sea to gather salt] -> salt_march
+- [Write a letter to the British Viceroy, Lord Irwin, offering one last chance for peaceful reform] -> letter_to_irwin
 
 ## salt_march
-### Act III: A Pinch of Salt That Shook an Empire
-On March 12, 1930, leaning on your bamboo staff, you took the first step. Villagers sprinkled the roads with flowers and water; the little band of seventy-eight swelled mile by mile into a river of white stretching across the land.
+### Act IV: Three Hundred and Ninety Kilometers Barefoot
+On March 12, 1930, now past sixty years old, you lean on a bamboo staff and set out from your Ashram with 78 followers. Day after day, you walk barefoot over scorching dust. Villagers along the way scatter flowers and join this silent yet awe-inspiring procession.
 
-Twenty-four days later, on the morning of April 6, you stepped barefoot into the shallow sea at Dandi, bent down, and lifted a tiny pinch of sunlit sea salt from the mud.
+Twenty-four days later, when you reach the coastal town of Dandi, the crowd behind you has swelled from dozens to tens of thousands. As the morning sun bathes the beach, you bend down and scoop up a handful of **natural sea salt** from the mud. That simple gesture ignites resistance across all of India. Millions rush to the shores to boil salt, and within weeks, British prisons overflow with peaceful protesters.
 
-Not a shot was fired; not a drop of blood fell—yet an invisible crack split the mighty British Empire in two. Millions rushed to the coasts to boil salt. Panicking, the colonial government arrested more than sixty thousand people—including you.
+Meanwhile, at the Dharasana Salt Works, armed police raise steel-tipped clubs and swing them fiercely at unarmed marchers. Not a single person fights back; as one row falls, the next steps forward to take its place. Blood and groans test the depths of your heart—
 
-- [At the brutal Dharasana Salt Works crackdown, hold fast to “never strike back,” letting the world witness colonial cruelty] -> dharasana_stand
-- [Plan the next wave of peaceful resistance from prison while preparing to attend the Round Table talks in London] -> london_talks
+- [Hold firm to nonviolence, urging the crowd never to strike back so the whole world sees the colonizer's brutality] -> quit_india
+- [Fear heavy casualties and urgently call a halt to the salt works protest to protect your followers] -> pause_movement
 
-## khadi_movement
-### Act III: Cracks in the Empire on Which the Sun Never Set
-Your letter read with the courtesy of a gentleman and the edge of a blade: “If you do not repeal this cruel salt tax, my companions and I will break it with our own hands.”
+## boycott_british
+### Act IV: Turning Spinning Wheels and Restless Streets
+You call upon all Indians to boycott British cloth. In every home, ancient wooden spinning wheels begin to turn as people weave their own garments. Textile mills in Lancashire, England, plunge into crisis as orders plummet. For the first time, the colonial government feels the immense power of peaceful non-cooperation.
 
-The Viceroy replied only with arrogant silence. So you stepped onto the road all the same. When you lifted that pinch of sea salt, the eyes of the global press locked onto an unprecedented moral duel: rifles, barbed wire, and warships on one side; a barefoot old man in white cloth smiling on the other.
+Yet not all followers possess your self-discipline. In a small town called Chauri Chaura, an angry mob sets fire to a police station, killing over twenty officers. The news strikes your heart like a knife. Your comrades in Congress plead with you: "This is just a minor incident! The British are wavering—push the movement forward!"
 
-Mass arrests followed swiftly. At the Dharasana Salt Works, police raised iron-tipped wooden clubs against rows of peaceful protesters sitting in silence.
+- [Put moral purity above political victory: immediately suspend the non-cooperation movement and fast in penance] -> pause_movement
+- [Launch the "Salt March" next to redirect the crowd's energy back onto a peaceful path] -> salt_march
 
-- [Hold firm to the vow of never striking back, shaking the conscience of humanity] -> dharasana_stand
-- [Agree to speak temporarily with the Viceroy, seeking greater self-rule and the release of prisoners] -> london_talks
+## letter_to_irwin
+### Act IV: The Silent Viceroy and an Awakened Land
+You write a sincere letter to the British Viceroy, Lord Irwin, addressing him as "Dear Friend." Calmly, you list the sufferings of the Indian people and declare: "If the government does not abolish the salt tax, I shall break the law myself on March 12."
 
-## dharasana_stand
-### Act IV: Winning the World, Facing Division Within
-An American journalist wired the scenes from Dharasana around the globe: “Row after row of unarmed Indians walked forward, were beaten to the ground, and carried away—yet not a single one raised a hand to fend off a blow.”
+The Viceroy replies coldly, rejecting your plea. What he never anticipates is that the "Salt March" you subsequently launch will be the final straw breaking the moral legitimacy of the British Empire. Through the lenses of international journalists, images of unarmed Indians beaten without fighting back broadcast across the globe. Even ordinary citizens in Britain begin to feel ashamed of their colonial government.
 
-World opinion erupted. Britain could no longer pretend it governed India through “civilization.”
+Under overwhelming pressure, the Viceroy is finally forced to invite you into the Viceroy's House to sit across the negotiating table as an equal.
 
-Yet when World War II ended and Britain finally agreed to leave, a nightmare far worse than colonial rule arrived: hatred between Hindus and Muslims exploded, threatening to tear the land into India and Pakistan.
+- [Demand complete independence, and launch the "Quit India" movement as World War II erupts] -> quit_india
+- [Show political flexibility and sign a pact with the Viceroy to secure the release of tens of thousands of political prisoners] -> pause_movement
 
-- [Walk alone into the worst riot zones and begin an indefinite fast, using your own life to compel both sides to lay down their arms] -> fast_for_peace
-- [Shuttle anxiously between Nehru and Jinnah in a final effort to prevent millions from losing their homes] -> partition_pain
+## quit_india
+### Act V: Dawn of Independence and a Broken Home
+In 1942, you cry out the boldest slogan yet: **"Quit India!"** The British throw you and Congress leaders back into prison, but the twilight of the empire is already irreversible.
 
-## london_talks
-### Act IV: Homespun Cloth Inside Buckingham Palace
-Wearing only your simple white cloth and sandals, you stepped inside glittering Buckingham Palace to meet King George V. When a reporter teased whether you felt underdressed before the King, you smiled: “The King had enough on for both of us.”
+On August 15, 1947, the British Empire formally withdraws, and India wins its long-dreamed-of independence! Yet victory comes at a heartbreaking cost—to resolve deep religious conflicts, the land is sliced in two into **India** and **Pakistan**. Millions of Hindus and Muslims are displaced; flames of hatred consume the streets, turning neighbors and friends into mortal enemies.
 
-Your wit and sincerity won over ordinary Britons, yet the road to freedom stayed tangled in thorns. In 1947, Britain finally departed—leaving behind the cruel border line of Partition.
+While New Delhi celebrates the dawn of freedom, you sit alone in a slum in Calcutta, choosing to **fast** to halt the madness of the riots. Your body grows dangerously weak. Those beside you weep, begging you to eat, while the fury of extremists quietly turns its sights on you—
 
-Overnight, millions of Hindus and Muslims fled and killed one another along the frontier. While New Delhi cheered beneath independence fireworks, you sat weeping and praying in a distant village.
+- [Even at the cost of your life, continue the fast until Hindus and Muslims clasp hands in peace] -> ending_martyr
+- [Heed the pleas of doctors and comrades to break your fast, focusing instead on long-term institutional reconciliation between both nations] -> ending_reconcile
+- [Lay down all political influence and quietly retire to a remote village, teaching peasants self-sufficiency by example] -> ending_village
 
-- [Despite your frail body, announce a fast against hatred until leaders on both sides swear to halt the bloodshed] -> fast_for_peace
-- [Accept the painful reality of Partition with a heavy heart, while fiercely defending the rights of minorities] -> partition_pain
+## pause_movement
+### Act V: The Long Wait and the True Test
+By holding fast to your moral line, you endure misunderstanding from both comrades and enemies. Radical youths criticize you as too soft, too idealistic, and some storm out of your camp. Yet you never waver, because you believe: **the means determine the end**. Independence won through violence and hatred will only breed a new tyranny.
 
-## fast_for_peace
-### Act V: Evening Prayer in January 1948
-At seventy-eight, you were frail as a reed. Miraculously, your fast calmed the riots in Calcutta and Delhi; former enemies wept as they laid weapons beside your bed and vowed to end the slaughter.
+Time proves your foresight. Though the pace is slow, the Indian people learn self-restraint and unity through decades of peaceful struggle. In 1947, the British Empire finally hands over power peacefully—yet the massive wound of Partition immediately tears open, casting the shadow of religious strife over the newborn nations.
 
-Yet not everyone forgave your mercy. Extremist Hindu nationalists believed you favored Muslims and Pakistan too deeply—that you had betrayed India.
+- [Step directly into the riot-torn front lines, using fasting and love to heal the hatred between both communities] -> ending_martyr
+- [Champion a cross-religious peace charter and educational reform, striving to preserve hope of unity for the next generation] -> ending_reconcile
 
-On the evening of January 30, 1948, leaning on your two grandnieces' shoulders, you walked across the lawn of Birla House toward your daily prayer meeting. Sunlight warmed your gentle face. Suddenly, a man stepped forward through the crowd, bowed low, and drew a pistol.
+## ending_martyr
+### Ending: A Prayer for Peace Amidst Gunfire (Historical Path)
+<!-- ending: true, badge: Historical Mainline, historical: true -->
+In January 1948, through yet another fast that brings you to the brink of death, you miraculously persuade the religious leaders of riot-torn New Delhi to lay down their weapons and sign a pledge of peace.
 
-- [In the instant the shots ring out, whisper your final prayer: “Hey Ram! (Oh, God!)”] -> ending_history
-- [Imagine if you had escaped assassination that evening and lived to guide a divided subcontinent toward true healing...] -> ending_reconcile
+Yet extremists accuse you of favoring Muslims and betraying your own faith. On the evening of January 30, 1948, at the age of seventy-eight, as you walk across the lawn to your evening prayer meeting, an assassin fires three shots at point-blank range. As you fall, you faintly press your palms together, whispering: **"Hey Ram (Oh God)..."**
 
-## partition_pain
-### Act V: An Independence Day Without Celebration
-“My heart is torn in two.” Facing a newly free nation soaked in blood, you refused to attend a single celebration.
-
-You walked from refugee camp to refugee camp, listening to mothers weep for lost families. You knew you could not change every heart—yet as long as breath remained, you would be one small candle refusing to go out inside the dark.
-
-On January 30, 1948, walking toward your evening prayer, you met the bullet that altered history.
-
-- [Become a martyr whose nonviolent light burns forever deep inside the human spirit] -> ending_history
-- [Withdraw to a quiet ashram far from politics, teaching the next generation to live beyond hatred] -> ending_ashram
-
-## ending_history
-### Ending: The Everlasting Beacon of Gentle Strength (Historical Path)
-<!-- ending: true, badge: Historical Main Path, historical: true -->
-On January 30, 1948, you were assassinated in New Delhi at the age of seventy-eight. Shock and grief washed across the globe—even your old rival, the British Empire, lowered its flags to half-mast.
-
-Albert Einstein wrote of you: **“Generations to come will scarce believe that such a one as this ever in flesh and blood walked upon this earth.”**
-
-You held no political office and commanded no army, yet truth and nonviolence awakened an entire nation—and carried across oceans and decades to light the fires inside Martin Luther King Jr. and Nelson Mandela.
+You never held office as president or prime minister for a single day, and left behind no wealth when you died—yet over a million people walked barefoot in your funeral procession. The gunshots extinguished your life, but made **nonviolence** one of the most powerful spiritual legacies of the twentieth century.
 
 #### How He Shaped History
-- **Led India to independence**: Through the Salt March and non-cooperation, he shook British colonial rule and helped bring about Indian independence in 1947.
-- **Pioneered nonviolent resistance**: His philosophy of *Ahimsa* (nonviolence) and *Satyagraha* (truth-force) deeply shaped global civil rights movements.
-- **Icon of simplicity and integrity**: Using homespun *khadi* cloth to challenge industrial colonialism, he reminded humanity that “means must be as pure as the ends.”
+- **A Blueprint for Peaceful Independence**: Gandhi's nonviolent non-cooperation movement eroded the moral legitimacy of British rule in India, accelerating the global wave of decolonization after World War II.
+- **Inspiring Global Human Rights Leaders**: His philosophy of **Satyagraha** deeply inspired U.S. civil rights leader **Martin Luther King Jr.**, South African president **Nelson Mandela**, and countless modern peace activists.
+- **Symbol of Moral Politics**: He proved that in the face of empire and violence, ordinary people can still alter the course of history through conscience, self-discipline, and collective solidarity.
 
-#### Further Reading and References
-- Classic autobiography: Mahatma Gandhi, *The Story of My Experiments with Truth*
-- Classic film: *Gandhi* (1982)
+#### Further Reading & References
+- Classic Autobiography: *The Story of My Experiments with Truth* by Mahatma Gandhi
+- Historical Records: 1930 *Salt March* Archives and the National Archives of India
 
 ## ending_reconcile
-### Ending: A Subcontinent Without Border Walls (What-If Path)
-<!-- ending: true, badge: Historical What-If Path, historical: false -->
-In a gentler parallel universe, the crowd seized the assassin's arm one heartbeat before he could fire.
+### Ending: The Bridge Across the Divide (What-If Path)
+<!-- ending: true, badge: Historical What-If, historical: false -->
+Listening to the tearful pleas of your comrades, you end your fast once the riots subside and pour the rest of your moral authority into building the "Indo-Pakistani Peace Council." You tighten your personal security, narrowly escaping the assassination that altered history.
 
-During your final years, you placed Nehru's and Jinnah's hands together, helping forge open pilgrimage corridors and shared water treaties between India and Pakistan. Beneath your tears and stubborn grace, two rivals gradually lowered their swords, avoiding decades of bitter border wars.
-
-#### How He Shaped History
-- In real history, tensions between India and Pakistan deepened after Gandhi's death, leading to multiple wars and enduring mistrust.
-- This “what-if path” reflects the deepest wish of an INFJ leader: not merely winning political freedom, but truly healing the hatred inside human hearts.
-
-## ending_ashram
-### Ending: Bells of Sabarmati Ashram (A Path of Enduring Conviction)
-<!-- ending: true, badge: Spiritual Peace Path, historical: false -->
-After independence, you walked away from New Delhi's political storms and returned to the simple ashram beside the Sabarmati River.
-
-Each morning, alongside children of every caste and faith, you swept floors, spun cotton, tended vegetables, and sang hymns. You faded from newspaper headlines, yet your ashram became a harbor for weary souls, quietly passing the seeds of love and harmlessness down through the next century.
+Over the next decade, you travel tirelessly between New Delhi and Lahore like a weary yet gentle grandfather, mediating border disputes and refugee resettlements. Although you cannot completely prevent the division of the subcontinent, your presence spares India and Pakistan from devastating all-out war and keeps a slow yet genuine channel of dialogue open.
 
 #### How He Shaped History
-- Gandhi embodied the quintessential INFJ spirit: deep moral intuition, fierce empathy, and a soul willing to bear profound loneliness and sacrifice for an ideal.
-- Even inside a modern world filled with conflict and anxiety, his philosophy of nonviolence remains one of humanity's gentlest and strongest answers.
+- In real history, relations between India and Pakistan deteriorated rapidly after Gandhi's assassination, leading to multiple conflicts over the following decades.
+- This hypothetical path echoes Gandhi's deepest longing: independence is not merely changing a flag, but teaching people to stop hurting one another.
+
+## ending_village
+### Ending: Quiet Light Beside the Spinning Wheel (Philosophy Path)
+<!-- ending: true, badge: Ideal Extension, historical: false -->
+After Indian independence, you decline every political title and quietly leave bustling New Delhi, returning to the banks of the Sabarmati River far from the center of power.
+
+Every morning, you still walk barefoot on dirt roads, cleaning toilets, planting cotton, and turning the wooden spinning wheel that has stayed with you for decades. Free from spotlights and political maneuvering, you spend your final years living out your purest ideal—free from exploitation and industrial pollution, showing that everyone can live simply, self-sufficiently, and in peace with nature.
+
+#### How He Shaped History
+- Throughout his life, Gandhi deeply valued **Gram Swaraj (village self-rule)** and simple living, famously saying: **"The world has enough for everyone's needs, but not everyone's greed."**
+- This ending reminds modern readers that true greatness lies not only in the grand storms of history books, but also in how one treats the smallest lives and the land beneath one's feet.

@@ -1,156 +1,128 @@
 ---
 id: george-washington
 name: George Washington
-title: The Founding Father Who Refused a Crown
-theme: male-legends
-era: 1732–1799｜First President of the United States・Commander-in-Chief
+title: Father of the United States
+theme: founding-leaders
+era: 1732–1799｜American Revolutionary War・Virginia
 mbti: ISTJ
-secondaryMbti: [ESTJ, ISFJ]
-traits: [Iron Discipline, Sense of Duty, Restraint of Power]
-avatar: assets/images/male/george-washington.svg
-mood: inspiring
-estimatedMinutes: 7
-summary: Facing the mighty British Empire, he held the Continental Army together through freezing winters and defeat. Even greater, after victory he surrendered supreme power twice and refused a crown, setting the most precious precedent for modern democracy.
-quote: True greatness lies not in how much power you hold, but in knowing when to lay it down.
+secondaryMbti: [ESTJ, INTJ]
+traits: [Iron Discipline, Sense of Duty, Institutional Vision]
+avatar: assets/images/leaders/george-washington.svg
+mood: heroic
+estimatedMinutes: 8
+summary: The founding commander who forged the Continental Army through iron discipline against impossible odds—and one of the rarest leaders in modern history to voluntarily relinquish supreme power to preserve constitutional order.
+quote: Labor to keep alive in your breast that little spark of celestial fire called conscience.
 ---
 
 ## start
-### Act I: Ice and Blizzard on the Delaware River
-December 25, 1776—Christmas night. The Pennsylvania wind cut like needles to the bone as you stood beside the Delaware River, watching massive slabs of ice drift past your boots.
+### Act I: 1775, The Heavy Appointment at the Continental Congress
+Philadelphia in the summer of 1775 is sweltering and restless. Conflict between the thirteen American colonies and the British Empire has erupted into full-scale war, and the shots fired at Lexington have shattered any remaining hope of compromise. Yet inside Independence Hall, delegates from every colony argue endlessly—who should lead the "Continental Army," a ragtag force lacking even proper uniforms and desperately short on gunpowder?
 
-For the past six months, your Continental Army had retreated again and again, losing New York in the process. Your soldiers wore rags; many had no shoes and left bloody footprints in the snow. Worse still, most enlistments would expire in six days—on New Year's Day.
+You stand near the corner of the chamber, deliberately wearing the blue-and-buff uniform of the Virginia militia. You have never sought to be a charismatic orator, nor do you hold a noble title, but you are one of the few men in the room with real combat experience and the discipline of a surveyor and officer who strictly abides by the rules.
 
-Without a victory tonight, the Revolution would freeze to death in winter. You lifted your eyes toward the opposite bank, where the elite Hessian mercenaries slept at Trenton.
+When John Adams nominates you as Commander-in-Chief, the hall falls silent. You know that accepting this post means staking your entire fortune, honor, and life under the charge of treason.
 
-- [“Even with ice choking the river, we must cross tonight and strike by surprise!”] -> crossing_delaware
-- [Calm the troops first and send scouts to check the ice and the enemy guard schedule, leaving nothing to chance] -> careful_scout
+> "I beg it may be remembered by every gentleman in the room, that I, this day, declare with the utmost sincerity, I do not think myself equal to the command I am honored with."
 
-## crossing_delaware
-### Act II: Strike Before Dawn
-“Victory or Death.” You passed the watchword down the ranks.
+- [Accept the appointment, but decline any salary—asking only to be reimbursed for expenses after the war] -> valley_forge_prep
+- [Present strict demands to Congress first: clear military laws and supply systems must be established, or you will not march blindly] -> discipline_first
 
-Through sleet and darkness, soldiers gripped half-frozen oars and worked all night to ferry more than two thousand men and cannon across the icy water. When you swept into Trenton at dawn, the Hessians—still groggy from Christmas—barely had time to pull on their boots. In less than an hour, you captured nearly a thousand enemy troops at minimal cost.
+## valley_forge_prep
+### Act II: A Rabble and Iron Discipline
+Upon arriving at the camps outside Boston, the sight before you furrows your brow. Soldiers hail from different colonies and deeply distrust one another; some treat the encampment like a country picnic, drinking through the night, brawling, or simply deserting their posts to return home for the harvest. Facing you across the lines is the British Army—the most rigorously trained and heavily equipped professional military force in the world.
 
-The surprise attack flashed like lightning, reigniting a dying revolution. Yet an even harder trial lay ahead: a year later, with the British occupying Philadelphia, you were forced to lead your exhausted army into the bleak winter camp at Valley Forge.
+Your officers suggest delivering a fiery patriotic speech to rally morale, or launching a quick skirmish to mask the chaos. Yet in your heart, you know that enthusiasm without order will not survive a single volley of real cannon fire.
 
-- [Share your men's hardships, inspect every drafty hut yourself, and bring in the Prussian officer Baron von Steuben to drill a regular army] -> valley_forge
-- [Write firmly to the Continental Congress protesting the lack of supplies, demanding food and winter clothing immediately] -> congress_pressure
+- [Personally inspect every camp, enforcing strict rules on sanitation, daily schedules, and chain of command to rebuild the army from scratch] -> trenton_crossing
+- [Summon local artisans and militias immediately, prioritizing a strict audit of every bullet and every pound of flour] -> supply_ledger
 
-## careful_scout
-### Act II: A Calculated, Decisive Blow
-You refused to let desperation cloud your judgment, sending scouts to confirm boat landings and gaps in the enemy sentries. Although the crossing ran three hours behind schedule, you still caught the storm's cover and closed the trap.
+## discipline_first
+### Act II: The Tug-of-War Between Systems and Reality
+Before the Continental Congress, you state bluntly: "Wars are not won by slogans. Without a unified supply line, military law, and long-term enlistment contracts, this army will dissolve before winter." Your calm pragmatism displeases some radical delegates, yet it earns the profound respect of Benjamin Franklin and John Adams.
 
-Victories at Trenton and Princeton convinced Europe for the first time that these farmers and militiamen might actually defeat the British Empire. Still, the winter of 1777 showed no mercy. At Valley Forge, without adequate food, blankets, or medicine, more than two thousand soldiers perished from cold and disease.
+Though Congress remains too cash-strapped to deliver every supply you requested, they formally grant you full authority to draft the regulations of the Continental Army. Carrying this heavy mandate to the front lines, you immediately face a crisis: a massive British force is preparing to land in New York.
 
-Voices in Congress began questioning your leadership; some even quietly plotted to replace you.
+- [Before the British gain a foothold, stabilize your formations and defensive works to avoid needless attrition] -> supply_ledger
+- [Order a night retreat to regroup your forces, preserving the army's strength for a future counterattack] -> trenton_crossing
 
-- [Stay steady without quarreling, focusing on transforming this ragged force into a disciplined Continental Army] -> valley_forge
-- [Send Congress a detailed accounting of army supplies and strategy, defending your troops and dignity with facts] -> congress_pressure
+## trenton_crossing
+### Act III: Christmas Night 1776, A Gamble Across the Ice
+After months of brutal retreats, Continental morale has hit rock bottom. Most soldiers' enlistments expire at the end of the year; without a decisive victory to restore hope, this army will simply melt away into the winter cold.
 
-## valley_forge
-### Act III: Forged at Valley Forge
-Winter at Valley Forge stretched on as if it would never end. Each morning, the camp smelled of damp firewood, mud, and sickness. Yet you refused to retreat to a warm mansion far from the field, remaining inside a plain stone cottage until every soldier had finished building his own hut.
+Late on December 25, 1776, a howling blizzard sweeps across the Delaware River, choking the dark water with jagged slabs of floating ice. On the far shore at Trenton sit the Hessian mercenaries hired by Britain, lulled by holiday feasting and drink. Your generals warn that crossing tonight is far too dangerous and urge you to wait until spring.
 
-You placed your trust in the strict drillmaster Baron von Steuben. Through snow and frost, he taught the men over and over how to march in tight formation, load muskets swiftly, and wield the bayonet.
+You look down at your cracked attack timetable, then back at your men—shivering in rags, their feet wrapped in bloody cloth, yet still standing in formation awaiting your order.
 
-By spring, the ragged band had become a professional army capable of standing toe-to-toe with Britain—and France formally joined the war as an ally. In 1781, at Yorktown, you surrounded the main British force and won the decisive victory of the Revolution.
+- ["We cross tonight. We must reach the attack positions before dawn—not a single minute late."] -> valley_forge_winter
+- [Divide the force into three mutually supporting columns and dispatch scouts to verify wind direction and ice thickness before moving] -> valley_forge_winter
 
-- [The war is won, yet unpaid officers grow furious at Congress—some even want to make you king] -> newburgh_crisis
-- [Move quickly while victory is fresh to plan demobilization and prepare for a convention to build a new nation] -> constitutional_hall
+## supply_ledger
+### Act III: Miracles and Crises on the Ledger
+You refuse to waste energy on empty theatrics. Instead, like a meticulous accountant and quartermaster, you personally audit every supply manifest and severely punish profiteering merchants. This unglamorous, authoritative management style keeps the core structure of the Continental Army miraculously intact even through the bitter defeats in New York.
 
-## congress_pressure
-### Act III: The Boundary of Law and Duty
-Your letters were restrained yet unmistakably forceful: “We have no food and no clothing, yet we remain at our posts because duty to our country demands it.”
+Yet the winter of 1776 arrives brutally early. Many soldiers lack boots, leaving faint crimson footprints across the snow. Your frontline officers ask urgently: how can a war with such hopeless odds possibly be fought?
 
-Congress finally released emergency funds, and the French fleet and supplies crossed the Atlantic to join the cause. In October 1781, amid the cannon smoke of Yorktown, British General Cornwallis formally surrendered his sword. America had won independence.
+- [Seize the opening on Christmas night when the enemy lets their guard down, launching a precision night crossing (The Battle of Trenton)] -> valley_forge_winter
+- [Hold the defensible high ground inland in Pennsylvania, drilling recruits while sending an urgent supply ledger report to Congress] -> valley_forge_winter
 
-Yet a danger even greater than the British Empire appeared in 1783 at the Newburgh camp. Officers angry over unpaid wages met in secret; one even wrote to suggest: “This weak republic cannot survive—please become the king of America.”
+## valley_forge_winter
+### Act IV: The Winter of Valley Forge and Transformation
+The daring victory at Trenton rescues the Revolution from the brink of collapse, but the true crucible awaits in the winter of 1777. Starving and lacking winter coats, the Continental Army encamps at Valley Forge in Pennsylvania, where thousands fall to frostbite and smallpox.
 
-- [Walk onto the stage yourself, put on reading glasses to finish a letter, and defuse a military coup with genuine tears] -> newburgh_crisis
-- [Firmly reject every hint of a crown, prepare to return your military commission, and head home to Mount Vernon] -> constitutional_hall
+In this darkest hour, a Prussian officer calling himself Baron von Steuben arrives to offer his services. Meanwhile, whispers reach you from Philadelphia: a faction of politicians in Congress is quietly conspiring to replace you, claiming you are too cautious and know only how to retreat.
 
-## newburgh_crisis
-### Act IV: A Pair of Spectacles Saves the Republic
-The air inside the hall at Newburgh felt ready to ignite. Angry officers expected their commander-in-chief to stand beside them; instead, you stepped forward and sternly rebuked any thought of using force against Congress.
+You fold the letter filled with rumors, place it quietly in your desk drawer, and walk out onto the muddy parade ground.
 
-Finally, you pulled out a letter from a congressman to read aloud, paused, and reached into your pocket for a pair of spectacles none of them had ever seen you wear. Quietly, you said:
+- [Place firm trust in Baron von Steuben, granting him full authority to establish standardized drills and forge exhausted men into a modern army] -> yorktown_and_newburgh
+- [While drills continue, personally write to every governor and delegate, using hard data and supply figures to compel them to fund the front lines] -> yorktown_and_newburgh
 
-**“Gentlemen, you will permit me to put on my spectacles, for I have not only grown gray but almost blind in the service of my country.”**
+## yorktown_and_newburgh
+### Act V: 1783, The Ultimate Test at the Pinnacle of Glory
+Through your steady coordination and the vital assistance of the French fleet, the Continental Army traps and forces the surrender of British General Cornwallis at Yorktown. The American Revolutionary War is won!
 
-In that single instant, hardened men who had bled without flinching in battle blinked back tears. A coup capable of destroying American democracy vanished on the spot.
+Yet on the eve of the final peace treaty, an even deadlier crisis brews at the Newburgh camp. Furious over years of unpaid wages from Congress, army officers plot a mutiny—some even write to you privately, urging you to ride the wave of public and military loyalty to "take the crown and build a strong, orderly nation."
 
-At the end of 1783, you walked into Congress and returned your commission as commander-in-chief. Across the ocean in London, King George III reportedly gasped: “If he does that, he will be the greatest man in the world!”
+You stand at the podium facing the officers' assembly, holding the speech meant to stop the conspiracy. Slowly, you reach into your pocket and pull out a pair of reading glasses—the very first time your men have ever seen you show age or fatigue.
 
-- [Years later, as the new nation falters, you are called back to the stage as the first President of the United States] -> first_president
-- [Though you hoped to live out your years peacefully at Mount Vernon, you know deep down one final duty remains] -> farewell_moment
+> "Gentlemen, you will permit me to put on my spectacles, for I have not only grown gray but almost blind in the service of my country."
 
-## constitutional_hall
-### Act IV: Building Institutions Beyond Any One Man
-You refused a crown—and knew that heroes alone were not enough. This young nation needed a framework of law that could endure for centuries.
+Silence sweeps the hall. Several hardened officers who were furious moments ago begin to weep. Now, the war is over, and absolute power sits in the palm of your hand. How will you decide your own fate—and that of this newborn nation?
 
-In 1787, you presided over the Constitutional Convention in Philadelphia. Throughout that sweltering summer, you rarely spoke from the chair; yet simply having you in the room kept fiercely divided delegates from North and South at the negotiating table.
+- [Resign your commission before Congress and return peacefully to your farm at Mount Vernon, Virginia (Historical Choice)] -> ending_cincinnatus
+- [Remain in command and accept the role of Generalissimo for life, using a firm hand to impose order on the states' chaotic taxes and debts] -> ending_monarch
+- [Delay full retirement to actively help draft and champion a new federal constitution, ensuring the separation of powers takes root] -> ending_constitution
 
-When the United States Constitution was finished, everyone unanimously looked to you to become the nation's first President.
+## ending_cincinnatus
+### Ending: Cincinnatus Returns the Sword (Historical Mainline)
+<!-- ending: true, badge: Historical Mainline, historical: true -->
+In December 1783, standing in the assembly hall at Annapolis, you calmly hand your military commission back to the Continental Congress. When news reaches London, King George III reportedly remarks in disbelief: "If Washington does that, he will be the greatest man in the world."
 
-- [Set out for New York to take the oath of office, carefully shaping every precedent of the presidency] -> first_president
-- [Resolve silently in your heart: never let this new office harden into another lifelong monarchy] -> farewell_moment
-
-## first_president
-### Act V: Stepping Away After Two Terms
-As the first President, every step you took became a blueprint for the future. You built a cabinet of rivals—including Alexander Hamilton in Treasury and Thomas Jefferson in State—and listened patiently to opposing views. You rejected lofty titles like “His Highness,” insisting on the simplest address: **“Mr. President.”**
-
-By 1796, you had completed two terms. The Constitution set no limit on how long a president could serve; had you wished, the country would gladly have elected you again.
-
-Instead, you drafted your famous *Farewell Address*, warning citizens against bitter factionalism and foreign entanglements, and calmly announced that you would not seek a third term.
-
-- [Hand over power peacefully and return to Mount Vernon, setting the world's benchmark for peaceful transition] -> ending_history
-- [Imagine if you had yielded to public pleas and remained president for life...] -> ending_king
-
-## farewell_moment
-### Act V: The Breeze at Mount Vernon
-In the final winter of 1796, you packed your bags and handed the presidency smoothly to Vice President John Adams.
-
-As your carriage pulled away from the capital and crossed the woods beside the Potomac River, you breathed in the cold air scented with earth and pine needles. At last, you were neither general nor president—simply the master of Mount Vernon, eager to tend his wheat and prune his orchards.
-
-- [Live out your days peacefully at Mount Vernon as the leader who knew best when to let go] -> ending_history
-- [Spend your quiet evenings writing further reflections on civic education and the rule of law for future generations] -> ending_precedent
-
-## ending_history
-### Ending: The Greatness of Letting Go (Historical Path)
-<!-- ending: true, badge: Historical Main Path, historical: true -->
-On December 14, 1799, you passed away peacefully at Mount Vernon at the age of sixty-seven.
-
-Throughout thousands of years of history, countless revolutionaries toppled old kings only to place crowns upon their own heads. Your greatest miracle was never merely Trenton or Yorktown—it was **walking away twice at the very peak of power**: first surrendering your sword, and then surrendering the presidency.
-
-That quintessential ISTJ restraint and devotion to duty allowed American constitutional democracy to take deep root, redefining what humanity meant by leadership and power.
+A few years later, when the loose Articles of Confederation begin to fracture, you answer the call once more to preside over the Constitutional Convention and are unanimously elected the first President of the United States. In office, your restraint and precision establish the cabinet system, fiscal order, and foreign neutrality. After two terms, you step down voluntarily, refusing a third—setting the world's most vital precedent for the peaceful transfer of democratic power.
 
 #### How He Shaped History
-- **Won the American Revolutionary War**: Commanded the Continental Army for eight years against severe shortages, defeating the mighty British Empire.
-- **Established democratic precedents**: Refused a crown, shaped the cabinet system, and stepped down voluntarily after two terms—establishing a tradition later written into the U.S. Constitution in 1951.
-- **The model of “Mr. President”**: Insisted on plain republican dignity, keeping the young nation from sliding back into monarchy.
+- **The Precedent of Relinquishing Power**: By voluntarily stepping down at the peak of both military and political authority, Washington broke the ancient historical cycle in which successful revolutionaries become new dictators.
+- **Defining the Presidency Through Practice**: The original U.S. Constitution sketched executive power only briefly. It was Washington's meticulous daily habits—such as serving only two terms and insisting on "Mr. President" rather than royal titles—that laid the functional foundation of modern American government.
+- **Pragmatic National Stability**: By backing Alexander Hamilton's national bank and federal credit system, he prevented the fledgling United States from fracturing under debt in its earliest years.
 
-#### Further Reading and References
-- Classic biography: Ron Chernow, *Washington: A Life*
-- Historical document: George Washington, *Farewell Address* (1796)
+#### Further Reading & References
+- Historical Document Reference: George Washington's 1796 *Farewell Address*
 
-## ending_king
-### Ending: The Eternal “American King” (What-If Path)
-<!-- ending: true, badge: Historical What-If Path, historical: false -->
-In a more sobering parallel universe, after victory and your first term, you let public praise and anxiety persuade you: “Only I can hold North and South together; only I can keep this nation alive.”
+## ending_monarch
+### Ending: A Throne Beneath Order (Alternate Timeline)
+<!-- ending: true, badge: Alternate History, historical: false -->
+Confronted by postwar states imposing tariffs on one another, collapsing paper currency, and unrest among veterans, your deep devotion to order and duty overrides your commitment to republican ideals. You do not return the sword. Instead, backed by officers and merchants, you assume control of the central government as "Protector of the Republic."
 
-So you stayed, ruling for life. You remained honest and hardworking, yet the day you died, states lacking any precedent for peaceful succession immediately plunged into rivalry and civil war. That ending makes one truth unmistakably clear: true patriotism sometimes means trusting the institution to outlive yourself.
-
-#### How He Shaped History
-- In real history, Washington understood acutely that every choice he made would become a precedent—so he accepted regret over his departure rather than risk starting lifelong rule.
-- This “what-if path” highlights just how much courage and foresight it took to lay power down.
-
-## ending_precedent
-### Ending: Sower of Law and Conscience (A Path of Enduring Conviction)
-<!-- ending: true, badge: Rule-of-Law Path, historical: false -->
-During your final years at Mount Vernon, you tended your fields while exchanging letters with Hamilton, Jefferson, and scholars alike, repeating that education and the rule of law are the true pillars of a lasting republic.
-
-In your will, you freed every enslaved person you owned directly and endowed funds to support higher education. A century later, visitors standing beneath your monument remembered not only the general in battle smoke, but a citizen who practiced restraint, duty, and honesty to the very end.
+Under your iron governance, taxes stabilize quickly, roads and borders are tightly secured, and within a decade the United States emerges as the strongest military power in the Americas. Yet when you pass away in old age, the lack of binding constitutional restraints on succession plunges your successors into endless court intrigue and bitter power struggles.
 
 #### How He Shaped History
-- In his will, Washington stipulated that the enslaved people belonging to him be freed after his and his wife's deaths—a rare step among America's founders.
-- His life embodied the finest light of the ISTJ spirit: eschewing flashy rhetoric, doing every duty faithfully, and stepping off the stage with quiet dignity.
+- This alternate path highlights the extraordinary difficulty of Washington's real choice: history is never short of strongmen who can win wars and impose order, but it rarely produces leaders willing to bind themselves inside a system of laws once the mission is complete.
+
+## ending_constitution
+### Ending: Chief Architect of the System (Extended Vision)
+<!-- ending: true, badge: Institutional Vision, historical: false -->
+After surrendering the bulk of your military authority, you do not retreat immediately into quiet plantation life. Instead, you work side by side with James Madison and Alexander Hamilton, pouring every lesson of logistics and organization you learned on the battlefield into the fine print of the federal constitution.
+
+Though you claim the poetic legend of the "retired sage" a little later than in history, your unshakable integrity bridges the fierce divide between Northern commercial states and Southern agrarian states under a balanced federal system. You often remind the young Madison: "Men grow old and passions cool, but a system written into law and faithfully enforced will protect this nation for centuries."
+
+#### How He Shaped History
+- In actual history, Washington indeed served as President of the 1787 Constitutional Convention in Philadelphia. Though he rarely gave long speeches during the debates, his stern, impartial presence was the stabilizing anchor that kept the convention from collapsing until the *United States Constitution* was signed.

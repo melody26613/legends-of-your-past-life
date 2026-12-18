@@ -1,152 +1,150 @@
 ---
 id: su-shi
 name: Su Shi
-title: Master of East Slope Through Wind and Rain
-theme: male-legends
-era: 1037–1101｜Northern Song Writer・Painter and Philosopher of Joy
+title: The Song Dynasty's Most Easygoing Renaissance Man
+theme: literary-legends
+era: 1037–1101｜Northern Song・Kaifeng / Huangzhou
 mbti: ISFP
 secondaryMbti: [ENFP, INFP]
-traits: [Luminous Aesthetics, Living in the Moment, Gentle Spine]
-avatar: assets/images/male/su-shi.svg
-mood: inspiring
+traits: [Authentic & Spontaneous, Optimistic & Resilient, Aesthetic Living]
+avatar: assets/images/literary/su-shi.svg
+mood: serene
 estimatedMinutes: 7
-summary: Surviving the deadly Crow Terrace Poetry Trial and repeated exiles to Huangzhou, Huizhou, and remote Hainan Island, he turned hardship into immortal poetry, invented Dongpo pork, and embodied China's gentlest, most resilient spirit.
-quote: Looking back along the windswept path—go home; there is neither rain nor shine.
+summary: Surviving the Crow Terrace Poetry Trial and a lifetime of exile, this Northern Song literary giant turned hardship into poetry, composing timeless masterpieces beneath the Red Cliffs of Huangzhou.
+quote: A straw cloak in the mist and rain, I walk through life carefree. Looking back at the windswept place, I return—where there is neither rain nor shine.
 ---
 
 ## start
-### Act I: A Cold Moon Inside Crow Terrace Prison
-In the autumn of 1079, at forty-three years old, you were already one of the most celebrated writers in the Northern Song Empire and a beloved local magistrate. Yet at this moment, locked in a heavy wooden cangue, you sat inside the Censorate prison in Kaifeng—known as “Crow Terrace.”
+### Act I: A Knock at the Door (The Crow Terrace Poetry Trial)
+It is the summer of 1079, and the urgent pounding of hooves echoes outside the magistrate's office in Huzhou.
 
-Political rivals scrutinized every line of your poems, accusing you of mocking the Emperor and attacking state reforms. Interrogators pressed day and night, while your younger brother Su Zhe wept outside, begging to surrender his own office to save your life.
+You are forty-three-year-old Su Shi. At twenty, your brilliance stunned the imperial capital, prompting the literary master Ouyang Xiu to declare he should "step aside to make way for you." Yet in recent years, as the court pushed through the radical "Wang Anshi Reforms," you refused to take blind sides—criticizing both the New Party's haste and, later, the Old Party's total reversals. Speaking your conscience has won you powerful enemies.
 
-Crows cawed beyond the barred window as a guard murmured coldly: “Master Su, tomorrow may be your execution.”
+Suddenly, two stern-faced officers from the Censorate burst into the hall, brandishing an arrest warrant: "Su Shi, your poems mock imperial policy and stir unrest. By imperial decree, you are under arrest for interrogation in the capital!"
 
-- [At the edge of death, write a farewell poem to your brother: “May we be brothers in every lifetime to come.”] -> prison_poem
-- [Stay calm and refuse to falsely implicate friends—better to lose your head than sell your soul] -> keep_integrity
+Your family dissolves into tears; your aides turn pale. On your desk lies a stack of freshly written, unsent poems—
 
-## prison_poem
-### Act II: A Patch of Wasteland at East Slope
-A miracle intervened. Thanks to pleas from the Grand Empress Dowager and even your former political rival Wang Anshi, Emperor Shenzong spared your life and banished you to Huangzhou—a minor, powerless post under quiet watch.
+- [Calmly put on your official robes, go with the officers, and quietly send word for friends to burn sensitive drafts] -> prison_trial
+- [Laugh aloud in the hall and argue that poetry merely reflects the people's livelihood, not treason] -> court_debate
 
-Arriving in Huangzhou, your family stood penniless. Asking a friend for a neglected patch of eastern hillside, you rolled up your robes, lifted a hoe, and tilled the dry earth beneath the summer sun.
+## prison_trial
+### Act II: A Hundred Days in the Censorate Dungeon
+After a grueling escort, you are locked inside the Censorate prison in the capital, Kaifeng. Because crows frequently roost in the cypress trees outside the compound, this infamous literary inquisition becomes known in history as the "Crow Terrace Poetry Trial."
 
-You named the slope **“East Slope” (*Dongpo*)**. From that day on, the empire lost a proud court scholar—and gained the barefoot, smiling **Su Dongpo.**
+For over a hundred days, you are cut off from the world. Interrogators scrutinize every single line you have ever written under a magnifying glass. When you joked about "reading ten thousand scrolls but not the law," they call it contempt for the emperor's statutes; when you described the suffering of farmers, they call it inciting rebellion. Worse still, a jailer whispers a secret agreement you made with your eldest son, Su Mai, who brings your meals daily: vegetables and meat mean you are safe, **but if he ever sends fish, it means you are sentenced to die.**
 
-- [Slow-braise cheap pork belly that nobody else wanted, writing a cheerful *Ode to Pork* amid poverty] -> dongpo_pork
-- [Drift beneath moonlight on the Yangtze at Red Cliff, composing the immortal *Rhapsody on Red Cliff*] -> red_cliff
+On a rainy evening, Su Mai is away borrowing money and asks a friend to deliver the food. You open the box—and inside lies a smoked fish. Despair washes over you. You pick up your brush and write a farewell poem to your younger brother, Su Zhe: *"Anywhere in the green hills can bury my bones; on future rainy nights, you will grieve alone."*
 
-## keep_integrity
-### Act II: Freedom Beyond Official Robes
-Your integrity spared innocent friends, yet cost you dearly: long exile far away in humble Huangzhou.
+- [Let go of the will to cling to life and peacefully await the dawn] -> rescue_edict
+- [Add a final line begging your brother to care for your children and stay out of court politics] -> brother_plea
 
-When you moved your family into a leaky thatched house, your wife quietly washed the nearly empty rice jar without a single complaint. You divided your tiny monthly pay into thirty small strings hung from the rafters, pulling down only one each day to survive.
+## court_debate
+### Act II: The Catastrophe of Ink and Paper
+Your bold defense fails to sway the officers. Instead, a report accusing Su Shi of "arrogant defiance" arrives in Kaifeng ahead of you.
 
-Stripped of high office, you discovered something astonishing for the first time: **free from court schemes, the cool breeze and bright river of Huangzhou cost nothing at all.**
+The moment you enter the Censorate dungeon, the interrogator slams the table, spreading ten years of your writings across the floor, demanding you confess to slandering Emperor Shenzong. You realize they do not want the truth—they want a charge heavy enough to destroy you.
 
-- [Drink cheap rice wine with neighboring farmers and perfect the art of meltingly tender braised pork] -> dongpo_pork
-- [Invite a few loyal Daoist friends who care nothing for rank to row out beneath the autumn moon at Red Cliff] -> red_cliff
+Meanwhile, tension surges across the capital. Many officials—including Wang Anshi's own younger brother—quietly worry for you. Your brother, Su Zhe, goes even further, submitting a memorial offering to **strip himself of every official rank in exchange for your life.**
 
-## dongpo_pork
-### III: Simmering Hardship into Poetry
-“Wash the pot clean, add just a splash of water, bank the embers low. Wait till it cooks itself—when the heat is right, it turns delicious all on its own.”
+- [To spare your loved ones, grit your teeth and admit to "careless phrasing and complaining in verse"] -> rescue_edict
+- [Stand by your principles: refuse the fabricated charge of treason, accepting fault only for careless writing] -> brother_plea
 
-Steam fogged your eyes inside the humble Huangzhou kitchen. Tasting that glossy, fragrant pork, you smiled: **life worked the very same way**—the slower the fire inside hard valleys, the richer the aroma left behind.
+## rescue_edict
+### Act III: From Death's Door to Desolate Huangzhou
+Just as you prepare to die, Emperor Shenzong—moved by your unmatched talent, as well as pleas from the Grand Empress Dowager and even the retired Wang Anshi—spares your life! The price is exile to Huangzhou as a "Vice Commissioner of the Militia," a **powerless, unpaid post where you are forbidden to leave town without permission.**
 
-One afternoon, caught in a sudden downpour on the trail, companions ran frantically for cover. Only you walked slowly on in straw sandals with a bamboo staff, humming softly through the rain. Once skies cleared, you brushed down *Calming the Waves*: “Ignore the sound of rain beating through the forest—why not chant and stroll unhurriedly?”
+In the spring of 1080, you arrive in the sleepy riverside town of Huangzhou with your family. Penniless, you shelter in a modest temple called Dinghui Monastery. Most former friends avoid you like the plague.
 
-- [Years later, when a new emperor recalls you to court, keep that gentle honesty even at the summit] -> return_court
-- [Sense that neither faction can tolerate your stubborn independence, and smile toward the next distant exile] -> exile_south
+One morning, you stand by the rushing Yangtze River with an empty stomach and only a few hundred copper coins left in your pouch. Locals tell you the pork here is dirt cheap—"the rich won't touch it, and the poor don't know how to cook it."
+
+- [Roll up your sleeves and figure out how to slow-braise this cheap cut of pork] -> dongpo_life
+- [Use your last savings to petition the local magistrate for an abandoned military field and farm it yourself] -> dongpo_farm
+
+## brother_plea
+### Act III: A Brother's Tears and a New Beginning
+Your prison letters and Su Zhe's desperate plea to trade his career for your life finally touch Emperor Shenzong. Your death sentence is commuted to exile in remote Huangzhou.
+
+Outside the gates of Kaifeng, Su Zhe sees you off, the two of you embracing in tears. He presses a pouch of travel money into your hand and says with reddened eyes, "Brother, stop writing poems that invite trouble. Just stay alive."
+
+Once you reach Huangzhou, you discover a surprising gift: though the town is rustic and poor, there are no court intrigues and no dungeon interrogators. Waking up naturally to birdsong each morning, you feel a strange, liberating sense of relief.
+
+- [Reclaim an abandoned slope east of town to farm, and give yourself a new nickname: "Dongpo" (Eastern Slope)] -> dongpo_farm
+- [Leave politics behind completely and dedicate yourself to cooking and brewing wine in the kitchen] -> dongpo_life
+
+## dongpo_life
+### Act IV: Braised Pork, Rice Wine, and a Bamboo Staff in the Rain
+You discover the secret: wash the pork clean, add very little water, pour in yellow rice wine and soy sauce, and simmer it over a gentle flame. The result melts in the mouth—rich yet never greasy. Delighted, you compose the playful *Ode to Pork*. Centuries later, people everywhere will call this dish **Dongpo Pork**.
+
+Life in Huangzhou is humble, yet you learn to turn hardship into art. In the spring of 1082, you are walking with friends to inspect farmland when a torrential downpour strikes. With no umbrellas, your companions panic and complain as they dash for shelter.
+
+Holding only a bamboo staff and wearing straw sandals, you are soaked to the bone—yet your steps feel remarkably light, and you burst into laughter.
+
+- [Sing aloud in the rain and compose the immortal *Calming the Waves*: *"Pay no mind to the rain beating through the bamboo leaves"*] -> red_cliff
+- [Duck into a thatched pavilion and chat happily with local farmers about the harvest and town gossip] -> red_cliff
+
+## dongpo_farm
+### Act IV: The Mud Philosophy of the Eastern Slope
+Rolling up your trousers, you swing a hoe across a weed-choked slope east of town, planting wheat and mulberry trees. With your own hands, you build a small cottage whose four walls you paint with snowy landscapes, naming it the **Snow Hall**.
+
+In the capital, you were a celebrated statesman surrounded by flatterers; in Huangzhou, you are a mud-splattered farmer calling yourself the "Hermit of the Eastern Slope." Strangely, the moment you stop clinging to rank and reputation, you begin to see the breathtaking beauty of the universe.
+
+In the autumn of 1082, beneath a luminous moon, you row a tiny boat with two friends to the **Red Cliffs** outside Huangzhou. A cool breeze ripples the water. One friend plays a mournful tune on his flute, sighing that human life is fleeting compared to the eternal Yangtze River.
+
+- [Raise your cup and smile: *"Seen from the angle of change, nothing in the universe lasts a blink; seen from the angle of permanence, both we and the river are endless."*] -> red_cliff
+- [Set down your cup and laugh: *"This cool breeze on the river and bright moon over the hills cost not a single coin—why waste tonight worrying about the past?"*] -> red_cliff
 
 ## red_cliff
-### Act III: Mayflies Beneath an Endless Sky
-In the autumn of 1082, a luminous moon hung above the Yangtze. You and your friends drifted gently beneath the cliffs of Red Cliff as cool breezes brushed calm water.
+### Act V: After the Storm, a Crossroads
+During your four years in Huangzhou, you create your greatest masterpieces: the two *Rhapsodies on the Red Cliffs*, *Memories of the Past at Red Cliff*, and the *Cold Food Observance* scroll—later hailed as one of the greatest works of calligraphy in Chinese history. The political storm that nearly killed you has forged the brightest soul in Chinese literature.
 
-A friend sighed over how briefly humans live—asking where proud heroes like Cao Cao and Zhou Yu had vanished. Lifting your wine cup with a smile, you answered: “Seen through change, heaven and earth never stay still for one blink; seen through stillness, both all things and ourselves endure forever. **The clear breeze on the river and the bright moon over the hills are nature's endless treasure.**”
+In 1084, an imperial decree unexpectedly reaches Huangzhou. Power has shifted in the capital; the new court wants to reinstate you and summon you back to Kaifeng for high office.
 
-That night, you penned the *Rhapsodies on Red Cliff*, turning exile and loneliness into one of literature's grandest cosmic reflections.
+Standing at the doorway of your Snow Hall, gazing at the fruit trees you planted and the familiar river below, you must decide your future:
 
-- [Return to the capital in 1085 as Minister of Rites, yet again refuse to bend to bitter factional vengeance] -> return_court
-- [Keep journeying south to Huizhou, smiling over three hundred lychees a day] -> exile_south
-
-## return_court
-### Act IV: A Heart Out of Step with Factions
-Back in Kaifeng, the old conservatives took power and rushed to erase every single reform Wang Anshi had passed. Though the reformers had nearly killed you, you stepped forward calmly: “The tax-exemption law helps ordinary farmers—do not abolish what is good!”
-
-Suddenly, both factions resented you. Laughing softly, you requested a posting to Hangzhou—where you dredged West Lake and built a graceful tree-lined causeway remembered forever as the **Su Causeway**.
-
-Then politics shifted again. In 1094, nearing sixty, you were banished even farther south to Huizhou—and finally across the sea to **Hainan Island**, then viewed as the very edge of the known world.
-
-- [Board the ferry to Hainan with a bright smile, opening a small school and tasting roasted oysters by the sea] -> hainan_exile
-- [Look back across a lifetime of banishments, whispering a promise to stay brothers with Su Zhe in the next life] -> peaceful_north
-
-## exile_south
-### Act IV: Three Hundred Lychees a Day
-In humid Huizhou, you uttered not one word of complaint—writing joyfully: “Eating three hundred lychees a day, I'd gladly stay a southerner forever.” You even designed a labor-saving planting tool for local farmers and raised funds to build two sturdy river bridges.
-
-Hearing how happily you lived in exile, enemies back at court fumed and shipped you across the strait to **Danzhou** on Hainan Island.
-
-In those days, exile to Hainan felt nearly like a death sentence—little food, few books, no shelter. Yet you laughed to your son Su Guo: “I've never seen the open ocean—what a splendid chance to go look!”
-
-- [Teach beneath swaying coconut palms in Hainan, mentoring the island's very first imperial scholar] -> hainan_exile
-- [Receive an imperial pardon in 1100 and turn north by boat, feeling your body slowly weaken along the way] -> peaceful_north
-
-## hainan_exile
-### Act V: Ask Me What I Accomplished in Life
-In 1100, a new emperor granted a general amnesty, letting you sail homeward at last. Local villagers and young students lined the shore weeping as your boat pulled away.
-
-By the summer of 1101, illness overtook you on the journey near Changzhou. At sixty-four years old, frail yet bright-eyed, your gaze stayed as clear as the moonlight at Red Cliff.
-
-A friend showed you a portrait inscribed with your own playful poem: **“Ask me what I achieved in life—Huangzhou, Huizhou, and Danzhou.”** You wore your three harshest exiles like proud medals of joy.
-
-- [Leave this world in Changzhou with a warm, serene smile—becoming China's most beloved soul] -> ending_history
-- [Imagine refusing the long journey north, staying instead beneath Hainan's sea breeze and lychee trees...] -> ending_island
-
-## peaceful_north
-### Act V: Neither Rain Nor Shine
-The boat glided north across the Yangtze while pale reeds swayed along the banks. Leaning against the cabin window, you gazed back over a wild, luminous life—once praised at court, once thrown into death row, once drifting at the sea's edge.
-
-Now every triumph and insult dissolved like mist across the river. Closing your eyes with a gentle smile, you felt only tenderness for this world: good tea, fragrant pork, endless poems, and wind and moon forever free.
-
-- [Take your final bow in quiet gratitude as the unforgettable Su Dongpo] -> ending_history
-- [Imagine spending your final peaceful decade strolling beside West Lake's Su Causeway with old friends] -> ending_westlake
+- [Accept the summons and return to Kaifeng—even knowing factional strife remains, you still hope to serve the people (Historical Path)] -> ending_history
+- [Write a polite letter declining the post, remaining in Huangzhou forever as the free "Hermit of the Eastern Slope"] -> ending_hermit
+- [Pack your recipes and curiosity to wander the empire, becoming a travel writer documenting China's food and scenery] -> ending_traveler
 
 ## ending_history
-### Ending: The Ever-Beloved Su Dongpo (Historical Path)
-<!-- ending: true, badge: Historical Main Path, historical: true -->
-On August 24, 1101, you passed away peacefully in Changzhou at the age of sixty-four.
+### Ending: Neither Rain Nor Shine (Historical Path)
+<!-- ending: true, badge: Historical Path, historical: true -->
+You return to the center of power, only to find court politics even more absurd than before. Once banished for criticizing the New Party, you are now attacked by the Old Party for the very same refusal to play along.
 
-Over thousands of years of Chinese history, countless officials held higher rank or greater wealth—yet **none was ever loved so deeply for a full millennium as you.**
+In your later years, you are exiled even farther south—to **Huizhou** (in Guangdong) and eventually to **Danzhou** on Hainan Island, which people of the era consider practically a death sentence. Yet in Huizhou, you fall in love with local lychees, writing happily: *"Eating three hundred lychees a day, I wouldn't mind staying a southerner forever."* On Hainan Island, you open a school and mentor the island's very first scholar to pass the highest imperial exam.
 
-With a quintessential ISFP spirit, you proved that hardship may be unavoidable, yet beauty, humor, good food, and quiet grace can turn every harsh Huangzhou, Huizhou, and Danzhou into a garden blooming in the rain.
-
-#### How He Shaped History
-- **Pinnacle of Song literature and art**: Mastered poetry, *ci* lyrics, prose, calligraphy, and painting, leaving timeless works like the *Rhapsodies on Red Cliff* and *Calming the Waves*.
-- **Compassionate public servant**: Built the Su Causeway at West Lake in Hangzhou, fought floods in Xuzhou, funded bridges in Huizhou, and fostered education in Hainan.
-- **Icon of joyful resilience**: Through Dongpo pork and witty essays, shaped East Asian ideals of savoring the present moment.
-
-#### Further Reading and References
-- Classic biography: Lin Yutang, *The Gay Genius: The Life and Times of Su Tungpo*
-- Primary works: Su Shi, *Rhapsodies on Red Cliff* and collected poems
-
-## ending_island
-### Ending: Free Hermit Beneath the Palms (What-If Path)
-<!-- ending: true, badge: Historical What-If Path, historical: false -->
-In a sunnier parallel universe, when the imperial pardon reached Hainan, you laughed and shook your head: “Northern winters are far too cold—I'll stay right here and watch the sea!”
-
-You remained beneath coconut palms, lecturing on classics each morning, roasting oysters by the tide each afternoon, and writing essays about waves and stars by night. Years later, that once-remote island became every poet's dream refuge.
+In 1101, you pass away in Changzhou while traveling back north. When asked to sum up your life, you smile and point to a line you wrote: *"Ask me what my life's great achievements were: Huangzhou, Huizhou, and Danzhou."* You turned your worst defeats into your brightest badges of honor.
 
 #### How He Shaped History
-- In real history, though Su Shi grew deeply fond of Hainan, he obeyed the pardon northward and passed away en route in Changzhou.
-- This “what-if path” fulfills the artist's purest wish: stepping beyond factional storms to finish life beside sea wind and sunlight.
+- **Founder of the Heroic (*Haofang*) Style in *Ci* Poetry**: Su Shi broke the tradition that *ci* lyrics were only for romance and longing, expanding the form to embrace philosophy, history, and unbreakable optimism.
+- **Icon of Aesthetic Living**: Master of poetry, prose, calligraphy, painting, cuisine, and civil engineering (such as the Su Causeway in Hangzhou), he remains a spiritual anchor for facing adversity with grace.
+- **Champion of Local Education**: Wherever he was exiled, he built bridges, improved healthcare, or founded schools—his legacy still thrives at the Su Causeway in Hangzhou and the Dongpo Academy in Hainan.
 
-## ending_westlake
-### Ending: Tea and Moonlight on the Su Causeway (A Path of Enduring Conviction)
-<!-- ending: true, badge: Aesthetic Humanities Path, historical: false -->
-Had fate granted ten more quiet years, your heart knew exactly where it wished to wander: Hangzhou's shimmering West Lake.
+#### Further Reading & References
+- Classic Works: *Calming the Waves (Dingfengbo)*, *Former Ode on the Red Cliffs*, *Cold Food Observance*
+- Recommended Biography: Lin Yutang, *The Gay Genius: The Life and Times of Su Tungpo*
 
-In that gentle ending, you strolled across the Su Causeway at dawn listening to orioles inside the willows, and brewed Longjing tea each afternoon to admire scrolls with dear friends. Nothing left to prove—simply a tender old man in love with every breath of human life.
+## ending_hermit
+### Ending: Eternal Moonlight at Snow Hall (What-If Path)
+<!-- ending: true, badge: What-If Path, historical: false -->
+You dip your brush and compose a disarmingly polite—and slightly humorous—letter declining the court's offer, explaining that you have grown far too fond of Huangzhou's pork and soil to squeeze back into Kaifeng's crowded halls.
+
+Though the Song court loses an outspoken minister and Hangzhou's West Lake never gets its famous Su Causeway, you live out your days in peaceful joy at Huangzhou. Spared the brutal journeys to southern exile, you often share wine with your brother Su Zhe and compose even warmer, gentler poems beneath the Red Cliffs.
+
+Centuries later, people remember Su Shi not as a tragic genius mistreated by politics, but as the wise "Hermit of the Eastern Slope" who knew exactly when to walk away from fame and live entirely for himself.
 
 #### How He Shaped History
-- Su Shi embodied the luminous light of the ISFP spirit: sharp sensory appreciation, quiet moral courage refusing to follow crowds, and the gift of turning ordinary days into art.
-- “Wherever the heart rests at ease is home”—his lines still comfort wandering souls today.
+- In real history, Su Shi repeatedly petitioned to be transferred out of the capital to local posts, weary of petty court infighting and far happier doing practical work among ordinary people.
+- This ending highlights the ISFP side of his spirit: staying true to personal authenticity and finding deep happiness in simple living and beauty rather than worldly status.
+
+## ending_traveler
+### Ending: The Dongpo Chronicle of Flavor and Scenery (What-If Path)
+<!-- ending: true, badge: What-If Path, historical: false -->
+Declining high rank and lavish salaries, you shoulder a simple bamboo staff and straw sandals, carrying a hand-drawn map of "Great Song Cuisine and Landscapes." Setting out from Huangzhou, you wander through the water towns of Jiangnan, the misty peaks of Sichuan, and the coastal hills of the south.
+
+No longer an exile driven from place to place, you become a joyful explorer. In every town, you befriend farmers, fishermen, and cooks, recording their stories and recipes in your *Dongpo Notes*.
+
+Your book becomes the Northern Song Dynasty's bestselling travel guide, teaching generations of readers to explore the vast world with open curiosity, resilience, and an appreciative palate.
+
+#### How He Shaped History
+- The real Su Shi was famously an adventurous foodie and traveler—wherever he was exiled, he discovered local delicacies (pork in Huangzhou, lychees and roasted lamb spines in Huizhou, oysters in Hainan). He even joked in a letter to his son: *"Never tell the court ministers how delicious the oysters are here, or they'll fight to get exiled to Hainan too!"*
+- He reminds us that true freedom isn't about where you go, but about keeping eyes that can find beauty wherever you land.

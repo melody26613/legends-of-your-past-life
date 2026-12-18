@@ -1,152 +1,153 @@
 ---
 id: alexander-the-great
 name: Alexander the Great
-title: The Boy Who Conquered the Edge of the World
-theme: male-legends
-era: 356–323 BCE｜King of Macedon・Conqueror Across Europe, Asia, and Africa
+title: The Boy King at World's End
+theme: ancient-conquerors
+era: 356–323 BCE｜Macedon・Persian Empire・India
 mbti: ESTP
 secondaryMbti: [ENTJ, ENTP]
-traits: [Fearless Action, Boundless Ambition, Breaking Through Crises]
+traits: [Visionary Strategist, Leads from the Front, Boundless Curiosity]
 avatar: assets/images/male/alexander-the-great.svg
-mood: epic
-estimatedMinutes: 7
-summary: Inheriting the Macedonian throne at age twenty after studying under Aristotle, he led his army across Persia to the Indus River in a single decade—chasing the mythical edge of the world without ever losing a major battle.
+mood: heroic
+estimatedMinutes: 8
+summary: Ascended the Macedonian throne at twenty and never lost a battle. In just ten years, he swept across the Persian Empire to the Indus River, launching the Hellenistic Age across Europe, Asia, and Africa with spear and philosophy.
 quote: There is nothing impossible to him who will try.
 ---
 
 ## start
 ### Act I: The Gordian Knot
-In 333 BCE, at just twenty-three years old, you had already led the Macedonian army across the Hellespont into the territory of the Persian Empire. In the ancient Phrygian city of Gordium, a chariot stood inside a temple, its yoke lashed tightly with a coarse rope tangled so intricately that neither end could be found.
+In the spring of 333 BCE, you are only twenty-three years old. Three years ago, following your father's assassination, you inherited the throne of Macedon amid a storm of doubt. After swiftly crushing Greek rebellions, you led an army of 35,000 men across the Dardanelles to challenge the greatest superpower of the ancient world: the Persian Empire.
 
-An ancient prophecy declared: **“Whoever can untie this knot shall become the ruler of all Asia.”**
+Now, your army arrives at Gordium, an ancient city in central Asia Minor. Inside the temple stands an old chariot, its yoke bound to the pole by rough bark rope tied into an impossibly intricate knot with no visible ends.
 
-For centuries, kings and sages alike had walked away defeated. Now your generals and the local priests watched you in breathless silence. You reached out to touch the rough, unyielding hemp, and a faint smile curled at the corner of your lips.
+The local priests tell you a centuries-old prophecy: **"Whoever unties this knot shall rule all of Asia."** Outside, tens of thousands of Macedonian soldiers hold their breath, waiting to see how their young king will solve this seemingly impossible riddle.
 
-- [Draw the sword at your waist and slice the knot cleanly in two before the astonished crowd] -> sword_cut
-- [Calmly examine the yoke and pull out the central wooden pin so the knot loosens on its own] -> clever_untie
+> Rules are written by those who came before. I am here to redraw the map of the world.
 
-## sword_cut
-### Act II: Rewriting the Rules with Boldness
-“It makes no difference how it is loosed—only that it is loosed.” As you slid your sword back into its scabbard, thunderous cheers erupted inside the temple. The morale of your Macedonian soldiers soared to the heavens; in their eyes, their king could slice through the very rules of fate.
+- [Draw your sword and slice the knot in two!] -> cut_knot
+- [Calmly inspect the chariot's structure and pull the linchpin to loosen the knot] -> unbolt_knot
 
-Word spread across Asia Minor. The Persian king, Darius III, finally realized that this young man was no ordinary border raider. He gathered a vast army several times the size of yours and laid a massive trap on the plain of Gaugamela.
+## cut_knot
+### Act II: The Old Order Severed
+"How it is untied does not matter—what matters is that it is undone!"
 
-Your veteran general Parmenion urged you: “My King, the enemy outnumbers us too greatly. We should launch a surprise attack under cover of darkness.”
+Your sword flashes through the dim temple air, cleanly severing the bark ropes. The priests gasp in shock, while outside, your soldiers erupt in a thunderous cheer. That very night, lightning strikes the sky, and the priests hastily declare it an omen of approval from Zeus.
 
-- [Refuse outright: “I will not steal my victory.” Choose to face Darius openly in broad daylight] -> gaugamela_charge
-- [Appear to consider the advice, while secretly scouting the terrain overnight to devise an oblique advance that stretches the enemy right flank] -> oblique_tactic
+Months later, you face your first massive pitched battle on the plains of Issus. The Persian Great King Darius III commands over a hundred thousand troops, trapping you in a narrow coastal strip between the sea and the mountains. Your Macedonian pike phalanx is formidable, yet your flanks risk being overwhelmed by the vast Persian cavalry.
 
-## clever_untie
-### Act II: Insight Behind the Bravado
-You did not draw your sword. Instead, you gently parted the coils, found the linchpin holding the yoke in place, and slid it free. The knot fell loose without severing a single sacred strand, yet the prophecy was fulfilled all the same. Your tutor, Aristotle, had taught you that true strength lies not only in force, but in seeing the structure beneath things.
+- [Lead the elite Companion Cavalry on a flanking charge straight toward Darius's golden chariot] -> battle_issus
+- [Order the phalanx to advance steadily, compressing the enemy lines until a gap appears] -> careful_advance
 
-Still, the coming Battle of Gaugamela would be the greatest test of your life. Darius III possessed not only overwhelming numbers, but also terrifying scythed chariots.
+## unbolt_knot
+### Act II: The Scholar-King's Insight
+You refuse to act in anger. Instead, you recall what your childhood tutor, Aristotle, taught you: every complex thing has a structure and a weak point. Walking calmly around the chariot, you pull out the wooden linchpin at the end of the pole. Before the stunned crowd, the century-old knot simply unravels.
 
-Standing on a ridge looking down at Persian campfires stretching like a sea of stars, you considered Parmenion's advice to attack by night.
+"Our king is not merely a fierce warrior, but a wise ruler," even your most skeptical Greek allies murmur in admiration.
 
-- [Proudly reject a night attack, trusting your phalanx and Companion cavalry to break the mighty Persian Empire in daylight] -> gaugamela_charge
-- [Coolly analyze the weakness of the chariots, deploying light javelin throwers and leaving open “lanes” inside your formation] -> oblique_tactic
+Soon after, you encounter Darius III's main force at the Battle of Issus. Heavily outnumbered on a narrow battlefield with little room to maneuver, your veteran general Parmenion advises a surprise night attack. Yet you believe a victory stolen in the dark will never force the proud Persians to truly submit.
 
-## gaugamela_charge
-### Act III: The Thunderous Charge at Gaugamela
-On October 1, 331 BCE, dust swallowed the plain of Gaugamela. At the head of your Companion cavalry, you drove like a red-hot blade along the far right of the Persian line. Thinking you meant to outflank him, Darius shifted troops to intercept—and the instant a narrow gap opened in the Persian center, you wheeled your horse sharply and charged straight at the Great King's chariot.
+- [Refuse the night raid! Lead a direct cavalry breakthrough at dawn] -> battle_issus
+- [Adopt a flexible defensive line, baiting the Persian elites into attacking before countercharging] -> careful_advance
 
-It was the most exhilarating moment of your life. Spears splintered and arrows hissed past your ear as you closed to within sight of the terror in Darius's eyes. At last, the Persian king turned his chariot and fled, and his army collapsed behind him.
+## battle_issus
+### Act III: The Sands of Egypt and Darius's Offer
+At Issus, you personally lead the Companion Cavalry like a blade slicing through the Persian left flank, charging straight toward Darius III himself. Terrified, the lord of Asia abandons his golden chariot, royal cloak, and family to flee for his life.
 
-After the victory, you marched into the legendary golden city of Babylon and went on to capture the Persian capital of Persepolis. You donned the purple robes of Persian royalty and began asking Greek officers to bow before you in the Persian fashion.
+Rather than chasing blindly inland, you march south to secure the Mediterranean coast and Egypt, cutting off the Persian navy's supply lines. In Egypt, the people hail you as a liberator from Persian rule, crowning you Pharaoh and proclaiming you the "Son of Zeus-Ammon."
 
-- [Commit to blending Greek and Persian cultures and marry a Persian princess, determined to build an empire for all humanity] -> cultural_fusion
-- [Notice the simmering resentment among your Macedonian veterans, set aside Persian court ritual for now, and push relentlessly east after Darius] -> relentless_march
+Just then, envoys arrive from Darius III with a staggering peace offer: **he will cede all territories west of the Euphrates River, pay a massive ransom of gold, and offer his daughter's hand in marriage.**
 
-## oblique_tactic
-### Act III: A Chess Player on the Battlefield
-Your tactic worked to perfection. When the scythed chariots thundered toward your lines, your phalanx soldiers swiftly parted to either side, letting the chariots rush harmlessly into the rear to be surrounded. At the same moment, your cavalry sliced into the gap torn open on the enemy right, shattering Darius's command.
+General Parmenion sighs inside your tent: "If I were Alexander, I would accept this offer."
 
-Gaugamela lifted you from King of Macedon to master of a realm spanning Europe, Asia, and Africa. Yet when you entered Babylon—an eastern metropolis far grander than any city in Greece—a new ambition took root in your heart.
+- ["So would I, if I were Parmenion." Refuse and vow to conquer all of Persia!] -> battle_gaugamela
+- [Take advantage of Persian weakness—demand a temporary truce and enter Babylon peacefully] -> babylon_diplomacy
 
-You no longer wished to be merely a commander of Greeks. You wanted Persians, Egyptians, and Greeks to become citizens of one shared empire. Still, the Macedonian veterans who had bled beside you grumbled bitterly.
+## careful_advance
+### Act III: The Unbreakable Phalanx
+Your five-meter-long Macedonian pikes, the *sarissa*, advance like a moving forest, forcing the Persian army to crush against itself on the narrow terrain. Seizing the moment, you strike from the flank, sending Darius III fleeing in disgrace and leaving behind a treasure trove of gold and royal tents.
 
-- [Press forward with Greek-Persian marriages and court customs, trusting that time will vindicate your vision] -> cultural_fusion
-- [Calm your veterans' anger by promising to lead them toward an even richer eastern realm: India] -> relentless_march
+After the battle, you treat the captured Persian queen and princesses with utmost respect—even holding a grand funeral when Darius's wife passes away. This chivalry begins to sway several Persian governors who had previously sworn to fight to the death.
 
-## cultural_fusion
-### Act IV: The Loneliness and Cracks of Kingship
-Uniting two worlds proved far harder than charging across a battlefield. Macedonian nobles felt you had betrayed ancestral tradition; even your dear friend Cleitus mocked you aloud during a drunken banquet, shouting that you owed all your glory to your father.
+After securing Syria and Egypt and founding a grand port city bearing your name—Alexandria—Darius III sends envoys once more, offering half his empire and a royal marriage for peace.
 
-Swept up by wine and fury, you lunged with a spear and fatally struck down the man who had once saved your life. When you came to your senses, you locked yourself inside your tent for three days and nights without food or water, feeling for the first time utterly alone at the summit of power.
+- [Refuse to divide the empire; march east into Mesopotamia for a decisive battle] -> battle_gaugamela
+- [Accept the ceded lands as a buffer and consolidate rule across Egypt and the Mediterranean] -> babylon_diplomacy
 
-Even so, when the army stood ready to march, you vaulted back onto your horse and fixed your gaze on the unknown lands of the east: the Indus River valley.
+## battle_gaugamela
+### Act IV: The Dust of Gaugamela and Persian Fire
+In 331 BCE, you meet Darius III on the vast plains of Gaugamela for the final showdown. This time, the Persians have flattened the ground, preparing scythed chariots to shred your infantry.
 
-- [Advance into India, fighting monsoon rains and war elephants as you close in on the mythical edge of the world] -> hydaspes_edge
-- [Slow your pace amid guilt and reflection, choosing to stabilize the administration of Persia and Babylon first] -> babylon_court
+Dust blots out the sun as your army is nearly encircled by a force several times its size. At the decisive moment, you deliberately ride your cavalry diagonally to the right, stretching the Persian line until a fatal gap tears open. Like an arrow, you punch straight through toward Darius at the center. The Great King breaks and flees once more, opening the gates to the heart of Persia: Babylon and Persepolis.
 
-## relentless_march
-### Act IV: A Horizon Without End
-Your hunger for conquest burned like an unquenchable fire. The army crossed the Hindu Kush through biting cold and snow, driving steadily eastward until it reached the unfamiliar banks of the Indus.
+Yet during the victory celebrations, you begin wearing Persian purple robes and appointing Persian nobles as governors. The Macedonian veterans who bled beside you from the beginning feel deeply betrayed.
 
-In 326 BCE, at the Hydaspes River, you faced King Porus and two hundred war elephants. Macedonian horses panicked at the scent of the beasts, and your men were exhausted beneath pouring rain. Yet once again your improvisational genius shone: under cover of the storm you crossed the river in secret, struck the enemy flank, and won the fiercest battle of your career.
+- [Stand firm on your "fusion of East and West" policy, hosting a mass wedding between Macedonian officers and Persian noblewomen] -> push_to_india
+- [Temporarily appease the Macedonian veterans by scaling back Persian court rituals] -> stabilize_empire
 
-Afterward, as you gazed east toward rumors of the mighty Ganges, a long-suppressed murmur rose from the camp. After eight years and thousands of miles, your soldiers refused to take another step.
+## babylon_diplomacy
+### Act IV: Crossroads of Gold and Fire
+While negotiating with Darius's envoys, you secretly order your engineers to construct pontoon bridges. By the time Darius expects a breather, your army has already crossed the Euphrates and Tigris Rivers, marching straight upon Babylon.
 
-- [Deliver your most fiery speech, begging them to walk one last stretch with you until you behold the Ocean at the edge of the world] -> hydaspes_edge
-- [Look at their scarred, weary hands, listen to your soldiers' hearts for the first time, and give the order to turn back] -> babylon_court
+This ancient metropolis of hanging gardens and towering walls throws open its gates without a fight. The Persian Empire is nominally yours—you are now the master of Europe, Asia, and Africa. Yet you know full well that as long as Darius lives, rebellions in the east will never cease. And deeper still, a distant voice calls to you: **Where does the edge of the world truly lie?**
 
-## hydaspes_edge
-### Act V: Tears by the Hyphasis River
-Standing on a raised platform, you shouted to your mud-caked soldiers: “As long as I live, I will see the edge of the world!” No familiar roar answered you—only silence. Your veteran general Coenus stepped forward, eyes glistening: “My King, we have come too far. We only wish to go home, to see our aging parents and the children we have never met.”
+- [Continue marching east, crossing the Hindu Kush mountains toward the legendary Indus River!] -> push_to_india
+- [Remain in Babylon to reform administration and law, setting aside endless conquest] -> stabilize_empire
 
-Furious, you withdrew to your tent for three full days, yet not a single soldier changed his mind. It was the first time in your life that you had “lost”—not to an enemy, but to the limits of human endurance.
+## push_to_india
+### Act V: The Monsoon at the Hydaspes and the World's End
+Crossing the snow-capped Hindu Kush, your army reaches the Indus River basin in 326 BCE. Amid a torrential monsoon, you defeat King Porus and his terrifying corps of war elephants, though your beloved horse, Bucephalus, falls forever after the battle.
 
-In 323 BCE, back in Babylon, you began planning new campaigns toward Arabia and the Mediterranean. Then a sudden, violent fever struck you down. At just thirty-two years old, as your generals crowded desperately around your bed, they asked: “To whom do you leave your vast empire?”
+Your soldiers have been away from home for eight long years. Wearing tattered sandals and covered in scars, they finally break under the relentless monsoon mud and rumors of massive eastern empires fielding thousands of war elephants.
 
-- [With your final breath, whisper: “To the strongest (*Tōi kratistōi*).”] -> ending_history
-- [Imagine that on the day of the mutiny you had ridden east with only your personal guard—perhaps the legend would have ended differently] -> ending_east
+At the banks of the Hyphasis (Beas) River, this undefeated army refuses to take another step. Weeping veterans beg you to lead them home. You shut yourself inside your royal tent for three days and nights, listening to the endless drumming of the rain.
 
-## babylon_court
-### Act V: Dusk in the Golden City
-You led your weary army back to Babylon, striving to forge true imperial order within its grand walls. You issued laws, built harbors, and encouraged scholars to record the plants, animals, and customs along your route, sowing the seeds of Greek civilization from the Nile to Central Asia.
+- [Yield to your soldiers' pleas and turn back toward Babylon, while secretly planning your next naval expedition] -> ending_history
+- [Force your elite troops onward in relentless pursuit of the "Outer Ocean"] -> ending_ambition
 
-Yet deep within you, the boy who once raced his black stallion Bucephalus across open plains could never truly sit still. In the summer of 323 BCE, a strange illness and raging fever swept through your palace.
+## stabilize_empire
+### Act V: Architect of the Empire
+Rather than letting your obsession with the unknown consume you, you halt your endless campaigns early and return to Babylon to build an empire meant to endure.
 
-- [Accept the summons of fate calmly, engraving your name and legend forever among the stars of history] -> ending_history
-- [Use your final hours on the sickbed to dictate a plan of shared rule and succession, trying to protect the empire you built] -> ending_empire
+You commission maritime surveys linking Europe, Asia, and Africa, founding new cities named "Alexandria" where Greek philosophy, architecture, and science mingle with Babylonian astronomy and Persian administration. Yet old battle wounds and courtly intrigues continue to test the young king's fragile mortality.
+
+- [Manage every affair of state personally, burning through your life to draft blueprints for future conquests] -> ending_history
+- [Establish a clear succession law and governing council early to ensure a peaceful transition of power] -> ending_if_empire
 
 ## ending_history
-### Ending: To the Strongest (Historical Path)
-<!-- ending: true, badge: Historical Main Path, historical: true -->
-In June 323 BCE, you died in Babylon, just one month shy of your thirty-third birthday.
+### Ending: A Comet Falls in Babylon (Historical Route)
+<!-- ending: true, badge: Historical Route, historical: true -->
+In June 323 BCE, after returning to Babylon to prepare an expedition into Arabia, you fall gravely ill with a raging fever. Only thirty-two years old, you lie on your deathbed surrounded by the generals who conquered the world at your side.
 
-Your dying words—“To the strongest”—plunged your vast empire across Europe, Asia, and Africa into wars that fractured it into successor kingdoms within a few years. Yet the spark you lit did not die. For the next three centuries, Greek language, architecture, philosophy, and art collided vigorously with Eastern traditions, giving birth to the dazzling Hellenistic period.
+When a weeping commander asks, "To whom do you leave this vast empire?" you use your final breath to whisper: **"To the strongest."**
 
-From the Great Library of Alexandria in Egypt to the Gandharan sculptures that shaped Buddhist art, the footprints of the boy who never looked back remained everywhere.
-
-#### How He Shaped History
-- **Redrew the map of Europe, Asia, and Africa**: In little more than a decade he conquered the Persian Empire, creating one of the largest empires in ancient history without losing a single major pitched battle.
-- **Inaugurated the Hellenistic era**: He spurred unprecedented cultural, commercial, and intellectual exchange between East and West, giving rise to global centers of learning such as Alexandria.
-- **Benchmark of military strategy**: The Battle of Gaugamela and his decisive cavalry charges remain classic case studies taught in military academies worldwide.
-
-#### Further Reading and References
-- Classic source: Arrian, *Anabasis of Alexander*
-- Historical biography: Peter Green, *Alexander of Macedon*
-
-## ending_east
-### Ending: A Legend Lost Beyond the Ganges (What-If Path)
-<!-- ending: true, badge: Historical What-If Path, historical: false -->
-In another, more romantic parallel universe, you did not turn back at the Hydaspes. Taking only your three thousand most loyal Companion cavalry and newly recruited Indian allies, you pressed eastward through dense jungles and mighty rivers.
-
-Later histories lost all certain trace of you. Some claimed you beheld the sea of the rising sun from an eastern island; others said you debated philosophy for three days and nights with sages in a distant kingdom. Whatever the truth, the world gained a myth even more captivating than history itself.
+Your death does not pause history. Your generals soon plunge into decades of the "Wars of the Diadochi," fracturing your empire into rival kingdoms. Yet the cultural seeds you planted take root across three continents, forever altering the course of human civilization.
 
 #### How He Shaped History
-- In real history, Alexander held an almost obsessive longing to reach the outer “Ocean” at the edge of the world, yet he ultimately honored his soldiers' wishes and turned back.
-- This “what-if path” captures the purest spirit of the ESTP personality: endlessly fascinated by the unknown, forever convinced that a greater horizon waits just ahead.
+- **Dawn of the Hellenistic Age**: Alexander founded over seventy cities—most famously Alexandria in Egypt—spreading Greek language, art, and science across Egypt, West Asia, and Central Asia for centuries.
+- **First Great East–West Cultural Fusion**: Greek sculptural styles reached India and inspired early Buddhist art (Gandharan art), while Babylonian astronomy merged with Greek geometry to spark an ancient scientific golden age.
+- **An Undefeated Military Legend**: His "hammer and anvil" tactics combining heavy pike phalanxes with mobile cavalry—alongside brilliant logistics and psychological warfare—remain core case studies at military academies worldwide.
 
-## ending_empire
-### Ending: The Undivided Golden Empire (A Path of Enduring Conviction)
-<!-- ending: true, badge: Imperial Order Path, historical: false -->
-During your final days, fighting through the burning fever, you clearly named a regent, outlined an administrative division between East and West, and ordered Persian and Greek nobles to sit together on a supreme council.
+#### Further Reading & References
+- Ancient Sources: Arrian's *Anabasis of Alexander* and Plutarch's *Parallel Lives*
 
-Because of your decisive instructions, the empire did not collapse into decades of civil war after your death. Alexandria, Babylon, and Pella remained tightly linked by paved roads and sea lanes. You never lived to see gray hair, yet the “world kingdom” you crafted with your own hands endured in peace and exchange for two centuries.
+## ending_ambition
+### Ending: Consumed at the Edge of the World (What-If Route)
+<!-- ending: true, badge: What-If Route, historical: false -->
+Driven by your iron will and rousing speeches, your exhausted Macedonian army forces a crossing of the Beas River—only to collide with the vast forces of the Nanda Empire and relentless tropical diseases on the Ganges plain.
+
+Your spears indeed pierce farther east than any European before you, yet cut off from supply lines, your army finally collapses into mud and mutiny. This path reminds posterity that even a god on the battlefield cannot defy the limits of geography, logistics, and the human spirit.
 
 #### How He Shaped History
-- During his lifetime, Alexander had already begun integrating Persian and Greek administration and founded more than seventy cities named after himself, which became vital nodes of Eurasian trade.
-- Had he lived longer or secured a clear succession plan, the history of the Mediterranean and Asia might have entered an entirely different golden age.
+- In real history, Alexander's decision to compromise and turn back at the Hyphasis River was one of his wisest, most restrained moments as a commander.
+- Every vast empire throughout history faces an outer limit; knowing when to stop is often harder than knowing how to advance.
+
+## ending_if_empire
+### Ending: The Enduring Afro-Eurasian Empire (What-If Route)
+<!-- ending: true, badge: Empire Builder Route, historical: false -->
+Before turning thirty-two, you realize a profound truth: "Men grow old, but institutions endure." You establish an efficient postal and currency network alongside a regency council composed of both Macedonian and Persian nobles.
+
+When illness finally takes you, your empire does not fracture into decades of civil war. Mediterranean olive oil, Egyptian grain, Persian silk, and Indian spices flow freely under a single stable peace for centuries—bringing an era of global interconnectedness two thousand years ahead of schedule.
+
+#### How He Shaped History
+- Historically, Alexander died without a clear adult heir, causing his empire to split into the Ptolemaic Kingdom (Egypt), Seleucid Empire (West Asia), and Antigonid Dynasty (Macedon).
+- This alternate timeline reflects Alexander's grandest vision: not merely as a conqueror who shattered the old world, but as an architect who united East and West.

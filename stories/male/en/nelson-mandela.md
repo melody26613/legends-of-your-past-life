@@ -1,191 +1,159 @@
-## id: nelson-mandela
+---
+id: nelson-mandela
 name: Nelson Mandela
-title: Father of the Rainbow Nation Beyond Robben Island
-theme: male-legends
-era: 1918–2013｜First Black President of South Africa・Nobel Peace Prize Laureate
+title: Father of the Rainbow Nation
+theme: modern-leaders
+era: 1918–2013｜Apartheid Era・South Africa
 mbti: ENFJ
-secondaryMbti: \[INFJ, ESFJ\]
-traits: \[Forgiving Grace, Inspiring Leadership, Steadfast Reconciliation\]
-avatar: assets/images/male/nelson-mandela.svg
+secondaryMbti: [INFJ, ENTJ]
+traits: [Forgiveness & Reconciliation, Unyielding Will, Unifying Charisma]
+avatar: assets/images/leaders/nelson-mandela.svg
 mood: inspiring
-estimatedMinutes: 7
-summary: Imprisoned for twenty-seven years in Robben Island's limestone quarry, he refused to let hatred consume his soul. Emerging as South Africa's first Black president, he used forgiveness and reconciliation to avert a catastrophic race war.
-quote: Courage is not the absence of fear, but the triumph over it.
+estimatedMinutes: 8
+summary: An anti-apartheid leader who endured 27 years in prison without breaking, ending South Africa's racial segregation with extraordinary forgiveness and wisdom to lead a divided nation toward peace.
+quote: Education is the most powerful weapon which you can use to change the world.
+---
 
 ## start
+### Act I: A Declaration in Court and Twenty-Seven Years on an Island
+1964, the Supreme Court in Pretoria, South Africa. The air is suffocatingly heavy.
 
-### Act I: The Final Statement in the 1964 Courtroom
+At this time, South Africa enforces the brutal system of **Apartheid**—the Black majority has no right to vote, cannot live in the same neighborhoods or marry white citizens, and must carry "passbooks" just to enter cities. As a leader of the African National Congress (ANC), you stand in the dock for resisting this unjust system, facing charges of sabotage and treason—crimes punishable by death.
 
-On April 20, 1964, heavy silence filled the Supreme Court in Pretoria, South Africa. Standing in the dock at forty-five years old, you and your comrades faced the threat of the gallows for resisting apartheid.
+The judge watches you coldly. Your family, comrades, and countless Black youths rallying outside the windows are holding their breath. This may be your last chance to speak to the entire nation.
 
-Your lawyers urged you to soften your tone—perhaps it might save your life. Yet when the judge asked if you wished to speak, you pulled from your pocket pages written across sleepless nights, looking out over hostile white prosecutors and weeping Black supporters behind them.
+> "I have fought against white domination, and I have fought against black domination..."
 
-You knew this might be the last time you ever spoke in public.
+Clutching your prepared statement, you decide how to face this trial—
 
-* \[Calmly and firmly declare: “I cherish the ideal of a free and democratic society—an ideal which I hope to live for, and if needs be, am prepared to die for.”\] -> rivonia_speech
-
-* \[Emphasize a shared future for Black and white South Africans alike, insisting you fight an unjust system rather than any race\] -> rainbow_vision
+- [Read the full four-hour declaration: "It is an ideal for which I am prepared to die."] -> rivonia_speech
+- [Call out the international community's silence from the dock and urge global sanctions] -> international_appeal
 
 ## rivonia_speech
+### Act II: The Limestone and Dignity of Robben Island
+Your speech shakes the entire world. Perhaps bowing to immense domestic and international pressure, the judge spares you the death penalty and sentences you to **life imprisonment**.
 
-### Act II: The Long Night of Prisoner 46664
+You are transferred to **Robben Island**, more than ten kilometers off the coast of Cape Town. Here, you are no longer a man—you are Prisoner 46664. You sleep on a straw mat in a freezing cell less than five square meters wide. By day, you break rocks in a blinding limestone quarry; the harsh glare permanently damages your tear ducts, leaving you unable to cry ever again.
 
-When your speech ended, stunned silence held the courtroom for several seconds. Under immense international pressure, the judge spared you from the gallows—and sentenced you instead to **life imprisonment**.
+Even more stifling is how the guards deliberately humiliate political prisoners. The younger, more radical inmates are boiling with rage and secretly plotting a riot.
 
-You were shipped to isolated Robben Island in the Atlantic. Your name vanished; from that day onward you were simply a number: **46664**. Locked inside a damp cell barely large enough to stretch your legs, you swung a pickaxe daily inside a glaring limestone quarry whose harsh dust permanently damaged your tear ducts.
+- [Dissuade them from rioting and maintain a dignified, calm dialogue with the guards to earn basic respect] -> robben_dialogue
+- [Use quarry breaks to secretly organize study groups, turning the prison into "Mandela University"] -> mandela_university
 
-Year followed year. Guards shouted insults; loved ones died far away. Yet something quiet inside you refused to break.
+## international_appeal
+### Act II: The Storm Inside and Outside the Walls
+Your indictment spreads around the globe through foreign journalists' notebooks. Universities across Europe and North America launch "Free Mandela" campaigns. Furious, the South African government hands you a life sentence and sends you to the isolated Robben Island.
 
-* \[Turn the limestone quarry into a secret university, teaching law, history, and languages with fellow prisoners—refusing to let your minds be jailed\] -> island_university
+Days on the island are endless and monotonous. You are allowed only two letters and two visits a year, and your mail is heavily blacked out by censors. One day, a young white guard named Christo deliberately kicks over your water bucket and glares at you with hostility. You can see he is just an ordinary man brainwashed by racial fear.
 
-* \[Deliberately learn Afrikaans from the harshest white guards, searching for a bridge inside your opponents' own culture\] -> learn_enemy_tongue
+- [Calmly bend down to pick up the bucket and ask about his hometown and family in gentle Afrikaans] -> robben_dialogue
+- [Note the absurdity of the system and push your fellow prisoners even harder to stay fit and study law] -> mandela_university
 
-## rainbow_vision
+## robben_dialogue
+### Act III: A Glimmer in the Enemy's Eyes
+Instead of answering hatred with hatred, you begin learning the language of the white rulers—**Afrikaans**—and studying their history and poetry.
 
-### Act II: Dignity Behind Iron Bars
+Quietly, a miracle begins to unfold. Once-cold guards start chatting with you on patrol, and some even smuggle letters home for you. You come to a profound realization: **the cage of apartheid does not only imprison Black people; it also imprisons white people consumed by fear.**
 
-Even stripped of freedom inside Robben Island's coldest cell, you carried yourself with the calm bearing of a leader. Each morning you exercised in the cramped space and folded your blanket crisply, showing young guards that chains could bind your ankles—never your dignity.
+More than twenty years pass in the blink of an eye. By the late 1980s, South Africa's economy is buckling under international sanctions, and street clashes erupt daily. A secret intelligence officer steps into your cell and tells you President P. W. Botha wants to meet you privately. However, many of your exiled comrades insist: "Never compromise in secret with a dictator!"
 
-Many younger prisoners burned with fierce hatred toward white South Africans, swearing they would answer blood with blood once freed.
+- [Insist on secret talks: "If we don't take the first step, the bloodshed will never stop."] -> secret_talks
+- [Demand the unconditional release of all political prisoners and the unbanning of the ANC before negotiating] -> demand_conditions
 
-Sitting on the cold stone floor, you knew you had to point them toward a different road.
+## mandela_university
+### Act III: A University Behind Gray Stone Walls
+In the quarry of Robben Island, you build a secret learning network. Without paper or pens, you write on the limestone ground; without textbooks, everyone teaches what they remember of history, economics, and philosophy.
 
-* \[During brief quarry breaks, patiently remind your comrades: “Resentment is like drinking poison and hoping it will kill your enemies.”\] -> island_university
+Over twenty-seven years behind bars, dozens of youths who once only knew street protests grow into visionary statesmen and lawyers under your mentorship. The island becomes affectionately known as "Mandela University."
 
-* \[Show steady courtesy and respect even to watching guards, letting them witness the grace of a true leader\] -> learn_enemy_tongue
+In 1989, South Africa's new president, F. W. de Klerk, takes office with the country on the brink of civil war. A secret envoy brings startling news: De Klerk is considering releasing you, but he is terrified that the moment you walk free, you will call on the Black majority to take bloody revenge against white citizens.
 
-## island_university
+- [Write directly to De Klerk, promising to protect the legitimate rights of the white minority] -> secret_talks
+- [Maintain strategic silence until the safety and equal treatment of all imprisoned comrades are guaranteed] -> demand_conditions
 
-### Act III: Sunlight After Twenty-Seven Years
+## secret_talks
+### Act IV: The Sunlight of 1990 and the Brink of Civil War
+On February 11, 1990, holding your wife's hand, you walk out the gates of Victor Verster Prison with your head held high. Hundreds of millions around the world watch the historic moment live on television. You are past seventy, your hair turned silver, yet your eyes remain clear and resolute.
 
-Your steadiness quietly transformed Robben Island. Even the white warder who once scorned you became a trusted friend, secretly smuggling family letters inside at Christmas.
+Freedom, however, does not immediately bring peace. As apartheid is gradually dismantled, violence flares between far-right white militias and rival Black factions. Just as negotiations near a national election, in 1993, your deeply respected comrade Chris Hani is assassinated by a white extremist!
 
-By the late 1980s, global sanctions and domestic resistance pushed the apartheid regime to the breaking point. On February 11, 1990, the iron gates finally swung open.
+Rage ignites across South Africa. Thousands of youths flood the streets chanting: "Give us weapons! Blood for blood!" President de Klerk is helpless. The nation is one step away from full-scale civil war.
 
-As you stepped outside at seventy-one years old hand-in-hand with your wife, cheers thundered across television screens around the world. Yet waiting beyond the gate was a powder keg: angry Black citizens hungered for payback, fearful white citizens hoarded weapons, and South Africa stood one spark away from civil war.
+- [Go straight on national television to deliver an emergency address calling for restraint and peace] -> broadcast_peace
+- [Privately summon faction leaders and tribal elders to propose a power-sharing transitional government] -> coalition_blueprint
 
-* \[Enter agonizing peace talks with white President F.W. de Klerk, walking a tightrope between fury and compromise\] -> fragile_talks
+## demand_conditions
+### Act IV: A Game of Steel and Velvet
+Your firm boundaries win the trust of exiled comrades and street protesters alike, forcing De Klerk's government in early 1990 to unban the ANC and release you unconditionally.
 
-* \[Address the whole nation immediately, promising never to replace white domination with Black domination\] -> unity_pledge
+Yet the South Africa you step into is a powder keg. Far-right groups launch terrorist attacks, and voices inside Black communities cry for "an eye for an eye." Late one night after negotiations stall, your chief aide sighs in exhaustion: "Nelson, our people have suffered for centuries. Must we keep bowing to our oppressors?"
 
-## learn_enemy_tongue
+Staring out at the burning streetlights, you know a single word from you could seal the fate of this land for the next fifty years.
 
-### Act III: Understand Your Rival to Dissolve Fear
+- ["Forgiveness is not for them, it is to set ourselves free." Decide to deliver a public speech of reconciliation.] -> broadcast_peace
+- ["If compromise is the price of the ballot, let us lock peace into law." Push for power-sharing.] -> coalition_blueprint
 
-You secretly read Afrikaner history and poetry and mastered their language. Suddenly you understood a vital truth: **beneath the cruelty of apartheid lay not merely arrogance, but deep fear**—a minority terrified of losing its home and facing vengeance.
+## broadcast_peace
+### Act V: The Rainbow Nation and the Green Jersey
+Your televised address miraculously calms the riots. On April 27, 1994, South Africa holds its first-ever **non-racial general election**. Elderly Black citizens stand in line for over ten hours under the blazing sun, shedding tears as they cast their very first ballots. You become South Africa's first Black president.
 
-In 1990, after twenty-seven years behind bars, the South African government finally released you.
+Yet the hardest test has only just begun: how do you unite a privileged white minority and a newly freed, deeply wounded Black majority to live together in one nation?
 
-Stepping out into blinding daylight, you squinted slightly and smiled. The real battle was only beginning.
+In 1995, South Africa hosts the **Rugby World Cup**. The national team, the **Springboks**, has long been a symbol of white rule and apartheid; Black fans traditionally cheered for their opponents. Many Black politicians strongly urge you to abolish the Springboks' emblem and green jersey.
 
-* \[Sit down across from President de Klerk, using your fluency and empathy to melt decades of frozen distrust\] -> fragile_talks
+On the eve of the final, you stand on the balcony of the Union Buildings facing your final choice—
 
-* \[First calm angry young Black activists, reminding them that freedom is not revenge—you must build one shared country\] -> unity_pledge
+- [Put on the No. 6 green Springboks jersey and walk into the stadium to cheer for this "white team"] -> ending_rainbow
+- [Honor the feelings of the Black majority and announce the Springboks will be disbanded and redesigned after the tournament] -> ending_divide
+- [Launch the Truth and Reconciliation Commission, trading public confession for amnesty and healing] -> ending_rainbow
 
-## fragile_talks
+## coalition_blueprint
+### Act V: A New Constitution and a Crossroads in History
+Under your mediation, South Africa's factions successfully complete the first democratic election in 1994. You are elected president and invite your former rival, De Klerk, to serve as deputy president in a Government of National Unity.
 
-### Act IV: The Historic Ballot of 1994
+You know you are growing old, and the nation cannot rely forever on the prestige of one man named Mandela. Facing fierce pressure from Black communities to seize white-owned land and prosecute past crimes immediately—and panic from white elites preparing to flee with their capital—you must set the course for the newborn nation.
 
-In 1993, you and de Klerk shared the Nobel Peace Prize. Yet right before the election, assassinations and street clashes threatened to shatter the fragile peace.
+- [Stay true to the "Rainbow Nation" path: reject vengeance and trade forgiveness for lasting stability] -> ending_rainbow
+- [Pursue radical transitional justice, using the courts to thoroughly prosecute every crime of the old regime] -> ending_reckoning
 
-You never flinched, steadying the nation again and again in your warm, unhurried voice. On April 27, 1994, South Africa held its first fully democratic election. Millions of Black citizens stood in lines stretching miles, weeping with joy as they cast their very first ballots.
+## ending_rainbow
+### Ending: Dawn of the Rainbow Nation (Historical Path)
+<!-- ending: true, badge: Historical Path, historical: true -->
+On June 24, 1995, as you stride into Johannesburg's stadium wearing the green-and-gold No. 6 Springboks jersey, over sixty thousand white spectators fall stunned for a heartbeat—before erupting into a deafening roar: "**Nelson! Nelson!**"
 
-Days later, you took the oath as **South Africa's first Black president**. Yet an urgent crisis awaited your cabinet: how should you treat the white police and officials who had tortured and killed so many under apartheid?
+In that instant, South Africa is no longer a "Black country" or a "white country." The Springboks miraculously win the World Cup. On the podium, you hand the trophy to white captain François Pienaar and embrace him warmly. That image becomes one of the most moving symbols of peace in the twentieth century.
 
-* \[Reject sweeping vengeance trials and create the Truth and Reconciliation Commission—offering amnesty in exchange for honest confession\] -> trc_path
-
-* \[Use the 1995 Rugby World Cup hosted by South Africa to unite a fractured nation through one unforgettable sporting miracle\] -> springboks_moment
-
-## unity_pledge
-
-### Act IV: Birth of the Rainbow Nation
-
-On May 10, 1994, your inaugural address gave the world a warm new phrase: “The Rainbow Nation.” Among your honored guests sat the white head warder who had guarded you for twenty years.
-
-Soon after taking office, your Black security detail gasped when you insisted on keeping the former white president's bodyguards—ordering Black and white protectors to stand shoulder to shoulder.
-
-“If I cannot trust those closest to me,” you smiled, “how can I ask this nation to trust itself?”
-
-* \[Establish the Truth and Reconciliation Commission to heal wounds with truth and replace revenge with forgiveness\] -> trc_path
-
-* \[Put on the green jersey of the Springboks—once a hated symbol of white rule—and walk onto the field before sixty thousand white fans\] -> springboks_moment
-
-## trc_path
-
-### Act V: The Ultimate Test of Forgiveness
-
-Chaired by Archbishop Desmond Tutu, the Truth and Reconciliation Commission traveled across South Africa. Mothers who had lost sons looked straight into the eyes of the officers who pulled the trigger; trembling officials confessed crimes buried for decades.
-
-Tears flowed endlessly inside those halls—yet miraculously, fresh blood did not. South Africa escaped becoming another tragedy of endless vengeance.
-
-In 1999, at eighty years old, after completing one single presidential term, you smiled and stepped aside—despite millions begging you to stay.
-
-* \[Retire gracefully to champion children's education and health, becoming a moral beacon for all humanity\] -> ending_history
-
-* \[Imagine staying in power for ten more years—would economic reform have moved faster?\] -> ending_stay
-
-## springboks_moment
-
-### Act V: A Miracle Inside One Stadium
-
-On June 24, 1995, Ellis Park Stadium in Johannesburg packed more than sixty thousand white spectators into its stands. Long despised by Black South Africans as a symbol of apartheid, the Springboks rugby team awaited kickoff—until you walked straight onto the pitch wearing the green #6 jersey.
-
-For one heartbeat, stunned silence swept the stadium. Then sixty thousand voices rose together in a single roar: **“Nelson! Nelson!”**
-
-When South Africa stunned New Zealand in extra time to win the World Cup, Black and white citizens embraced in the streets for the first time. You knew your country was finally going to live.
-
-* \[Step down with grace in 1999, remembered forever as the father of reconciliation\] -> ending_history
-
-* \[After leaving office, found *The Elders* to mediate conflicts and defend human rights around the globe\] -> ending_global
-
-## ending_history
-
-### Ending: Father of the Rainbow Beyond Hatred (Historical Path)
-
-On December 5, 2013, you passed away peacefully in Johannesburg at the age of ninety-five. Dozens of world leaders flew to South Africa to say goodbye, mourning the beloved elder affectionately known as *Madiba*.
-
-You once wrote: “As I walked out the door toward the gate that would lead to my freedom, I knew if I didn't leave my bitterness and hatred behind, I'd still be in prison.”
-
-Twenty-seven years of lonely stone purchased a peaceful future; a lifetime of forgiveness proved to humanity that **even inside the deepest darkness, love and dignity win the final victory.**
+You go on to establish the **Truth and Reconciliation Commission (TRC)**—ending the past not with gallows and trials, but by bringing truth into the light and giving pain a voice. In 1999, you voluntarily step down after a single term, setting a historic standard for peaceful democratic transition across Africa.
 
 #### How He Shaped History
+- **A Peaceful End to Apartheid**: On the edge of civil war, Mandela's extraordinary mercy defused generations of hatred, averting mass bloodshed. He and De Klerk were jointly awarded the Nobel Peace Prize in 1993.
+- **The Truth and Reconciliation Model**: The TRC became a global blueprint for transitional justice, proving that truth and forgiveness can sometimes heal a torn society far better than retribution.
+- **A Benchmark for Democratic Leadership**: By refusing to rule for life and stepping down after one term, Mandela exemplified the highest standard of personal integrity and constitutional respect.
 
-* **Ended apartheid in South Africa**: Led the long struggle of the ANC, negotiated peacefully with President de Klerk, and became South Africa's first Black president in 1994.
+#### Further Reading & References
+- Autobiography: *Long Walk to Freedom* by Nelson Mandela
+- Film Adaptation: *Invictus* (2009), directed by Clint Eastwood
 
-* **Pioneered restorative justice**: The Truth and Reconciliation Commission averted civil war and became a global benchmark for healing divided societies.
+## ending_divide
+### Ending: Delayed Justice and a Divided Stadium (What-If Path)
+<!-- ending: true, badge: Alternate History, historical: false -->
+You decide to follow the emotions of the majority of your supporters. You decline to wear the Springboks jersey and announce that the new government will overhaul all of South Africa's sports and cultural symbols. Black communities celebrate this "long-overdue victory for dignity."
 
-* **Model of democratic restraint**: Awarded the 1993 Nobel Peace Prize, he stepped down voluntarily after a single presidential term.
+Yet inside the stadium in Johannesburg, the white minority feels pushed to the margins. Over the following years, large numbers of white doctors, engineers, and entrepreneurs emigrate abroad, leaving South Africa facing steeper capital flight and economic stagnation than in real history.
 
-#### Further Reading and References
-
-* Classic autobiography: Nelson Mandela, *Long Walk to Freedom*
-
-* Classic film: *Invictus* (2009)
-
-## ending_stay
-
-### Ending: The Giant Who Never Left (What-If Path)
-
-In another uncertain parallel universe, worried about poverty and crime in 1999, you answered public pleas and stayed on for two more terms.
-
-Though your moral stature held the nation steady, relying on a single towering leader left younger political institutions slow to grow, while critics began wondering if democracy was slipping backward. This ending reminds us how wise Mandela truly was to leave after one term.
+You spend your presidency working tirelessly to mend the rift. This alternate path reminds us how astonishing a measure of courage and foresight it takes to balance "historical justice" with "embracing former enemies" after generations of oppression.
 
 #### How He Shaped History
+- In real history, Mandela once said: "If you want to make peace with your enemy, you have to work with your enemy. Then he becomes your partner."
+- It was precisely his decision to wear that once-hated green jersey that won the hearts of white South Africans at the most crucial moment.
 
-* In real history, Mandela intentionally stepped down after a single term to avoid the trap of lifelong strongman politics seen across much of the world.
+## ending_reckoning
+### Ending: Reckoning Under the Hammer (Extended Conviction Path)
+<!-- ending: true, badge: Conviction Path, historical: false -->
+You choose a far harsher road: the new government refuses amnesty to former regime officials. Instead, modeled after the Nuremberg Trials following World War II, special tribunals are established to prosecute every crime committed during apartheid.
 
-* This “what-if path” highlights his remarkable clarity and restraint before supreme power.
-
-## ending_global
-
-### Ending: Elder of Global Peace (A Path of Enduring Conviction)
-
-Even after laying down the presidency, you refused to stop walking. You gathered retired moral leaders from across the globe to found *The Elders*.
-
-You visited tense borders in the Middle East, scarred villages in Africa, and humble classrooms across Asia—bringing opposing sides back to the table with your warm smile and steady voice. Until your final breath, you remained the beacon humanity trusted most inside the dark.
+Countless Black families who lost loved ones finally watch the perpetrators pay the price; justice seems served in its most direct form. At the same time, elements of the old military and police secretly mobilize out of fear of retaliation, forcing South Africa's democratic transition through a long, turbulent period of upheaval.
 
 #### How He Shaped History
-
-* Mandela embodied the finest warmth of the ENFJ spirit: magnetic leadership, profound empathy, and an unshakable gift for finding shared humanity inside broken communities.
-
-* In real history, he truly co-founded *The Elders* in 2007 to advance global peace and human rights.
+- The real Mandela was not devoid of anger—he simply chose to transform twenty-seven years of personal suffering into responsibility for the future.
+- This alternate path highlights just how rare and precious "Truth and Reconciliation" truly was: with forgiveness, Mandela bought South Africa the priceless time it needed for peace.
