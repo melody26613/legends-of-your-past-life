@@ -155,3 +155,12 @@ For detailed instructions, YAML field descriptions, and the full template, pleas
 
 - Inspired by the book: ***The Rose and the Sword*** (《玫瑰與利劍》, [Books.com.tw listing](https://www.books.com.tw/products/0010991847)).
 - This project is positioned as historical popularization and interactive entertainment, not a professional psychological assessment tool. While each character's story is grounded in historical fact, some inner monologues and branching "If Routes" are dramatized creative fiction for interactive storytelling.
+
+
+---
+
+## Test whether all MBTI types are covered
+
+```bash
+python -m tools.check_mbti
+```

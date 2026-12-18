@@ -155,3 +155,11 @@ chmod +x preview.sh
 
 - 本遊戲靈感啟發自書籍：**《玫瑰與利劍》**（[博客來書籍介紹](https://www.books.com.tw/products/0010991847)）。
 - 本專案定位為歷史科普與互動娛樂體驗，非專業心理測評工具；各人物故事雖以史實為骨幹，部分內心獨白與分支「如果線（If Route）」為互動敘事之戲劇化創作。
+
+---
+
+## 測試 MBTI 是否都涵蓋
+
+```bash
+python -m tools.check_mbti
+```
