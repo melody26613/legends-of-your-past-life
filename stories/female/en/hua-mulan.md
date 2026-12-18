@@ -52,13 +52,13 @@ Your comrades watch in envy. Accepting office brings wealth—and lifelong disgu
 ### Act V: Silk Robes and Astonished Comrades
 A swift steed carries you back to your courtyard. Removing battle-worn iron inside your old room, you slip into silk robes and fasten blossoms by your mirror. When old army comrades visit and see a poised woman step out the door, they gasp: "Twelve years side by side, and we never knew Mulan was a maiden!"
 
-- [Laugh together over cups of wine—and return to quiet peace beside your family] -> ending_mulan_ballad
+- [Raise a glass with your comrades, laughing together over this extraordinary journey, and bid the battlefield farewell with a smile] -> ending_mulan_ballad
 
 ## reveal_in_court
 ### Act V: Silence and Applause in the Hall
 When dark hair tumbles over armored shoulders, the court falls dead silent—until generals and comrades bow in deep salute to twelve years of shared courage. Moved by your filial devotion, the Emperor grants you the title *Filial Heroic General* and freedom to choose your future.
 
-- [Carry the honor of proving women can stand as pillars of the realm] -> ending_general_mulan
+- [Gracefully accept this long-overdue honor and move forward toward the next chapter of your life] -> ending_general_mulan
 
 ## ending_mulan_ballad
 ### Ending: Riding Home to Peace (Classical Route)

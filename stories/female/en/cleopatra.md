@@ -81,8 +81,8 @@ A year later, Octavian's legions breach Alexandria. Antony takes his own life, a
 
 Gazing out at the Pharos Lighthouse and the kingdom you defended all your life, a loyal servant brings a covered basket of figs—
 
-- [Refuse humiliation. Don your royal regalia and end three centuries of Ptolemaic rule on your own terms] -> ending_dignity
-- [Entrust your children and scholars to trusted allies, facing the final hour in royal majesty] -> ending_dignity
+- [Don the most majestic pharaoh's robes and refuse to bow before the conquerors] -> ending_dignity
+- [Quietly put your final affairs in order, then face the approaching footsteps outside the door alone] -> ending_dignity
 
 ## land_retreat_if
 ### Act V: Another Balance Across the Sea
@@ -90,7 +90,7 @@ Though pulling back from Greece costs supplies, Egypt's intact navy and royal tr
 
 Leveraging Alexandria's scholars and diplomatic networks, you expand Red Sea trade routes with Nabataea and Parthia, transforming Egypt into the indispensable bridge between Indian Ocean spices and Mediterranean grain. Facing mounting costs, Rome settles into an uneasy stalemate recognizing Egypt's autonomy.
 
-- [Pour your energy into scholarship, medicine, and maritime commerce across Alexandria] -> ending_empire
+- [Temper your ambition and turn your attention toward the long-term future of this port city] -> ending_empire
 
 ## envoy_rome_if
 ### Act V: Eloquence in Seven Tongues
@@ -98,7 +98,7 @@ Before Roman envoys and neutral Mediterranean delegates, you appear not as a vei
 
 Though distrust lingers, fear of bread riots forces Rome into a ten-year truce—buying Egypt precious space to reform and endure.
 
-- [Use the decade of peace to strengthen taxation, trade, and Alexandria's institutions] -> ending_polyglot
+- [Make the most of this hard-won breathing room and begin restoring order both at home and abroad] -> ending_polyglot
 
 ## ending_dignity
 ### Ending: Last Dignity of the Nile (Historical Route)

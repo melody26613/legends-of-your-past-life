@@ -61,15 +61,15 @@ Returning to public view, you navigate contrasting prime ministers—respecting 
 
 At your Golden and Diamond Jubilees, facing rising debate over war and Irish Home Rule, you step onto the Buckingham Palace balcony—
 
-- [Address the nation with steady gratitude, anchoring a rapidly changing century] -> ending_victorian_era
-- [Urge ministers privately to prioritize labor protections and Irish reconciliation] -> ending_reformer_crown
+- [Address the nation during the Diamond Jubilee celebrations, upholding the monarch's duty to remain above politics and maintain a steady, dignified presence] -> ending_victorian_era
+- [Express your concerns to the Cabinet through letters in your later years, hoping to resolve disputes through a gentler, more measured approach] -> ending_reformer_crown
 
 ## long_seclusion
 ### Act IV: Crown and Public Sentiment
 Years of absence stir republican rallies in London—until the Prince of Wales survives typhoid and nationwide prayers reveal how deeply people still crave a unifying symbol.
 
-- [Emerge from Windsor and win back public affection through three decades of steady service] -> ending_victorian_era
-- [Propose modernizing the monarchy into a lean, transparent civic institution] -> ending_modern_monarchy
+- [After deep reflection, step out of Windsor Castle and resume your public duties to the nation] -> ending_victorian_era
+- [Adapt to the changing times and proactively propose reforms to the Royal Family's ceremonial grandeur and expenditures] -> ending_modern_monarchy
 
 ## ending_victorian_era
 ### Ending: Defining a Century (Historical Route)

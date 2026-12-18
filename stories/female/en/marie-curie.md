@@ -64,8 +64,8 @@ Across muddy French and Belgian battlefields, you and Irène—who will later wi
 
 Years later back in Paris, cumulative radiation dims your sight and drains your marrow. In 1934 you pass peacefully in the Alps at sixty-six.
 
-- [Leave behind open discoveries—and lab notebooks still glowing faintly in lead boxes] -> ending_double_nobel
-- [Spend your final years co-authoring strict global radiation safety standards for hospitals] -> ending_safe_science
+- [Devote all your energy to laboratory notes and the pursuit of pure scientific inquiry] -> ending_double_nobel
+- [In your later years, turn to advocacy and outreach, striving to establish a set of safety standards to protect your colleagues and future generations] -> ending_safe_science
 
 ## ending_double_nobel
 ### Ending: Blue Glow Across Two Sciences (Historical Route)

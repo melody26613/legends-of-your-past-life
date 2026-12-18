@@ -63,8 +63,8 @@ Ten years pass. Hector and Achilles lie fallen; even Paris perishes in the fight
 
 Beside prophetess Cassandra, you walk near the monument and hear muffled Greek breathing inside its timber belly.
 
-- [Return quietly to your chamber and light the prearranged signal torch as past and present collide] -> trojan_horse_night
-- [Expose the hidden ambush aloud before the gates, fighting to save the city that sheltered you] -> ending_troy_saved
+- [Bury this unease deep within, and silently retreat into your private quarters] -> trojan_horse_night
+- [Stop the celebrating crowds and tell them about the strange sounds you have heard] -> ending_troy_saved
 
 ## truce_effort
 ### Act IV: Truce Upon the Dusty Plain
@@ -81,7 +81,7 @@ Greek warriors unbar the gates at midnight as fire engulfs Troy. Menelaus bursts
 
 Returning to Sparta years later, you pour soothing wine for Odysseus's son Telemachus and recount the war with quiet poise.
 
-- [Accept your role as history's witness, beyond both praise and blame] -> ending_homer
+- [Raise your glass and calmly face the final chapter of this storm] -> ending_homer
 
 ## ending_homer
 ### Ending: Beyond Epic Verse (Classical Route)

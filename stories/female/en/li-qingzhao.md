@@ -47,15 +47,15 @@ Before the magistrate, you present airtight evidence of Zhang's exam forgery. Zh
 
 Years later in southern exile, lonely amidst autumn rain, acquaintances suggest abandoning the battered *Jinshilu* drafts to write lighthearted verses instead.
 
-- [Refuse to abandon memory—pen the immortal *Afterword to Jinshilu* and present the thirty-volume work to the court] -> ending_literary_giant
-- [Gather talented young women in Hangzhou to pass down poetry, history, and literary courage] -> ending_teacher_poet
+- [Never give up! Gather the surviving manuscripts and preface, and submit your late husband's final wishes to the imperial court.] -> ending_literary_giant
+- [Devote the remaining years of your life to teaching, striving to pass your knowledge and learning on to the next generation of women] -> ending_teacher_poet
 
 ## protect_manuscript
 ### Act IV: Candlelight by West Lake
 Boarding a small riverboat with chests of manuscripts, you settle in a modest room near West Lake. Though treasures burned in the north, words survive as long as one faithful witness keeps writing.
 
-- [Complete the thirty-volume *Jinshilu* and write its luminous *Afterword*] -> ending_literary_giant
-- [Form a circle of patriotic poets and female writers across Jiangnan] -> ending_teacher_poet
+- [Press on with editing and collating the surviving manuscripts, preserving an accurate record of this era] -> ending_literary_giant
+- [Forge friendships with fellow writers and younger generations in Jiangnan, carrying on this literary tradition in a different way] -> ending_teacher_poet
 
 ## ending_literary_giant
 ### Ending: Immortal Voice of Song Verse (Historical Route)

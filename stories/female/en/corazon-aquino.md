@@ -47,15 +47,15 @@ A miracle unfolds under Manila's sun: nuns kneel praying before armored columns,
 
 Within four days Marcos flees to Hawaii without civil war. You take the oath as Asia's first elected female president—only to inherit crippling debt, corruption, and seven coup attempts in three years. Advisors urge keeping Marcos's emergency decree powers.
 
-- [Refuse to become another strongman—free political prisoners and ratify the 1987 Constitution limiting presidential terms] -> ending_people_power
-- [Retain temporary decree powers for two years to crush coups and steady the economy first] -> ending_pragmatic_transition
+- [Voluntarily relinquish your extraordinary powers and rebuild the rules from the ground up] -> ending_people_power
+- [Hold on to the leverage you still possess for now, and focus on stabilizing the turbulent situation] -> ending_pragmatic_transition
 
 ## tense_standoff
 ### Act IV: A Fragile Victory
 After tense nights, soldiers defect en masse and Marcos flees. Inheriting an economy in ruins and relentless coup threats, you choose how to govern.
 
-- [Prioritize press freedom, prisoner release, and constitutional limits] -> ending_people_power
-- [Negotiate temporary stability pacts with old elites to calm military factions] -> ending_pragmatic_transition
+- [Prioritize addressing the demands of the people in the streets and establish clear limits on the exercise of power] -> ending_people_power
+- [First reach an understanding with the existing power brokers in exchange for a brief period of calm] -> ending_pragmatic_transition
 
 ## ending_people_power
 ### Ending: Yellow Ribbons of Asian Democracy (Historical Route)

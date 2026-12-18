@@ -54,14 +54,14 @@ War erupts simultaneously on two fronts. Sleepless under crushing pressure, you 
 
 Within two weeks forces turn the tide into a ceasefire—yet heavy casualties from pre-war miscalculations weigh deeply on your conscience.
 
-- [Resign voluntarily after surviving the confidence vote, taking political responsibility for the nation's grief] -> ending_mother_of_israel
-- [Remain in office to overhaul intelligence and open early back-channel talks with Cairo] -> ending_peace_dialogue
+- [Choose to take political responsibility, relinquish power, and return to a peaceful life] -> ending_mother_of_israel
+- [Choose to remain in office, restore internal order, and seek opportunities for a breakthrough from the outside] -> ending_peace_dialogue
 
 ## preemptive_if
 ### Act V: Isolation After First Strike
 Striking first disrupts enemy staging, yet stalls vital Western resupply amidst diplomatic shock—forcing rapid efforts toward ceasefire dialogue.
 
-- [Use the ceasefire window to rebuild trust and explore land-for-peace frameworks] -> ending_peace_dialogue
+- [During the brief respite of the ceasefire, strive to find a way forward for the nation] -> ending_peace_dialogue
 
 ## ending_mother_of_israel
 ### Ending: Light From the Kitchen Window (Historical Route)

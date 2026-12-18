@@ -59,15 +59,15 @@ Home in London, chronic illness keeps you bedridden—yet your bedroom becomes B
 
 To make lawmakers grasp preventable hospital deaths at a glance, you pioneer the polar area diagram ("Nightingale's Rose"). Parliament is stunned, overhauling military medicine and sanitation nationwide while public donations pour into the Nightingale Fund.
 
-- [Invest the entire fund into founding the world's first secular professional nursing school] -> ending_founder
-- [Expand sanitary engineering and data-driven hospital blueprints to India and overseas ports] -> ending_statistician
+- [Pour these funds into training the next generation, fundamentally transforming the way patients are cared for] -> ending_founder
+- [Take these findings further and seek to reform a much larger system] -> ending_statistician
 
 ## nursing_school
 ### Act V: Dignity of a New Profession
 In 1860 you open the Nightingale Training School at St. Thomas' Hospital, setting clinical standards and ethical rigor that elevate nursing into an honored science.
 
-- [Mentor new nurses while publishing *Notes on Nursing*] -> ending_founder
-- [Campaign for clean municipal water and sunlit neighborhood hospitals across industrial cities] -> ending_public_health
+- [Take a moment to reflect on your experiences and turn your expertise into written works that can endure for generations] -> ending_founder
+- [Shift your focus from the hospital ward to the city as a whole, and consider how to prevent suffering at its source] -> ending_public_health
 
 ## ending_founder
 ### Ending: Compassion Measured in Data (Historical Route)

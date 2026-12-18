@@ -52,13 +52,13 @@ At the height of devotion, doctors deliver grim news: aggressive cancer is sprea
 ### Act V: One Last Ballot
 November 1951. Weak and frail, you insist on casting your ballot from a hospital bed—joining millions of Argentine women voting for the first time. In July 1952, at just thirty-three, you pass away as workers line rain-soaked streets for miles.
 
-- [Enter legend alongside the hopes of millions of *Descamisados*] -> ending_evita
+- [Amid the final applause and prayers, slowly close your eyes] -> ending_evita
 
 ## institutional_evita
 ### Act V: Turning Passion Into Law
 From your sickbed, you bring in legal and public-health experts to safeguard every clinic and school under transparent civic charters beyond partisan swings.
 
-- [Watch the flame of equality outlive any single leader] -> ending_civic_legacy
+- [Devote your remaining strength to the rule of law and institutions, and calmly await the dawn] -> ending_civic_legacy
 
 ## ending_evita
 ### Ending: Song From the Pink Palace Balcony (Historical Route)

@@ -44,7 +44,7 @@ Soon twin storms erupt: Argentina seizes the distant Falkland Islands in 1982, w
 Modest concessions pause strikes briefly, yet deficits persist. Then urgent news arrives: the Falklands have been invaded. The nation watches how its Prime Minister responds.
 
 - [Refuse appeasement and send the fleet south] -> falklands_1982
-- [Pursue UN diplomatic mediation to avoid distant war] -> ending_compromise
+- [Shift the focus to diplomatic mediation through the United Nations and suspend military operations for the time being] -> ending_compromise
 
 ## falklands_1982
 ### Act IV: Victory in the South Atlantic
@@ -52,15 +52,15 @@ Reclaiming the Falklands rallies the nation to three consecutive election wins. 
 
 By 1990, however, pushing the flat-rate "Poll Tax" sparks fury across Britain and splits your own cabinet.
 
-- [Hold fast to your convictions until cabinet support fades, then resign with dignity] -> ending_iron_lady
-- [Heed colleagues at the eleventh hour, scrap the Poll Tax, and negotiate a fresh party compact] -> ending_consensus_90
+- [Fight for your principles until the very end, refusing to bow under pressure] -> ending_iron_lady
+- [In the final moments, heed the advice of your cabinet members and seek room for compromise within the party] -> ending_consensus_90
 
 ## big_bang_reform
 ### Act IV: Rebirth and Fracture
 Privatization and homeownership boom alongside London's financial resurgence, even as industrial towns suffer deep scars. By year eleven, the Poll Tax brings tensions to a boil.
 
-- [Refuse to bend on principle and step aside when challenged] -> ending_iron_lady
-- [Adjust fiscal policy in time and arrange an orderly handover] -> ending_consensus_90
+- [Stand firm in your position, refusing to yield to mounting criticism from within the party] -> ending_iron_lady
+- [Slow down and adjust your approach when necessary, seeking to weather this internal storm] -> ending_consensus_90
 
 ## ending_iron_lady
 ### Ending: The Iron Lady Who Reshaped Economics (Historical Route)

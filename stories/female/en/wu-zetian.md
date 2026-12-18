@@ -67,9 +67,9 @@ After Gaozong's death, rebellion erupts in Yangzhou, accompanied by poet Luo Bin
 
 With rebellion quelled, foreign envoys bow before Luoyang's Bright Hall. Advisors urge you to proclaim a new dynasty in your own name, while loyalists plead to keep the Li-Tang title.
 
-- [Found the Wu Zhou Dynasty and ascend as the sole female emperor in Chinese history] -> ending_stele
-- [Rule as Empress Dowager Regent without changing the dynastic name, safeguarding stability] -> ending_co_regent
-- [Issue the "Twelve Proposals on Governance"—cutting taxes, promoting agriculture, and codifying merit reviews] -> ending_meritocracy
+- [Yield to the ministers' petitions, formally change the country's name, and personally ascend the imperial throne] -> ending_stele
+- [Choose to retain the existing name of the state, continue directing affairs from behind the scenes, and groom a successor] -> ending_co_regent
+- [Shift your focus back to people's livelihoods, taxation, and official evaluations, ensuring that the new system takes root at the local level] -> ending_meritocracy
 
 ## iron_rule
 ### Act V: Choice Under an Iron Order
@@ -77,8 +77,8 @@ The bronze boxes and ruthless investigators shatter aristocratic plots, yet cast
 
 When upright minister Di Renjie is falsely accused of treason, letting harsh inquisitors force a confession would deter future rebels—yet destroy the loyalty of honest officials who hold the realm together.
 
-- [Examine the case personally, dismiss abusive inquisitors, and elevate Di Renjie to lead state policy] -> ending_meritocracy
-- [Maintain strict law while gradually handing governance back to merit-tested civil officials] -> ending_stele
+- [Personally review the cases and uncover wrongful convictions, then decisively order a crackdown on abusive officials and elevate Di Renjie to a position of trust] -> ending_meritocracy
+- [While upholding the authority of the law, gradually shift the center of governance toward the civil bureaucracy] -> ending_stele
 
 ## ending_stele
 ### Ending: The Wordless Stele (Historical Route)

@@ -68,14 +68,14 @@ Twenty-one months of Emergency rule tarnish democratic norms with jailed rivals 
 
 Soon militant separatism erupts in Punjab. After the tragic Golden Temple operation in 1984, intelligence urges removing Sikh guards from your personal detail.
 
-- ["How can India stay united if I distrust my own guards?" Refuse to remove them and step into the morning garden] -> ending_iron_lady_india
-- [Heed security warnings, reorganize protection, and launch urgent reconciliation talks] -> ending_reconciliation
+- ["If even I cannot trust my own people and guards, how can India ever unite?" Refuse to replace the guards] -> ending_iron_lady_india
+- [Accept the security services' recommendations to revise security arrangements and send a signal of willingness to engage in dialogue] -> ending_reconciliation
 
 ## democratic_step_back
 ### Act V: Returning Through the Ballot
 Stepping back gracefully frees you from authoritarian baggage. Returning years later via clean elections, you focus on rural technology and patient dialogue.
 
-- [Dedicate your final term to science education and communal healing] -> ending_reconciliation
+- [Shift your focus to agricultural technology and local affairs, embracing a new chapter in your political career] -> ending_reconciliation
 
 ## ending_iron_lady_india
 ### Ending: Steadfast Shadow Over India (Historical Route)

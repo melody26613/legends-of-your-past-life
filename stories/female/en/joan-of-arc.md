@@ -103,7 +103,7 @@ In July, you escort Charles VII north through enemy territory to Reims Cathedral
 At the summit of your renown, your father visits from Domrémy hoping you will come home—even as urgent dispatches arrive from northern towns under siege.
 
 - ["While one inch of France still suffers, I cannot lay down this banner." Ride north to relieve Compiègne] -> ending_martyr
-- [Honor the court's truce after the coronation and return with your father to quiet hills in Domrémy] -> ending_peace
+- [Follow the court's peace negotiations, and once your mission is complete, choose to return home with your father] -> ending_peace
 - [Remain outside court intrigues to train citizen militias along the Loire and safeguard the victory] -> ending_legacy
 
 ## dawn_strategy

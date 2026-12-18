@@ -59,8 +59,8 @@ Tents save dozens of malnourished children, growing into *Shishu Bhavan*. Yet fu
 
 In 1979, wearing your worn white-and-blue sari, you receive the Nobel Peace Prize in Oslo as organizers prepare a grand banquet.
 
-- [Ask to cancel the expensive Nobel banquet so the funds feed thousands of hungry people in Calcutta] -> ending_noble_light
-- [Use the global spotlight to urge standardized international funding for clinics and poverty care] -> ending_system_care
+- [Politely decline the grand celebratory banquet, hoping to direct these resources toward those in the most urgent need] -> ending_noble_light
+- [Stand on the world stage and publicly call for long-term international aid and global health cooperation] -> ending_system_care
 
 ## ending_noble_light
 ### Ending: Quiet Light of the Blue-Striped Sari (Historical Route)

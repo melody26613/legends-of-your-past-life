@@ -65,14 +65,14 @@ Eight pitch-soaked fireships drift into Calais harbor, forcing panicked Spanish 
 
 England rises as a premier naval power. In your twilight years, facing an aging court and no direct heir, you plan the final transition.
 
-- [Remain unwed to the end and arrange a peaceful succession for James VI of Scotland] -> ending_golden_age
-- [Codify stronger fiscal checks between Crown and Parliament for future stability] -> ending_constitution
+- [Maintain your customary restraint, leaving the matter of succession to be calmly settled at the very last moment] -> ending_golden_age
+- [At the height of your prestige, attempt to establish new boundaries between royal authority and Parliament] -> ending_constitution
 
 ## conservative_defense
 ### Act IV: Long Coastal Stalemate
 Preserving the fleet avoids a sea gamble, yet allows Spanish landings along the southern coast. Years of exhausting stalemate follow—England survives, though its maritime expansion slows.
 
-- [Recover ports patiently through trade treaties and balanced European diplomacy] -> ending_balance
+- [Remain patient amid the stalemate, and seek a way forward through negotiation and domestic reforms] -> ending_balance
 
 ## ending_golden_age
 ### Ending: Sovereign of the Golden Age (Historical Route)

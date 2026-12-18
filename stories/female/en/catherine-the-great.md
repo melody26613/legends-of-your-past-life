@@ -68,15 +68,15 @@ Over five hundred delegates—nobles, townsfolk, Cossacks, and free peasants—g
 ### Act V: Brilliance and Contradiction
 Under your reign, girls' academies, provincial schools, printing presses, and the Hermitage Museum transform Russian culture while Black Sea ports turn the empire into a European titan. Yet late-life shocks—the Pugachev rebellion and French Revolution—strain your Enlightenment ideals.
 
-- [Consolidate empire order and cultural institutions, leaving an enduring Golden Age] -> ending_golden_russia
-- [Carve out autonomous municipal charters in frontier provinces to nurture civic freedom] -> ending_enlightened_charter
+- [Strike a balance between ideals and reality, prioritizing the stability of the empire's foundations] -> ending_golden_russia
+- [Unwilling to compromise, seek to loosen the grip of the old system within the limited room for change] -> ending_enlightened_charter
 
 ## radical_reform
 ### Act V: Against the Noble Wall
 Immediate abolition sparks fierce resistance from landowning elites and Guards factions.
 
-- [Pivot tactically toward expanding municipal citizen rights, schools, and healthcare] -> ending_enlightened_charter
-- [Force sweeping decrees forward by sheer royal authority] -> ending_philosopher_queen
+- [Slow down and seek a breakthrough through less resistant avenues] -> ending_enlightened_charter
+- [Refuse to back down and use every ounce of authority to force the reforms through] -> ending_philosopher_queen
 
 ## ending_golden_russia
 ### Ending: Golden Age of the North (Historical Route)

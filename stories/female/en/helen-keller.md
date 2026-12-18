@@ -99,9 +99,9 @@ In June 1904, wearing your graduation gown, you walked onto the stage to receive
 
 After graduation, your autobiography, *The Story of My Life*, became a bestseller. Countless people wrote to thank you for giving them hope. Yet at this peaceful crossroads, surrounded by praise and admiration, you began to contemplate a deeper question: **"Now that I have found my way out of the darkness, what should I do with these hands of mine?"**
 
-- [Step beyond the sheltered world and devote yourself to education for the blind and social justice, even if it brings criticism and controversy] -> ending_history
-- [Choose a quiet life among words and nature, continuing to write about your poetic inner world as an author] -> ending_writer
-- [Focus on establishing an international sensory education network, sharing Miss Sullivan's teaching methods with the world] -> ending_educator
+- [Leave the ivory tower, step into the crowd, and face the storms of reality head-on] -> ending_history
+- [Retreat to a quiet study, and communicate with the world through words] -> ending_writer
+- [Transform the light given by Teacher Sullivan into a method that can be passed down to future generations] -> ending_educator
 
 ## social_awakening
 ### Act V: From "Miracle" to "Activist"
@@ -111,8 +111,8 @@ You began speaking on stages across the United States. Instead of talking only a
 
 > "We do not need pity. We need equal opportunities and respect."
 
-- [Defy rumors and oppression, traveling across five continents throughout your life to speak up for people with disabilities and the marginalized] -> ending_history
-- [Shift your focus toward reforming international education systems for the deaf-blind, changing the futures of more children through institutional reform] -> ending_educator
+- [Despite criticism from the outside world, continue to speak out on the front lines] -> ending_history
+- [Channel this strength into the deeper development of institutions and education] -> ending_educator
 
 ## ending_history
 ### Ending: The Silent Beacon Illuminating Five Continents (Historical Path)

@@ -78,15 +78,15 @@ quote: 權力若沒有遠見與知識支撐，便只是一頂沉重的帽子。
 
 但晚年面對法國大革命爆發與國內普加喬夫農民起義的衝擊，你的啟蒙理想與專制現實產生了劇烈碰撞。
 
-- [在務實與啟蒙之間選擇先鞏固帝國秩序與文化建設，留下雄偉卻充滿矛盾的黃金時代] -> ending_golden_russia
-- [不顧保守貴族反彈，在晚年把部分省份改為地方自治試點，為未來埋下種子] -> ending_enlightened_charter
+- [在理想與現實間權衡，優先穩住帝國的根基] -> ending_golden_russia
+- [不願就此妥協，在有限的空間裡試著鬆動舊體制] -> ending_enlightened_charter
 
 ## radical_reform
 ### 第五幕：理想與貴族高牆的碰撞
 你試圖一口氣推動廢除農奴制與限制貴族特權的法令，卻立刻遭到倚賴農奴勞力的大地主與近衛軍高層聯手抵制。宮廷再次傳出密謀暗流。
 
-- [善用你最擅長的辯才與漸進妥協，改從「改善農奴醫療教育與保護城鎮市民權利」著手突破] -> ending_enlightened_charter
-- [憑藉鐵腕壓制反對派，強制推行改革卻也讓朝政充滿緊繃風險] -> ending_philosopher_queen
+- [放慢腳步，改從阻力較小的角落尋求突破] -> ending_enlightened_charter
+- [拒絕退讓，動用一切權威強行推進] -> ending_philosopher_queen
 
 ## ending_golden_russia
 ### 結局：北方女皇的黃金時代（史實線）
