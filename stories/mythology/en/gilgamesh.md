@@ -123,8 +123,8 @@ As you prepare to return home defeated, Utnapishtim's wife takes pity on you and
 
 On the journey back, you set the plant beside a cool pool while you bathe. Drawn by its scent, a sharp-eyed snake slithers up, snatches the plant, sheds its old skin, and vanishes into the reeds.
 
-- [Sit beside the pool and weep, then gather yourself and return to Uruk with what you have learned] -> ending_history
-- [Frantically tear through the reeds and pool, refusing to go home empty-handed] -> ending_obsessed
+- [Let your hands fall to your sides and remain silent for a long while, before finally turning to look back in the direction you came from] -> ending_history
+- [Crouch down and stare intently at the shimmering water, your fists still clenched tight] -> ending_obsessed
 
 ## mourn_king
 ### Act V: Looking Out From the Walls
@@ -134,8 +134,8 @@ In the past, you treated this city merely as a stage for your dominance. Now, fo
 
 A priest asks softly: "Great King, if the gods have not granted us eternal life, what then is the meaning of our existence?" You stand in silence for a long time, staring toward the sunlit temple roof.
 
-- [Realize that mortal value lies in creating and protecting, dedicating the rest of your life to governing and building Uruk] -> ending_history
-- [Refuse to bow to fate and decide to set out for the land of the immortals anyway] -> ending_wise_if
+- [Turn your gaze back to the land beneath the city walls, choosing to remain where your actions can make a tangible difference] -> ending_history
+- [Turn toward the horizon beyond the city walls, still determined to seek an answer that transcends life and death with your own eyes] -> ending_wise_if
 
 ## ending_history
 ### Ending: Immortality Carved in Stone (Historical Epic Line)

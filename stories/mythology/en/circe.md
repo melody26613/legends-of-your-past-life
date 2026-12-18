@@ -101,8 +101,8 @@ On the night before his departure, you walk with Odysseus down to the shore and 
 
 As dawn breaks, Odysseus's black ship raises its white sails. Standing on the cliffside, you feel the breeze brush through your hair—no resentment in your heart, only a quiet blessing.
 
-- [Return to your loom and continue studying magic and herbs on Aeaea (Canonical Myth)] -> ending_myth
-- [Occasionally leave the island to aid other lost sailors or exiled souls (Extended Belief)] -> ending_guardian
+- [Turn back to the loom, and keep this quiet solitude for yourself] -> ending_myth
+- [Lift your gaze toward the mist surrounding the island, and feel your centuries-old habit of solitude quietly begin to waver] -> ending_guardian
 
 ## ask_to_stay
 ### Act V: A Choice Between Eternity and the Moment
@@ -112,8 +112,8 @@ Odysseus stays silent for a long while. He gently takes your hand, his eyes full
 
 In that instant, you completely understand the stubborn devotion of mortals.
 
-- [Respect his choice and prepare all the sailing supplies and prophecies he needs to stay safe] -> ending_myth
-- ["Very well, then. I shall sail with you for a stretch, and see just how captivating this ocean of yours truly is."] -> ending_voyage
+- [Suppressing the sorrow in your heart, turn away and prepare the supplies and guidance he needs for his voyage] -> ending_myth
+- [Stand silently by the shore for a long while, feeling for the first time an irresistible curiosity about the world beyond the island] -> ending_voyage
 
 ## ending_myth
 ### Ending: Watcher of Aeaea (Canonical Myth)

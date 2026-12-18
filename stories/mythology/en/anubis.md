@@ -113,8 +113,8 @@ Thoth offers a faint smile and inscribes the mark of **"True of Voice"** upon th
 
 After this judgment, countless more souls still wait in line at the entrance to the underworld. Thousands of years pass; the kingdoms of the pharaohs rise and fall, yet your scales remain standing in the Hall of Truth.
 
-- [Continue standing guard beside the scales, ready to welcome the next wandering soul] -> ending_history
-- [After countless judgments, decide to occasionally walk among mortals to see how they define good and evil] -> ending_if
+- [Turn your gaze away and readjust your feathers, quietly waiting for the next footsteps beyond the door] -> ending_history
+- [Gaze into the dark passage leading to the mortal world, feeling for the first time a curiosity about the world beyond the scales] -> ending_if
 
 ## compassionate_wait
 ### Act V: A Glimmer Within the Law

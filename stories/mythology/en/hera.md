@@ -109,8 +109,8 @@ He drops to one knee before your peacock throne, his voice calm and respectful: 
 
 Standing at the end of a feud spanning ages, how will you write the final chapter of this myth?
 
-- [Accept his fealty and give your daughter Hebe (goddess of youth) to him in marriage, sealing the reconciliation with regal grace] -> ending_myth
-- [Maintain absolute distance and majesty, ensuring the gods always remember the Queen’s untouchable authority] -> ending_sovereign
+- [Raise your gaze to meet the eyes of your former rival, and decide to let go of this long-standing feud] -> ending_myth
+- [Remain seated upon the Peacock Throne, unwilling to let the past be so easily forgotten] -> ending_sovereign
 
 ## trojan_war_restraint
 ### Act V: A New Age of Covenant
@@ -122,8 +122,8 @@ Your clarity and foresight stun the entire mountain. For the first time, Zeus do
 
 Facing the new order you have forged, where will you lead Olympus next?
 
-- [Follow the mythic path—reconcile with the battle-tested Heracles and show the breadth of a Queen’s vision] -> ending_myth
-- [Step forward as Olympus’s Chief Lawgiver and establish a formal divine council under your leadership] -> ending_reform
+- [Return to the temple and confront the grievances of the past, considering whether to give this relationship a new path forward] -> ending_myth
+- [While the gods remain unsettled, seize the opportunity to push for more sweeping change] -> ending_reform
 
 ## ending_myth
 ### Ending: Fulfillment of Order and Glory (Main Myth Path)

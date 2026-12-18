@@ -101,8 +101,8 @@ From then on, your care stretches far beyond Meizhou. You heal the sick, teach n
 
 On the ninth day of the ninth lunar month—the Double Ninth Festival—in 987 CE, at just twenty-eight years old, you wash your hands, put on a clean crimson robe, and climb alone to the peak of Mount Meizhou. Faint celestial music drifts through the mist. Looking back at the ocean and the peaceful smoke rising from your village, one final thought fills your heart—
 
-- ["As long as a single ship drifts lost in the storm, I will remain a guiding light watching over these waters."] -> ending_deified
-- ["If I could linger a little longer, I would pass down every piece of medicine and seamanship to the young people of this village."] -> ending_teacher
+- [Gaze at the distant, churning clouds and sea, gently embracing the ethereal music of the immortals] -> ending_deified
+- [Turn back to look at the fishing lights flickering to life across the village, unable to let go of the young faces still lingering in your heart] -> ending_teacher
 
 ## save_family_team
 ### Act V: A Miracle of Many Hands
@@ -112,8 +112,8 @@ Villagers begin calling you a living bodhisattva of the sea, yet you stay humble
 
 Years later, on the Double Ninth Festival at age twenty-eight, you stand atop Mount Meizhou overlooking the thriving, peaceful harbor. A gentle pull from heaven and earth whispers that a wider calling awaits you.
 
-- [Answer the call of the heavens, ascending through the clouds as the eternal guardian of the seas] -> ending_deified
-- [Politely decline ascension, choosing to grow old peacefully among your neighbors as a mortal healer and navigator] -> ending_mortal
+- [Close your eyes with a peaceful smile, and take a step forward, carried by that gentle, comforting force] -> ending_deified
+- [Turn back to gaze at the familiar houses and lights along the pier, then gently shake your head] -> ending_mortal
 
 ## ending_deified
 ### Ending: Heavenly Empress Riding the Waves (Main Legend)

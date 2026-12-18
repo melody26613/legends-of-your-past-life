@@ -90,8 +90,8 @@ Your blood runs cold. You saved Asgard time and time again, gifted them their gr
 
 > If you’ve already decided we’re nothing but "monsters doomed to bring ruin"... then I’ll give you exactly what you expect.
 
-- [Head to the celebration for Baldr, armed with a harmless sprig of mistletoe for the cruelest joke of all] -> ending_ragnarok
-- [Swallow your rage and stay with your children in the underworld, never stepping foot in Asgard again] -> ending_exile
+- [Let the coldness fade from your expression, then turn and return to Asgard with an enigmatic smile] -> ending_ragnarok
+- [Suppress the anger surging in your chest and turn your gaze back to the bleak yet tranquil wasteland around you] -> ending_exile
 
 ## baldr_feast
 ### Act IV: The Endless Feast and the Mistletoe Dart
@@ -101,7 +101,7 @@ Standing on the edge of the crowd, you watch this smug, picture-perfect spectacl
 
 You twirl a slender dart carved from mistletoe between your fingers and glance over at Höðr, the blind god left standing alone in the shadows. One quiet nudge, and this dull party becomes a drama the Nine Realms will never forget.
 
-- [Hand the mistletoe dart to Höðr and topple the first domino of Ragnarök] -> ending_ragnarok
+- [With a smile, quietly place the slender arrow into the palm of the blind Höðr.] -> ending_ragnarok
 - [Crush the mistletoe in your palm, laugh to yourself, and walk away] -> ending_trickster
 
 ## ending_ragnarok

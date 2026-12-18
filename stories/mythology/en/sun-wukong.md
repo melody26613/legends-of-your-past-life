@@ -91,7 +91,7 @@ The Buddha nodded softly, yet offered a reminder: "Freedom without boundaries ev
 When the pilgrim Tang Sanzang finally arrived five centuries later, you did not boast or roar. For the first time, you asked yourself: *When I walk out of here, who do I want to become?*
 
 - [Have him peel off the seal and devote yourself wholeheartedly to the journey West] -> west_journey
-- [Politely decline the pilgrimage after gaining freedom, and venture into unknown realms beyond the Western Heaven] -> ending_wanderer
+- [Brush the rubble from your body and look up at the sky, suddenly seized by an even wilder idea] -> ending_wanderer
 
 ## west_journey
 ### Act V: The Golden Fillet and True Strength
@@ -101,8 +101,8 @@ You nearly stormed off for good, frustrated by a mortal master who seemed far to
 
 At last, after surviving eighty-one tribulations, you stood beneath the golden glow of Spirit Mountain. Without you even noticing, the golden fillet on your head had vanished—you no longer needed an external spell to keep yourself in check.
 
-- [Accept the title and become the "Victorious Fighting Buddha," guardian of the realm] -> ending_history
-- [Decline the seat in Heaven and return to Mount Huaguo with your staff and friends to live freely] -> ending_free
+- [Press your palms together and bow your head in acceptance, quietly stepping before the lotus throne glowing with golden light] -> ending_history
+- [Scratch the back of your head with a sheepish grin, letting your eyes wander toward the sea of clouds beyond Vulture Peak] -> ending_free
 
 ## trick_escape
 ### Act V: A Glance Back After Freedom
@@ -112,8 +112,8 @@ You sighed, muttering, "Fine, fine! Old Sun hates owing anyone a favor!" You gri
 
 From that day forward, you were no longer just a mischievous monkey king—you learned to temper your wild edge and shoulder responsibility for the people walking behind you.
 
-- [See all eighty-one tribulations through to the end and embrace your destiny] -> ending_history
-- [Bid farewell to the Buddhist order after completing the journey and return to Mount Huaguo forever] -> ending_free
+- [Steady your mind and straighten your back, determined to see the rest of this long journey through, one step at a time] -> ending_history
+- [Rest the golden cudgel on your shoulder and glance back at the incense burning in the Buddhist temples, knowing deep down that your path lies elsewhere] -> ending_free
 
 ## ending_history
 ### Ending: The Victorious Fighting Buddha (Classic Canon)

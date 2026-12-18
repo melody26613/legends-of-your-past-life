@@ -114,7 +114,7 @@ Hermes stood at the edge of the cliff and urged you: "Simply bow your head, apol
 Fierce winds whipped through your hair as you looked down upon the distant earth, lit by countless human hearths.
 
 - ["Go tell Zeus I will say nothing. The agony of freedom is better than humble servitude."] -> ending_myth
-- [After long contemplation, decide to trade the prophecy for your freedom so you can keep guiding humanity] -> ending_deal
+- [Pause for a moment, then decide to bring the prophecy you have never revealed to the negotiating table] -> ending_deal
 
 ## evade_zeus
 ### Act V: A Game of Prophecy and Power
@@ -122,9 +122,9 @@ You refused to be passively bound. Instead, you leveraged your gift of "foresigh
 
 Upon the cliffs of Mount Caucasus, dark clouds gathered and lightning cracked around you. Zeus was both furious and terrified, for he knew all too well that he had seized his own throne from his father.
 
-- [Refuse to surrender the secret and willingly endure torture to defend humanity and the independence of knowledge] -> ending_myth
-- [Calmly state your terms: release you and recognize humanity's right to fire, and only then will you name the goddess] -> ending_deal
-- [Offer only a vague riddle, leaving Zeus trapped in endless paranoia while you vanish into the mortal world] -> ending_wanderer
+- [Coldly close your eyes, refusing to reveal a single word to this suspicious king of the gods] -> ending_myth
+- [Fix your gaze on his wavering eyes and ask what he is willing to offer in exchange for the truth] -> ending_deal
+- [Leave behind a cryptic fragment of prophecy with a faint smile, then turn and disappear into the churning thunderclouds] -> ending_wanderer
 
 ## ending_myth
 ### Ending: The Eternal Flame on the Cliff (Canonical Myth)

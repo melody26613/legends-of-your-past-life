@@ -105,8 +105,8 @@ As you leap down from the chariot, straining with both hands to lift the heavy w
 Standing unarmed and covered in mud beside your chariot, Arjuna raises his divine bow from across the field.
 
 - [Look straight at Arjuna and his charioteer, Krishna, shouting: "By the laws of warriors, you must not attack an unarmed enemy fixing his chariot!"] -> ending_history
-- [Abandon all excuses and curses, calmly opening your arms to welcome the final sunset of your life] -> ending_history
-- [What if, in that moment when Kunti revealed the truth, you had chosen a different path...? (Unlock If-Route)] -> ending_if
+- [Abandon all attempts at justification and let go of your anger, simply straightening your back as you face the fading light on the horizon] -> ending_history
+- [In a fleeting moment of reflection, recall the tears of your birth mother on the banks of the Ganges—what if I had responded differently back then...?] -> ending_if
 
 ## ending_history
 ### Ending: Where the Sun Sets (Historical Mainline)

@@ -93,9 +93,9 @@ One single refined five-colored stone remains unused in your palm (in a legend t
 
 Far below, humans cry out to you as "Holy Mother," longing for you to stay beside them forever. Meanwhile, your consciousness begins to resonate with the mountains, rivers, and trees. In this final moment, you decide—
 
-- [Dissolve your form into an eternal blessing for the earth and its creatures, resting forever within the landscapes of Huaxia] -> ending_history
-- [Leave the final five-colored stone with humanity as a spark of hope, retreating into the clouds to watch silently] -> ending_if
-- [Establish the earliest matriarchal tribes and temples, passing your wisdom to the next generation of leaders] -> ending_legacy
+- [Close your eyes and let your fading, translucent form sink into the earth beneath you, carried by the wind and rain] -> ending_history
+- [Clutch the last five-colored stone, still faintly warm in your palm, reluctant to depart completely just yet] -> ending_if
+- [Suppress the urge to merge with heaven and earth, and turn your gaze toward the bewildered people still standing in the mud] -> ending_legacy
 
 ## final_guard
 ### Act V: Reed Ash and the Rekindled Campfire
@@ -105,8 +105,8 @@ The sky is mended, the floods have retreated, and the fierce beasts have fled de
 
 Gazing upon this young race that can finally stand on its own, you ponder your next step.
 
-- [Withdraw after your work is done, merging your divine essence into the cycle of the four seasons to guard this land forever] -> ending_history
-- [Retain your immortal form and occasionally walk the earth as a humble old woman, quietly guiding lost travelers] -> ending_if
+- [Gaze at the rekindled campfire, feeling that perhaps you have finally fulfilled your purpose] -> ending_history
+- [Look down at your scarred hands, deciding not to rush away from the warmth and bustle of mortal life just yet] -> ending_if
 
 ## ending_history
 ### Ending: Tenderness Merged into Mountains and Rivers (Main Myth Line)

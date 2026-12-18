@@ -105,8 +105,8 @@ With that, the gods hold up a radiant bronze mirror—the **Yata no Kagami**. In
 
 As you pause in awe, the mighty god **Ame-no-Tajikarao** grasps your hand, pulls you gently out of the cave, and stretches a sacred **shimenawa** rope across the entrance. Sunlight floods heaven and earth once more, and all things return to life.
 
-- [Smile and accept the gods' plea, resuming your duty as the guardian of light and order] -> ending_myth
-- [Return to your throne, but speak honestly about needing rest and share the duties more evenly] -> ending_balance
+- [Bask in the warmth you have missed for so long, gently nod, and follow everyone's wishes as you return to Takamagahara] -> ending_myth
+- [Stand at the cave entrance and take a deep breath, deciding to finally speak the words you have kept hidden in your heart] -> ending_balance
 
 ## listen_first
 ### Act V: A Sun Beyond Perfection
@@ -116,8 +116,8 @@ You realize you don't always have to be a flawless guardian with no feelings of 
 
 The laughter outside softens into a warm, welcoming call. You know it is time to step back into the open.
 
-- [Open the stone door yourself and bring your gentle sunlight back to heaven and earth] -> ending_myth
-- [Step outside, but decide to delegate part of the daily duties so you can be a more human, balanced sun] -> ending_balance
+- [Place your hand against the cold stone door and answer the call from outside without hesitation] -> ending_myth
+- [Before gently pushing open the stone door, pause to consider how you should face the expectations waiting beyond it this time] -> ending_balance
 
 ## ending_myth
 ### Ending: The Returning Sun (Mythological Mainline)

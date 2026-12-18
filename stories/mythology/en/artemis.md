@@ -123,8 +123,8 @@ In all your long, precise existence as a goddess, this is your first irreversibl
 
 The sea breeze remains bitterly cold. You do not wail aloud; instead, you kneel quietly in the sand and neatly gather Orion's bow and belt.
 
-- [Lift Orion's spirit into the night sky as the constellation Orion, remaining forever solitary] -> ending_constellation
-- [Sever all ties with the gods of Olympus and vanish into the far northern wilds forever] -> ending_wilderness
+- [Look up at the vast, dark night sky, quietly deciding how to preserve the memory of his presence] -> ending_constellation
+- [Without looking back, put away your silver bow and walk toward a distant land where the lights of Olympus will never be seen again] -> ending_wilderness
 
 ## solitary_moon
 ### Act V: Beneath the High, Cold Moon
@@ -134,8 +134,8 @@ You bid Orion farewell and politely decline Apollo's offer to walk beside you. T
 
 Here, there are no elders to please, no attachments to cloud your aim—only the crisp twang of the bowstring and the unchanging order of the forest.
 
-- [Continue patrolling the mortal world as the eternal guardian of the moon and wilderness] -> ending_constellation
-- [Set aside divine pride and become a nameless shadow quietly watching over lone travelers and vulnerable life] -> ending_protector
+- [Draw your bowstring and venture deeper into the moonlit shadows, preserving the absolute distance that is yours alone] -> ending_constellation
+- [Move quietly into the shadows of the forest, turning your gaze toward those who wander alone in the wilderness] -> ending_protector
 
 ## ending_constellation
 ### Ending: The Silver Bow in the Night Sky (Mythological Mainline)

@@ -108,9 +108,9 @@ Years pass. The fragile infant of the marshes matures under your guidance into t
 
 Standing before the tribunal of the gods, looking at your scarred son and the still-powerful Set, you make your final choice—
 
-- [Stand firmly behind Horus, guiding him with magic and law until the gods crown him rightful pharaoh] -> ending_history
-- [Propose a truce to Set: Horus rules the fertile Nile, while Set guards the harsh desert borders] -> ending_harmony
-- [Carry the magic of healing beyond Egypt, sharing love, medicine, and rebirth with the peoples of the Mediterranean] -> ending_mediterranean
+- [Raise the wand symbolizing law and truth, and take the stand to deliver your final defense on behalf of your son] -> ending_history
+- [Look past the battle-scarred Horus, calmly turn toward Set across the courtroom, and begin to speak] -> ending_harmony
+- [Gather your herbs and the healing magic accumulated in your heart, then turn your gaze toward the distant lands beyond the Nile Delta] -> ending_mediterranean
 
 ## protect_horus
 ### Act V: The Gentleness and Strength of a Guardian
@@ -120,8 +120,8 @@ Under your shield, Horus grows into a warrior possessing both his father's mercy
 
 You step into the solemn hall of judgment, and every god falls silent—
 
-- [Invoke Osiris's legacy and cosmic justice (Ma'at), persuading the gods to unanimously crown Horus] -> ending_history
-- [Set aside personal vengeance and ask the gods to grant Set an honorable post in exchange for lasting peace] -> ending_harmony
+- [Raise your head and spread your wings, gently recounting to the silent gods the order and truth left behind by Osiris] -> ending_history
+- [Take a deep breath and turn to look one last time at Set, who stands just as isolated, before the verdict is delivered] -> ending_harmony
 
 ## ending_history
 ### Ending: Eternal Guardian of the Twin Wings (Mythological Mainline)

@@ -73,7 +73,7 @@ You invite the nine Muses to serve as judges. Marsyas's flute burns like wildfir
 
 Looking down at the defeated challenger trembling with pride turned to fear, you recall the maxim carved upon your own temple—"Nothing in excess."
 
-- [Enforce the harsh mythic law to punish hubris, upholding the absolute order of gods and art] -> final_crossroad
+- [Impose an uncompromising punishment to uphold the absolute order of the gods and the arts] -> final_crossroad
 - [Spare Marsyas, asking only that he use his flute to comfort weary travelers rather than defy the gods] -> mercy_crossroad
 
 ## daphne_pursuit
@@ -97,8 +97,8 @@ Yet in the long river of myth, your prophecies are often cryptic—you do not ma
 
 Now, facing a young pilgrim standing before your temple doors, lost about the future of their city, how do you choose to answer the world?
 
-- [Maintain sacred mythic distance and deliver a veiled prophecy, letting mortals grasp their fate themselves] -> ending_myth
-- [Set aside divine aloofness, sit beside the pilgrim, and share music and healing as knowledge mortals can hold] -> ending_enlightenment
+- [Watch him from above, leaving him with only a few thought-provoking words to ponder on his own] -> ending_myth
+- [Descend the stone steps and sit beside him, trying a more direct approach to address his uncertainty] -> ending_enlightenment
 
 ## mercy_crossroad
 ### Act V: Gentle Radiance and a New Choice
@@ -108,8 +108,8 @@ The young poet who once sought your counsel returns to Delphi holding a sprig of
 
 You smile and pluck your lyre, letting warm golden light spill across the entire valley.
 
-- [Weave this lesson into your oracles, reminding posterity that "knowing one's own limits" is where wisdom begins] -> ending_myth
-- [Leave the high temple above the clouds, disguise yourself as a mortal minstrel, and walk among humanity to bring light and healing] -> ending_humanity
+- [Let this newfound understanding flow into the serene notes of your lyre, choosing to remain in Delphi and continue guiding those who seek your wisdom] -> ending_myth
+- [Take up your seven-stringed lyre and gaze back toward the mortal world beyond the clouds, wondering whether it is time to descend in a different guise and experience it firsthand] -> ending_humanity
 
 ## ending_myth
 ### Ending: The Eternal Oracle of Delphi (Mythic Mainline)

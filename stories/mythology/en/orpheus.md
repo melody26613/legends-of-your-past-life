@@ -102,7 +102,7 @@ A shade has no weight, no breath, and no footsteps. As you near the cavern's mou
 With one foot already touching the sunlit earth of the mortal world, just a single step from total victory, your overwhelming fear and devotion shatter your restraint—
 
 - ["I must know she is here!" You cannot stop yourself from turning back into the dark] -> ending_tragedy
-- [Bite your lip until it bleeds, forcing yourself forward until sunlight wraps around you completely] -> ending_reunion
+- [Bite down hard on your lip, forcing yourself through the suffocating silence as you take that final step forward] -> ending_reunion
 
 ## the_ascent_calm
 ### Act V: The Long Trial of Silence
@@ -112,8 +112,8 @@ You reach the edge of the cave. Warm sunlight bathes your face, carrying the sce
 
 One small step forward, and it will all be over. Yet that single second of stillness stretches like an eternity.
 
-- [Unable to bear the terror of the unknown, you reach out and spin around] -> ending_tragedy
-- [Choose absolute trust in your love and vow; close your eyes and stride into the sun] -> ending_reunion
+- [Your pounding heartbeat drowns out every warning as you suddenly turn toward the boundless silence behind you] -> ending_tragedy
+- [Tighten your trembling grip on the seven-stringed lyre, close your eyes, and take another step forward] -> ending_reunion
 
 ## ending_tragedy
 ### Ending: A Fading "Farewell" (Mythological Canon)

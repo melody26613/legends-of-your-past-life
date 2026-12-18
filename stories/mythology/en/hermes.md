@@ -84,9 +84,9 @@ Sharp-eyed as ever, you catch the longing in Apollo's gaze. You immediately tuck
 
 This is the defining moment of your place on Mount Olympus. How will you settle your agreement with Apollo, and what role will you carve out for yourself?
 
-- [Gift the lyre to Apollo in exchange for the cattle and his golden staff, becoming the free-spirited messenger of the three realms] -> ending_myth
-- [Keep joint ownership of the lyre and co-found the "Olympian Academy of Music and Commerce" with Apollo] -> ending_guild
-- [Ask Zeus to grant you authority over all mischief and cross-realm negotiation, becoming the Chief Diplomat of the gods] -> ending_diplomat
+- [Boldly offer the lyre to Apollo, hoping to trade a single treasure for lasting freedom and future leverage] -> ending_myth
+- [Draw the lyre close to your chest and wink. 'Rather than sell it outright, why don't we discuss a long-term partnership?'] -> ending_guild
+- [Smile at Zeus seated upon his throne, calculating how to use this opportunity to secure a greater voice for yourself] -> ending_diplomat
 
 ## ending_myth
 ### Ending: Legend of the Swift Wind and the Caduceus (Mythological Canon)

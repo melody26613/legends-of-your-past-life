@@ -100,7 +100,7 @@ Yet you know full well that to fill Valhalla with enough warriors, the mortal wo
 In that moment, the voice of the wise giant Mímir echoes once more in your mind: "Odin, for a war you are destined to lose, you sacrifice countless lives and peace. Is it truly worth it?"
 
 - ["Even if there is only a one-in-ten-thousand chance, I must hold every single chip." Keep preparing for war] -> fifth_act_history
-- ["Perhaps I have been too obsessed with controlling every outcome..." Try reducing your interference and letting mortals decide their own fate] -> fifth_act_if
+- ["Perhaps I've been holding on to every piece on the board too tightly..." Slowly loosen your grip on the horn] -> fifth_act_if
 
 ## wander_midgard
 ### Act IV: The Cloaked Wanderer
@@ -111,7 +111,7 @@ Among mortals, you see how they still fight for family and honor in the face of 
 Then, a horn sounds from afar in Asgard. Heimdall sends warning: the chains of Fenrir are cracking. **Ragnarök** is no longer distant.
 
 - [Return immediately to Asgard and mobilize all Einherjar warriors and Rune magic to face the end] -> fifth_act_history
-- [Place hope in mortals and the younger generation of gods, leaving behind sparks rather than obsessing over winning the war yourself] -> fifth_act_if
+- [Lower your gaze to the glowing rune stone in your hand, hesitating over whether to leave it in the mortal world rather than take it back to the battlefield] -> fifth_act_if
 
 ## fifth_act_history
 ### Act V: The Horn of Ragnarök
@@ -121,7 +121,7 @@ The sky splits open. The fire giant Surtr swings his flaming sword, and the grea
 
 You have seen this scene countless times in prophecies and magic; you know clearly that you will fall here. Yet as the ultimate strategist and Allfather, you choose to meet it head-on.
 
-- [Face the great wolf Fenrir and fight the Allfather's final battle] -> ending_ragnarok
+- [Urge Sleipnir forward, gripping your spear tightly as you ride to meet the roaring giant wolf, Fenrir] -> ending_ragnarok
 
 ## fifth_act_if
 ### Act V: Dawn of Another Possibility
@@ -129,7 +129,7 @@ Before the shadow of doom engulfs the Nine Realms, for the first time, you pause
 
 When the storm of the apocalypse finally breaks, you still don your armor, yet your gaze no longer holds only cold obsession; it carries a quiet serenity.
 
-- [Guard the roots of the World Tree, buying time for a new world to be reborn] -> ending_new_dawn
+- [Don your armor and venture to the edge of the storm, turning your gaze toward the figures still fleeing for their lives] -> ending_new_dawn
 
 ## ending_ragnarok
 ### Ending: Devoured and Reborn (Mythological Canon)

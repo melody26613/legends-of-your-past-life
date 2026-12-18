@@ -88,8 +88,8 @@ Yet victory brings human excess. Some Greek warriors loot temples and desecrate 
 
 High atop Olympus, you must decide how to wield your authority:
 
-- [Uphold divine order: punish the unruly looters, and argue in the Olympian council for a fair ruling to bring Odysseus home] -> ending_myth
-- [Conclude that mortals cannot be bound by rules alone; step back gradually and let humanity bear the weight of building democracy] -> ending_democracy
+- [Choose to personally maintain order across the grand scheme of things, intervening in the aftermath and passing judgment where needed] -> ending_myth
+- [Watching mortals repeatedly lose control, begin to question whether the gods should continue to stand at the forefront and dictate everything] -> ending_democracy
 
 ## stay_athens
 ### Act V: A Golden Age Behind High Walls
@@ -97,8 +97,8 @@ You stay out of the bloodshed at Troy and pour your energy into building the Ath
 
 Athens grows into the wealthiest, most orderly city-state in Greece—yet the chaotic, warring kingdoms around it begin eyeing this shining jewel with envy.
 
-- [Answer the Athenians' plea, raise your shield once more, and guide the city through history's glory and trials with defensive strategy] -> ending_myth
-- [Lay down divine intervention altogether, entrusting governance and wisdom entirely to Athens' philosophers and citizens] -> ending_democracy
+- [Answer the Athenians' call, take up your shield once more, and stand before the city walls] -> ending_myth
+- [Look upon the city-state gradually coming of age in the agora, and consider whether the next step should be left to them] -> ending_democracy
 
 ## arachne_trial
 ### Act V: Threads Woven into Fate
@@ -106,8 +106,8 @@ The weaving contest begins. You weave a solemn scene of the gods upholding order
 
 As the crowd holds its breath for your verdict, you must make the final call:
 
-- [Uphold the majesty of divine order: transform her into a spider doomed to weave forever, while reminding yourself to remain ever fair] -> ending_myth
-- [Break the old rule that "gods are always right"; honor her talent and set a new standard of respect for mortal craftspeople] -> ending_mercy
+- [Suppress your doubts and resolve to bring matters to a close with uncompromising severity] -> ending_myth
+- [Gaze at the extraordinary tapestry for a long while, hesitating over whether to break with the traditions that have long remained unchanged] -> ending_mercy
 
 ## mercy_choice
 ### Act V: A Glimmer of a New Order
@@ -115,8 +115,8 @@ When you calmly help Arachne to her feet and praise her unmatched skill, the ent
 
 Arachne sheds tears of humility. She vows to abandon arrogance and offers to weave vast tapestries recording Athens' laws and history.
 
-- [Use this mercy as a starting point to redefine the relationship between Olympus and humanity] -> ending_mercy
-- [Establish the principle that "mortals can earn respect through skill and self-discipline," ushering in an era of human self-rule] -> ending_democracy
+- [Carefully remember the expressions on the faces of those in the agora, and consider what might exist beyond the rules] -> ending_mercy
+- [Look at Arachne, now reflecting on her own actions, then turn your gaze toward the bustling citizens of Athens in the distance] -> ending_democracy
 
 ## ending_myth
 ### Ending: Eternal Guardian of the Parthenon (Mythological Mainline)
