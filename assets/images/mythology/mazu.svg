@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-mazu" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#F2C88A" />
+      <stop offset="55%" stop-color="#B84B39" />
+      <stop offset="100%" stop-color="#691E16" />
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg-mazu)" />
+  
+  <circle cx="128" cy="112" r="74" fill="none" stroke="#F5D378" stroke-width="4" stroke-dasharray="12 6" />
+  
+  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#A82C25" stroke="#F5D378" stroke-width="4" />
+  <path d="M98 168 L128 214 L158 168" fill="none" stroke="#F5D378" stroke-width="7" stroke-linejoin="round" />
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F5D2B5" />
+  
+  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F9DCC4" />
+  
+  <path d="M89 116 C89 78, 167 78, 167 116 C160 94, 96 94, 89 116 Z" fill="#1F1A1A" />
+  <path d="M88 86 L96 58 L128 48 L160 58 L168 86 Z" fill="#E8BA4E" stroke="#8C6218" stroke-width="2.5" stroke-linejoin="round" />
+  <circle cx="128" cy="64" r="7" fill="#D9382E" />
+  
+  <g stroke="#F5D378" stroke-width="2" stroke-dasharray="2 3">
+    <line x1="98" y1="86" x2="98" y2="108" />
+    <line x1="112" y1="86" x2="112" y2="104" />
+    <line x1="144" y1="86" x2="144" y2="104" />
+    <line x1="158" y1="86" x2="158" y2="108" />
+  </g>
+  
+  <path d="M108 114 Q115 109 122 114" fill="none" stroke="#36241C" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M134 114 Q141 109 148 114" fill="none" stroke="#36241C" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M120 135 Q128 141 136 135" fill="none" stroke="#A83A32" stroke-width="3.2" stroke-linecap="round" />
+</svg>

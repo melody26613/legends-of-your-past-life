@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-isis-v2" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#E6C98C" />
+      <stop offset="55%" stop-color="#3F6E82" />
+      <stop offset="100%" stop-color="#1E3847" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="256" height="256" fill="url(#bg-isis-v2)" />
+
+  
+  <circle cx="128" cy="112" r="72" fill="none" stroke="#E8C25D" stroke-width="3" stroke-dasharray="10 6" />
+
+  
+  <circle cx="128" cy="48" r="14" fill="#E84A3A" stroke="#E8C25D" stroke-width="2.5" />
+  <path d="M106 68 C98 44, 106 30, 114 35 C111 46, 114 58, 128 62 C142 58, 145 46, 142 35 C150 30, 158 44, 150 68 Z" fill="#E8C25D" />
+
+  
+  <path d="M78 116 C76 58, 180 58, 178 116 L184 188 L72 188 Z" fill="#1C1A1D" />
+
+  
+  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#FAF6EE" stroke="#E8C25D" stroke-width="4" />
+  <path d="M78 184 Q128 228 178 184 L162 168 Q128 196 94 168 Z" fill="#E8C25D" />
+  <path d="M88 180 Q128 214 168 180" fill="none" stroke="#2D7A8A" stroke-width="5" />
+
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#D9A882" />
+
+  
+  <ellipse cx="128" cy="118" rx="34" ry="38" fill="#E3B48D" />
+
+  
+  <path d="M82 114 C80 62, 176 62, 174 114 L166 104 Q128 96 90 104 Z" fill="#1C1A1D" />
+
+  
+  <path d="M82 104 L98 104 L96 178 L78 178 Z" fill="#1C1A1D" />
+  <path d="M158 104 L174 104 L178 178 L160 178 Z" fill="#1C1A1D" />
+  
+  <path d="M80 140 L97 140 M80 156 L96 156" stroke="#E8C25D" stroke-width="2.5" />
+  <path d="M159 140 L176 140 M160 156 L176 156" stroke="#E8C25D" stroke-width="2.5" />
+
+  
+  <path d="M84 94 Q128 84 172 94" fill="none" stroke="#E8C25D" stroke-width="5" stroke-linecap="round" />
+  <circle cx="128" cy="89" r="3.5" fill="#E84A3A" stroke="#E8C25D" stroke-width="1.5" />
+
+  
+  <path d="M106 116 Q114 111 122 116" fill="none" stroke="#1C1A1D" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M134 116 Q142 111 150 116" fill="none" stroke="#1C1A1D" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M120 136 Q128 142 136 136" fill="none" stroke="#9E4A3E" stroke-width="3.2" stroke-linecap="round" />
+</svg>

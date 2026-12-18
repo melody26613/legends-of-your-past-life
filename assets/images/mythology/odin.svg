@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-odin-v3" cx="50%" cy="42%" r="62%">
+      <stop offset="0%" stop-color="#9EB2C2" />
+      <stop offset="52%" stop-color="#4B5F73" />
+      <stop offset="100%" stop-color="#192430" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="256" height="256" fill="url(#bg-odin-v3)" />
+
+  
+  <circle cx="128" cy="112" r="76" fill="none" stroke="#D9BC75" stroke-width="2.5" stroke-dasharray="6 8" opacity="0.75" />
+  <circle cx="128" cy="112" r="64" fill="#DCE6F0" opacity="0.12" />
+
+  
+  <path d="M52 92 Q66 78 78 88 Q70 92 64 102 Q58 94 52 92 Z" fill="#1C252E" opacity="0.85" />
+  <path d="M204 92 Q190 78 178 88 Q186 92 192 102 Q198 94 204 92 Z" fill="#1C252E" opacity="0.85" />
+
+  
+  <path d="M48 242 C52 188, 88 164, 128 164 C168 164, 204 188, 208 242 Z" fill="#263442" stroke="#D9BC75" stroke-width="4" />
+  
+  <path d="M74 182 Q128 158 182 182 Q174 198 128 192 Q82 198 74 182 Z" fill="#5A6975" />
+  
+  <path d="M98 168 L128 214 L158 168" fill="none" stroke="#D9BC75" stroke-width="5.5" stroke-linejoin="round" />
+  <circle cx="128" cy="184" r="7" fill="#D9BC75" stroke="#856A2C" stroke-width="2" />
+
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#E6C2A5" />
+
+  
+  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F0CEB4" />
+
+  
+  <path d="M88 106 C82 126, 84 148, 94 158 L98 124 Z" fill="#D5DCE0" />
+  <path d="M168 106 C174 126, 172 148, 162 158 L158 124 Z" fill="#D5DCE0" />
+
+  
+  <path d="M94 122 C94 164, 108 176, 128 184 C148 176, 162 164, 162 122 L154 142 Q128 152 102 142 Z" fill="#E2E8EC" />
+  <path d="M104 130 Q118 124 128 130 Q138 124 152 130 Q144 140 128 136 Q112 140 104 130 Z" fill="#CFD6DC" />
+
+  
+  <path d="M106 112 Q114 107 121 112" fill="none" stroke="#242C33" stroke-width="3.2" stroke-linecap="round" />
+
+  
+  <ellipse cx="141" cy="112" rx="9.5" ry="7.5" fill="#1A1D21" stroke="#3B424A" stroke-width="1.5" />
+
+  
+  
+  <path d="M88 100 C88 54, 168 54, 168 100 Z" fill="#5D6B78" stroke="#2D3640" stroke-width="2.5" />
+  
+  <path d="M128 54 L128 96" stroke="#D9BC75" stroke-width="5" stroke-linecap="round" />
+  
+  <path d="M87 96 Q128 102 169 96 L169 104 Q128 110 87 104 Z" fill="#3B4752" stroke="#D9BC75" stroke-width="1.5" />
+  
+  <path d="M124 100 L128 124 L132 100 Z" fill="#D9BC75" />
+  <path d="M98 100 Q113 108 125 100" fill="none" stroke="#D9BC75" stroke-width="3" />
+  <path d="M131 100 Q143 108 158 100" fill="none" stroke="#D9BC75" stroke-width="3" />
+  
+  <circle cx="98" cy="99" r="2" fill="#D9BC75" />
+  <circle cx="158" cy="99" r="2" fill="#D9BC75" />
+</svg>

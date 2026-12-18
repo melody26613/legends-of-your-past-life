@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-wukong" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFE69E" />
+      <stop offset="55%" stop-color="#D96B38" />
+      <stop offset="100%" stop-color="#78281A" />
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg-wukong)" />
+  
+  <path d="M116 74 C92 42, 60 30, 38 42 C66 44, 90 56, 110 80 Z" fill="#C9382E" />
+  <path d="M140 74 C164 42, 196 30, 218 42 C190 44, 166 56, 146 80 Z" fill="#C9382E" />
+  
+  <circle cx="90" cy="116" r="10" fill="#E3B186" />
+  <circle cx="166" cy="116" r="10" fill="#E3B186" />
+  
+  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#E6A93C" stroke="#A82C25" stroke-width="5" />
+  <path d="M98 168 L128 214 L158 168" fill="none" stroke="#A82C25" stroke-width="8" stroke-linejoin="round" />
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#E3B186" />
+  
+  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F2C89E" />
+  
+  <path d="M89 116 C86 64, 170 64, 167 116 C160 92, 96 92, 89 116 Z" fill="#9E5228" />
+  
+  <path d="M92 90 Q128 80 164 90" fill="none" stroke="#FFD647" stroke-width="6" stroke-linecap="round" />
+  <circle cx="128" cy="84" r="5" fill="#FFD647" stroke="#A85A18" stroke-width="2" />
+  
+  <path d="M108 112 Q115 106 122 112" fill="none" stroke="#361E12" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M134 112 Q141 106 148 112" fill="none" stroke="#361E12" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M118 134 Q128 142 138 134" fill="none" stroke="#9E3B2E" stroke-width="3.2" stroke-linecap="round" />
+</svg>

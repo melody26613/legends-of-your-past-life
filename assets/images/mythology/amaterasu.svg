@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-amaterasu-v2" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#FFF2CC" />
+      <stop offset="55%" stop-color="#E8A258" />
+      <stop offset="100%" stop-color="#A84A28" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="256" height="256" fill="url(#bg-amaterasu-v2)" />
+
+  
+  <circle cx="128" cy="112" r="72" fill="none" stroke="#FFF4B8" stroke-width="5" stroke-dasharray="12 8" />
+  <circle cx="128" cy="112" r="58" fill="#FFE680" opacity="0.35" />
+
+  
+  <circle cx="128" cy="50" r="16" fill="#1F1B1A" />
+  <circle cx="128" cy="50" r="6.5" fill="#E84A3A" />
+
+  
+  <path d="M78 118 C74 56, 182 56, 178 118 C182 158, 176 184, 166 196 L90 196 C80 184, 74 158, 78 118 Z" fill="#1F1B1A" />
+
+  
+  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#FAF6EE" stroke="#D94E3B" stroke-width="5" />
+  <path d="M98 168 L128 216 L158 168" fill="none" stroke="#D94E3B" stroke-width="8" stroke-linejoin="round" />
+
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F6D5BC" />
+
+  
+  <ellipse cx="128" cy="118" rx="34" ry="38" fill="#F9DCC4" />
+
+  
+  <path d="M84 118 C82 62, 174 62, 172 118 C164 96, 142 86, 128 92 C114 86, 92 96, 84 118 Z" fill="#1F1B1A" />
+  
+  <path d="M85 106 C81 128, 86 148, 98 156 L96 118 Z" fill="#1F1B1A" />
+  <path d="M171 106 C175 128, 170 148, 158 156 L160 118 Z" fill="#1F1B1A" />
+
+  
+  <path d="M128 66 L135 78 L128 86 L121 78 Z" fill="#FFD147" stroke="#A84A28" stroke-width="2" />
+
+  
+  <path d="M108 114 Q115 109 122 114" fill="none" stroke="#3D2A24" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M134 114 Q141 109 148 114" fill="none" stroke="#3D2A24" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M120 135 Q128 141 136 135" fill="none" stroke="#A84A3A" stroke-width="3.2" stroke-linecap="round" />
+</svg>

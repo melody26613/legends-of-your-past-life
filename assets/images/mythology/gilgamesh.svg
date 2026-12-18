@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-gilgamesh" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#D9A86C" />
+      <stop offset="55%" stop-color="#8A5733" />
+      <stop offset="100%" stop-color="#452714" />
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg-gilgamesh)" />
+  
+  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#1E4B6E" stroke="#E0B14C" stroke-width="5" />
+  <path d="M92 172 L164 242" stroke="#E0B14C" stroke-width="10" />
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#D9A982" />
+  
+  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#E3B58E" />
+  
+  <path d="M98 128 C98 158, 158 158, 158 128 L152 158 L128 166 L104 158 Z" fill="#1F1A17" />
+  
+  <rect x="96" y="64" width="64" height="26" rx="4" fill="#E0B14C" stroke="#7A5218" stroke-width="2.5" />
+  <rect x="96" y="74" width="64" height="6" fill="#1E4B6E" />
+  <path d="M89 116 C89 82, 167 82, 167 116 C160 94, 96 94, 89 116 Z" fill="#1F1A17" />
+  
+  <path d="M108 112 L122 115" stroke="#1F1A17" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M148 112 L134 115" stroke="#1F1A17" stroke-width="3.2" stroke-linecap="round" />
+  <line x1="120" y1="138" x2="136" y2="138" stroke="#E3B58E" stroke-width="2.5" stroke-linecap="round" />
+</svg>

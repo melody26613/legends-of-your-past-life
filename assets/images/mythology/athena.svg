@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-athena-v2" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#C8B99B" />
+      <stop offset="55%" stop-color="#6B7E8C" />
+      <stop offset="100%" stop-color="#33424F" />
+    </radialGradient>
+  </defs>
+  
+  <rect width="256" height="256" fill="url(#bg-athena-v2)" />
+
+  
+  <path d="M128 22 C102 22, 92 48, 128 58 C164 48, 154 22, 128 22 Z" fill="#A6342E" />
+
+  
+  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#2A4663" stroke="#D9B25F" stroke-width="4" />
+  <polygon points="104,172 152,172 128,224" fill="#D9B25F" />
+
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F5D2B5" />
+
+  
+  <path d="M88 100 C80 124, 84 148, 96 156 L102 120 Z" fill="#4A3528" />
+  <path d="M168 100 C176 124, 172 148, 160 156 L154 120 Z" fill="#4A3528" />
+
+  
+  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F9DCC4" />
+
+  
+  <path d="M90 96 C90 48, 166 48, 166 96 L154 92 L128 98 L102 92 Z" fill="#D9B25F" stroke="#8C6D2E" stroke-width="2.5" stroke-linejoin="round" />
+  
+  <path d="M91 92 Q128 99 165 92" fill="none" stroke="#8C6D2E" stroke-width="2.5" />
+
+  
+  <path d="M108 114 L122 117" stroke="#362820" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M148 114 L134 117" stroke="#362820" stroke-width="3.2" stroke-linecap="round" />
+  <line x1="120" y1="136" x2="136" y2="136" stroke="#8C4F47" stroke-width="3" stroke-linecap="round" />
+</svg>

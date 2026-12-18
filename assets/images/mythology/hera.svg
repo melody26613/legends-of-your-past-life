@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-hera" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#7B9AB8" />
+      <stop offset="55%" stop-color="#3E5C7A" />
+      <stop offset="100%" stop-color="#1E3042" />
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg-hera)" />
+  
+  <circle cx="128" cy="112" r="74" fill="none" stroke="#E6C36A" stroke-width="3" />
+  <circle cx="64" cy="148" r="8" fill="#2A8A7D" stroke="#E6C36A" stroke-width="2" />
+  <circle cx="192" cy="148" r="8" fill="#2A8A7D" stroke="#E6C36A" stroke-width="2" />
+  
+  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#FAF6EE" stroke="#E6C36A" stroke-width="4" />
+  <polygon points="104,172 152,172 128,220" fill="#2A587D" />
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F5D2B5" />
+  
+  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F9DCC4" />
+  
+  <path d="M89 120 C85 70, 171 70, 167 120 C160 92, 96 92, 89 120 Z" fill="#4A2E20" />
+  <path d="M96 86 L104 60 L118 76 L128 54 L138 76 L152 60 L160 86 Z" fill="#E6C36A" stroke="#9E7B28" stroke-width="2" stroke-linejoin="round" />
+  
+  <path d="M108 112 Q115 108 122 112" fill="none" stroke="#36241C" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M134 112 Q141 108 148 112" fill="none" stroke="#36241C" stroke-width="3.2" stroke-linecap="round" />
+  <line x1="120" y1="135" x2="136" y2="135" stroke="#9E4248" stroke-width="3" stroke-linecap="round" />
+</svg>

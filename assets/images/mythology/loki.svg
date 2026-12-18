@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-loki" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#5C8A75" />
+      <stop offset="55%" stop-color="#2B4D3E" />
+      <stop offset="100%" stop-color="#11241C" />
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg-loki)" />
+  
+  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#1E4032" stroke="#D9B352" stroke-width="4" />
+  <path d="M98 168 L128 214 L158 168" fill="none" stroke="#D9B352" stroke-width="6" />
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F0CEB4" />
+  
+  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F5D6BE" />
+  
+  <path d="M88 124 C84 74, 172 74, 168 124 C162 96, 94 96, 88 124 Z" fill="#1A1C1A" />
+  
+  <path d="M92 92 Q128 80 164 92" fill="none" stroke="#D9B352" stroke-width="6" stroke-linecap="round" />
+  <path d="M108 86 C94 64, 86 40, 102 34 C98 50, 106 68, 120 82 Z" fill="#D9B352" stroke="#856822" stroke-width="2" />
+  <path d="M148 86 C162 64, 170 40, 154 34 C158 50, 150 68, 136 82 Z" fill="#D9B352" stroke="#856822" stroke-width="2" />
+  
+  <path d="M108 112 Q115 107 122 112" fill="none" stroke="#242926" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M134 112 Q141 107 148 112" fill="none" stroke="#242926" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M118 135 Q130 142 138 131" fill="none" stroke="#8C433B" stroke-width="3.2" stroke-linecap="round" />
+</svg>

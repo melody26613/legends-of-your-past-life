@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-orpheus" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#D9C5B8" />
+      <stop offset="55%" stop-color="#8A768C" />
+      <stop offset="100%" stop-color="#45364A" />
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg-orpheus)" />
+  
+  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#FAF4EC" stroke="#C9A258" stroke-width="3.5" />
+  <path d="M98 168 L128 214 L158 168" fill="none" stroke="#C9A258" stroke-width="5" />
+  
+  <path d="M120 220 C114 220, 114 202, 120 202 M136 220 C142 220, 142 202, 136 202 M118 220 L138 220 M128 202 L128 220" fill="none" stroke="#C9A258" stroke-width="2.5" stroke-linecap="round" />
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F5D2B5" />
+  
+  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F9DCC4" />
+  
+  <path d="M88 122 C82 68, 174 68, 168 122 C162 94, 94 94, 88 122 Z" fill="#593B2A" />
+  <path d="M93 92 Q128 82 163 92" fill="none" stroke="#D9B35E" stroke-width="4" stroke-linecap="round" />
+  
+  <path d="M108 112 Q115 108 122 112" fill="none" stroke="#3D2A24" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M134 112 Q141 108 148 112" fill="none" stroke="#3D2A24" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M120 135 Q128 139 136 135" fill="none" stroke="#9E564E" stroke-width="3" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="bg-prometheus" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#E6A16E" />
+      <stop offset="55%" stop-color="#784C3D" />
+      <stop offset="100%" stop-color="#2E201D" />
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" fill="url(#bg-prometheus)" />
+  
+  <path d="M190 120 C190 120, 206 138, 206 150 C206 159, 199 166, 190 166 C181 166, 174 159, 174 150 C174 138, 190 120, 190 120 Z" fill="#FF9238" />
+  <path d="M190 136 C190 136, 198 146, 198 153 C198 158, 194 162, 190 162 C186 162, 182 158, 182 153 C182 146, 190 136, 190 136 Z" fill="#FFE680" />
+  
+  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#4A423F" />
+  <path d="M84 176 L168 242" stroke="#D96B38" stroke-width="14" />
+  
+  <rect x="115" y="148" width="26" height="26" rx="8" fill="#E3BA96" />
+  
+  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#EBC5A4" />
+  
+  <path d="M98 128 C98 158, 158 158, 158 128 L150 156 L128 162 L106 156 Z" fill="#4F3528" />
+  
+  <path d="M88 120 C84 68, 172 68, 168 120 C162 94, 94 94, 88 120 Z" fill="#4F3528" />
+  
+  <path d="M108 112 L122 115" stroke="#2B1C16" stroke-width="3.2" stroke-linecap="round" />
+  <path d="M148 112 L134 115" stroke="#2B1C16" stroke-width="3.2" stroke-linecap="round" />
+  <line x1="120" y1="138" x2="136" y2="138" stroke="#EBC5A4" stroke-width="2.5" stroke-linecap="round" />
+</svg>
