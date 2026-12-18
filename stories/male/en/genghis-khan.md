@@ -2,12 +2,12 @@
 id: genghis-khan
 name: Genghis Khan
 title: Wolf of the Steppes · World Conqueror
-theme: empires-and-conquerors
+theme: male-legends
 era: 1162–1227 | Mongolian Steppes · Eurasian Continent
 mbti: ESTJ
 secondaryMbti: [ENTJ, ISTJ]
 traits: [Strategic Foresight, Iron Discipline, Breaking Class Barriers]
-avatar: assets/images/conquerors/genghis-khan.svg
+avatar: assets/images/male/genghis-khan.svg
 mood: epic
 estimatedMinutes: 8
 summary: From Temujin, an orphan abandoned by his tribe, he unified the Mongolian steppes through a legal code and a decimal military organization, establishing the largest contiguous land empire in history, spanning Eurasia.

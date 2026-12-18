@@ -2,7 +2,7 @@
 id: alexander-the-great
 name: 亞歷山大大帝
 title: 征服世界盡頭的少年王
-theme: ancient-conquerors
+theme: male-legends
 era: 前356–前323｜馬其頓・波斯帝國・印度
 mbti: ESTP
 secondaryMbti: [ENTJ, ENTP]

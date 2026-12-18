@@ -2,12 +2,12 @@
 id: gilgamesh
 name: 吉爾伽美什
 title: 烏魯克之王
-theme: ancient-myths
+theme: mythology
 era: 約前 2700 年｜美索不達米亞・烏魯克
 mbti: ESTP
 secondaryMbti: [ENTJ, ESFP]
 traits: [狂傲行動派, 無畏強敵, 追尋永恆]
-avatar: assets/images/myths/gilgamesh.svg
+avatar: assets/images/mythology/gilgamesh.svg
 mood: epic
 estimatedMinutes: 8
 summary: 蘇美神話中三分之二為神、三分之一為人的烏魯克暴君，在遇見摯友恩奇都後踏上冒險，卻因失去好友而展開一場跨越生死的永生追尋。

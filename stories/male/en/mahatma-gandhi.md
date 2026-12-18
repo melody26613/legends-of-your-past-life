@@ -2,7 +2,7 @@
 id: mahatma-gandhi
 name: Mahatma Gandhi
 title: The Great Soul
-theme: peaceful-revolutionaries
+theme: male-legends
 era: 1869–1948｜British Raj・India
 mbti: INFJ
 secondaryMbti: [ENFJ, INFP]

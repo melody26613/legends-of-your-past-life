@@ -2,12 +2,12 @@
 id: orpheus
 name: 奧菲斯
 title: 吟詠冥界的詩人
-theme: greek-myths
+theme: mythology
 era: 希臘神話時期｜色雷斯・冥界
 mbti: INFP
 secondaryMbti: [INFJ, ISFP]
 traits: [極致深情, 藝術感召, 理想悲劇]
-avatar: assets/images/myth/orpheus.svg
+avatar: assets/images/mythology/orpheus.svg
 mood: melancholic
 estimatedMinutes: 7
 summary: 希臘神話中最偉大的吟遊詩人，為了拯救亡妻尤麗狄絲而隻身闖入冥界，以七弦琴的哀歌打動冥王，卻在重返人間的最後一步鑄下永恆的遺憾。

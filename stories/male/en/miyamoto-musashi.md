@@ -2,12 +2,12 @@
 id: miyamoto-musashi
 name: Miyamoto Musashi
 title: The Seeker of the Two Heavens
-theme: samurai-legends
+theme: male-legends
 era: 1584–1645｜Late Sengoku to Early Edo・Japan
 mbti: ISTP
 secondaryMbti: [INTP, ISTJ]
 traits: [Extreme Pragmatism, Tactical Observation, Solitary Mastery]
-avatar: assets/images/samurai/miyamoto-musashi.svg
+avatar: assets/images/male/miyamoto-musashi.svg
 mood: stoic
 estimatedMinutes: 7
 summary: An undefeated master swordsman who fought over sixty duels, created the "Niten Ichi-ryū" two-sword style, and wrote the classic military treatise *The Book of Five Rings* in a mountain cave.

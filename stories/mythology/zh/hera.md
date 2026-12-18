@@ -2,7 +2,7 @@
 id: hera
 name: 赫拉
 title: 奧林匹斯的天后與秩序之主
-theme: greek-mythology
+theme: mythology
 era: 古希臘神話｜奧林匹斯山
 mbti: ENTJ
 secondaryMbti: [ESTJ, INTJ]

@@ -2,12 +2,12 @@
 id: anubis
 name: Anubis
 title: Guardian of the Underworld Scales
-theme: egyptian-mythology
+theme: mythology
 era: c. 3100 BCE onwards｜Ancient Egypt
 mbti: ISTJ
 secondaryMbti: [ISFJ, INTJ]
 traits: [Order-Keeper, Impartial & Rigorous, Silent Guardian]
-avatar: assets/images/myth/anubis.svg
+avatar: assets/images/mythology/anubis.svg
 mood: solemn
 estimatedMinutes: 7
 summary: The jackal-headed Egyptian god of the dead who invented mummification and weighs the hearts of the deceased against the Feather of Truth in the Hall of Ma'at—the most reliable guide on the road to eternal life.

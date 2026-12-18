@@ -2,12 +2,12 @@
 id: nikola-tesla
 name: Nikola Tesla
 title: Prophet of Alternating Current
-theme: science-pioneers
+theme: male-legends
 era: 1856–1943｜Serbian-American・New York
 mbti: INTJ
 secondaryMbti: [INTP, INFJ]
 traits: [Visionary Imagination, Systems Thinking, Solitary Idealism]
-avatar: assets/images/science/nikola-tesla.svg
+avatar: assets/images/male/nikola-tesla.svg
 mood: visionary
 estimatedMinutes: 7
 summary: A brilliant inventor who could simulate entire power plants in his mind. He lit up modern civilization with alternating current, only to face a lonely later life caught between commercial ambitions and his dream of wireless energy.

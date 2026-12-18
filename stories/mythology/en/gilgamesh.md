@@ -2,12 +2,12 @@
 id: gilgamesh
 name: Gilgamesh
 title: King of Uruk
-theme: ancient-myths
+theme: mythology
 era: c. 2700 BCE｜Mesopotamia・Uruk
 mbti: ESTP
 secondaryMbti: [ENTJ, ESFP]
 traits: [Bold Action-Taker, Fearless Challenger, Seeker of Eternity]
-avatar: assets/images/myths/gilgamesh.svg
+avatar: assets/images/mythology/gilgamesh.svg
 mood: epic
 estimatedMinutes: 8
 summary: The Sumerian demigod king of Uruk—two-thirds god and one-third human—who transforms from an arrogant tyrant into a seeker of immortality after meeting, and losing, his beloved friend Enkidu.

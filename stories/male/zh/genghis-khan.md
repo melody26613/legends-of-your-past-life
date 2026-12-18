@@ -2,12 +2,12 @@
 id: genghis-khan
 name: 成吉思汗
 title: 草原之狼・世界征服者
-theme: empires-and-conquerors
+theme: male-legends
 era: 1162–1227｜蒙古草原・歐亞大陸
 mbti: ESTJ
 secondaryMbti: [ENTJ, ISTJ]
 traits: [戰略遠見, 鐵血紀律, 破除階級]
-avatar: assets/images/conquerors/genghis-khan.svg
+avatar: assets/images/male/genghis-khan.svg
 mood: epic
 estimatedMinutes: 8
 summary: 從被部落遺棄的孤兒「鐵木真」出發，以法典與十進制軍團統一蒙古草原，建立橫跨歐亞的史上最大陸上連續帝國。

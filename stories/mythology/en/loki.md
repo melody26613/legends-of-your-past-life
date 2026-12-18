@@ -2,12 +2,12 @@
 id: loki
 name: Loki
 title: God of Mischief and Fire
-theme: norse-mythology
+theme: mythology
 era: Mythic Age | Asgard (Norse Mythology)
 mbti: ENFP
 secondaryMbti: [ENTP, INFP]
 traits: [Quick-Witted, Craving Acceptance, Rule-Breaker]
-avatar: assets/images/myth/loki.svg
+avatar: assets/images/mythology/loki.svg
 mood: mischievous
 estimatedMinutes: 7
 summary: An outcast of frost giant blood sworn as Odin's blood brother, Loki repeatedly saves Asgard with wildly inventive schemes—only for constant suspicion and mockery to push the world toward Ragnarök.

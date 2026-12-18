@@ -2,12 +2,12 @@
 id: alan-turing
 name: Alan Turing
 title: Father of Computer Science and AI
-theme: science-pioneers
+theme: male-legends
 era: 1912–1954 | WWII · United Kingdom
 mbti: INTP
 secondaryMbti: [INTJ, INFP]
 traits: [Logical Decipherer, Solitary Pioneer, Boundary Breaker]
-avatar: assets/images/science/alan-turing.svg
+avatar: assets/images/male/alan-turing.svg
 mood: thoughtful
 estimatedMinutes: 7
 summary: The mathematician who cracked the German Enigma code during WWII and laid the theoretical foundations for modern computing and AI, yet met a tragic end amidst the prejudices of his time.

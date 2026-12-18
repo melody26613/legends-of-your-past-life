@@ -2,12 +2,12 @@
 id: xuanzang
 name: Xuanzang
 title: Tripitaka Master of the Tang
-theme: explorers-and-scholars
+theme: male-legends
 era: 602–664｜Tang Dynasty・China to India
 mbti: ISFJ
 secondaryMbti: [INFJ, ISTJ]
 traits: [Steadfast Guardian, Rigorous Truth-Seeker, Compassionate & Faithful]
-avatar: assets/images/explorers/xuanzang.svg
+avatar: assets/images/male/xuanzang.svg
 mood: contemplative
 estimatedMinutes: 8
 summary: Defying a Tang imperial ban to seek the original scriptures, he trekked 50,000 li alone over seventeen years. He returned not only with priceless texts, but with history's most detailed encyclopedia of the ancient Silk Road.

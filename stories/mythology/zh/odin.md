@@ -2,12 +2,12 @@
 id: odin
 name: 奧丁
 title: 眾神之父・智慧與死亡之神
-theme: norse-mythology
+theme: mythology
 era: 維京時代前・北歐神話｜阿斯嘉特
 mbti: INTJ
 secondaryMbti: [INFJ, ENTP]
 traits: [深謀遠慮, 求知若渴, 不擇手段]
-avatar: assets/images/norse/odin.svg
+avatar: assets/images/mythology/odin.svg
 mood: mysterious
 estimatedMinutes: 8
 summary: 統治阿斯嘉特的北歐主神，為了預知並對抗「諸神黃昏」的末日命運，不惜獻祭右眼、倒吊於世界樹上，以極致的理性與犧牲換取宇宙真理。

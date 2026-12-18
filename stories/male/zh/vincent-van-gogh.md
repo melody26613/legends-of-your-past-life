@@ -2,12 +2,12 @@
 id: vincent-van-gogh
 name: 文森・梵谷
 title: 燃燒的星夜畫家
-theme: art-masters
+theme: male-legends
 era: 1853–1890｜後印象派・荷蘭／法國
 mbti: INFP
 secondaryMbti: [INFJ, ISFP]
 traits: [極致共情, 色彩狂熱, 孤獨靈魂]
-avatar: assets/images/art/vincent-van-gogh.svg
+avatar: assets/images/male/vincent-van-gogh.svg
 mood: melancholic
 estimatedMinutes: 7
 summary: 一生在窮困與孤獨中追尋光明的荷蘭畫家，用燃燒般的厚重筆觸描繪苦難與星空，生前僅賣出寥寥數畫，卻徹底改變了現代藝術的色彩語言。

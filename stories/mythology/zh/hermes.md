@@ -2,12 +2,12 @@
 id: hermes
 name: 荷米斯
 title: 奧林帕斯的疾風使者
-theme: greek-gods
+theme: mythology
 era: 古希臘神話｜阿爾卡迪亞・奧林帕斯山
 mbti: ENTP
 secondaryMbti: [ESTP, ENFP]
 traits: [機智辯才, 創意無限, 跨界交流]
-avatar: assets/images/greek/hermes.svg
+avatar: assets/images/mythology/hermes.svg
 mood: witty
 estimatedMinutes: 7
 summary: 出生當天就發明里拉琴並偷走太陽神牛群的惡作劇天才，憑藉三寸不爛之舌成為眾神使者、旅人與商業的守護神。

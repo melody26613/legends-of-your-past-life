@@ -2,12 +2,12 @@
 id: xuanzang
 name: 玄奘
 title: 大唐三藏法師
-theme: explorers-and-scholars
+theme: male-legends
 era: 602–664｜唐代・中國至印度
 mbti: ISFJ
 secondaryMbti: [INFJ, ISTJ]
 traits: [堅毅守護, 嚴謹求真, 慈悲守信]
-avatar: assets/images/explorers/xuanzang.svg
+avatar: assets/images/male/xuanzang.svg
 mood: contemplative
 estimatedMinutes: 8
 summary: 為了釐清佛經翻譯的矛盾，違抗唐朝禁令獨自偷渡西行。歷時十七年、徒步五萬里，他不僅帶回珍貴經典，更用雙腳寫下古代絲路最詳實的百科全書。

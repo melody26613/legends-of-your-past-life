@@ -2,12 +2,12 @@
 id: wolfgang-amadeus-mozart
 name: Wolfgang Amadeus Mozart
 title: The Prodigy & Free Spirit
-theme: classical-masters
+theme: male-legends
 era: 1756–1791｜Salzburg・Vienna
 mbti: ENFP
 secondaryMbti: [ESFP, INFP]
 traits: [Extraordinary Talent, Rebellious Freedom, Witty Sincerity]
-avatar: assets/images/masters/wolfgang-amadeus-mozart.svg
+avatar: assets/images/male/wolfgang-amadeus-mozart.svg
 mood: whimsical
 estimatedMinutes: 7
 summary: A prodigy who played keyboard at three and composed at five, he rejected courtly constraints to become one of music history's earliest freelancers, leaving behind timeless masterpieces born from a pure soul.

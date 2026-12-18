@@ -2,12 +2,12 @@
 id: sima-qian
 name: 司馬遷
 title: 史記的守望者
-theme: ancient-scholars
+theme: male-legends
 era: 前145–前86｜西漢・中國
 mbti: INFJ
 secondaryMbti: [INTJ, INFP]
 traits: [忍辱負重, 獨立史觀, 悲憫蒼生]
-avatar: assets/images/scholars/sima-qian.svg
+avatar: assets/images/male/sima-qian.svg
 mood: reflective
 estimatedMinutes: 7
 summary: 在漢武帝時代因替敗將李陵辯護而遭受腐刑的太史令，選擇在奇恥大辱中活下來，以生命完成中國第一部紀傳體通史《史記》。

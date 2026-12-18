@@ -2,12 +2,12 @@
 id: athena
 name: Athena
 title: Grey-Eyed Goddess of Wisdom and Strategy
-theme: female-legends
+theme: mythology
 era: Ancient Greek Mythology｜Mount Olympus & Athens
 mbti: ESTJ
 secondaryMbti: [ENTJ, ISTJ]
 traits: [Strategic Mind, Guardian of Order, Pragmatic Vision]
-avatar: assets/images/female/athena.svg
+avatar: assets/images/mythology/athena.svg
 mood: heroic
 estimatedMinutes: 7
 summary: Born fully armed from the head of Zeus, this Olympian goddess stands apart from the bloodthirsty Ares. She guards city-states and human civilization through reason, discipline, craftsmanship, and law.

@@ -2,12 +2,12 @@
 id: karna
 name: Karna
 title: Son of the Sun | King of Charity
-theme: tragic-heroes
+theme: mythology
 era: Ancient Indian Mythology｜Mahabharata
 mbti: INFJ
 secondaryMbti: [ISFJ, ENFJ]
 traits: [Ultimate Devotion, Tragic Compassion, Unwavering Loyalty]
-avatar: assets/images/myth/karna.svg
+avatar: assets/images/mythology/karna.svg
 mood: tragic
 estimatedMinutes: 8
 summary: Abandoned at birth, the son of the Sun God rises from a charioteer's foster home to become one of the greatest archers of his era. Even knowing his cruel fate and the war's end, he chooses to fulfill his vows with his blood and boundless generosity.

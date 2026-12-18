@@ -2,12 +2,12 @@
 id: isis
 name: 伊西斯
 title: 尼羅河的魔法與守護女神
-theme: female-legends
+theme: mythology
 era: 前 2400–前 1000 年｜古埃及神話・尼羅河畔
 mbti: ESFJ
 secondaryMbti: [ENFJ, ISFJ]
 traits: [無私守護, 智慧機敏, 堅韌復生]
-avatar: assets/images/female/isis.svg
+avatar: assets/images/mythology/isis.svg
 mood: mystical
 estimatedMinutes: 7
 summary: 走遍尼羅河尋回亡夫碎片的古埃及女神，以智慧智取太陽神拉的真名，獨自在蘆葦叢中撫育兒子荷魯斯奪回王位。

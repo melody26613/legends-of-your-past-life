@@ -2,12 +2,12 @@
 id: sun-wukong
 name: 孫悟空
 title: 齊天大聖・鬥戰勝佛
-theme: eastern-myths
+theme: mythology
 era: 神話時代｜花果山・天庭・西行路
 mbti: ESFP
 secondaryMbti: [ESTP, ENFP]
 traits: [桀驁不馴, 臨機應變, 重情重義]
-avatar: assets/images/myths/sun-wukong.svg
+avatar: assets/images/mythology/sun-wukong.svg
 mood: heroic
 estimatedMinutes: 7
 summary: 從仙石中誕生的天生石猴，為求長生拜師學藝、大鬧天宮，最終在緊箍咒與漫長西行中，從狂傲妖王蛻變為守護眾生的鬥戰勝佛。

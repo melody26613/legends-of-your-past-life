@@ -2,12 +2,12 @@
 id: prometheus
 name: 普羅米修斯
 title: 盜火的先知
-theme: myth-legends
+theme: mythology
 era: 古希臘神話｜奧林匹斯與高加索
 mbti: INTP
 secondaryMbti: [ENTP, INFJ]
 traits: [先見之明, 叛逆機智, 理性慈悲]
-avatar: assets/images/myth/prometheus.svg
+avatar: assets/images/mythology/prometheus.svg
 mood: philosophical
 estimatedMinutes: 8
 summary: 擁有預知能力的泰坦神，以邏輯與詭計多次挑戰眾神之王宙斯，最終為脆弱的人類盜來象徵文明與理性的天火，甘願承受永恆的酷刑。

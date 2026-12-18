@@ -2,12 +2,12 @@
 id: george-washington
 name: George Washington
 title: Father of the United States
-theme: founding-leaders
+theme: male-legends
 era: 1732–1799｜American Revolutionary War・Virginia
 mbti: ISTJ
 secondaryMbti: [ESTJ, INTJ]
 traits: [Iron Discipline, Sense of Duty, Institutional Vision]
-avatar: assets/images/leaders/george-washington.svg
+avatar: assets/images/male/george-washington.svg
 mood: heroic
 estimatedMinutes: 8
 summary: The founding commander who forged the Continental Army through iron discipline against impossible odds—and one of the rarest leaders in modern history to voluntarily relinquish supreme power to preserve constitutional order.

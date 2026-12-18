@@ -2,7 +2,7 @@
 id: mahatma-gandhi
 name: 聖雄甘地
 title: 偉大的靈魂
-theme: peaceful-revolutionaries
+theme: male-legends
 era: 1869–1948｜大英帝國・印度
 mbti: INFJ
 secondaryMbti: [ENFJ, INFP]

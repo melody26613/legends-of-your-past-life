@@ -2,12 +2,12 @@
 id: miyamoto-musashi
 name: 宮本武藏
 title: 雙刀的求道者
-theme: samurai-legends
+theme: male-legends
 era: 1584–1645｜戰國末至江戶初・日本
 mbti: ISTP
 secondaryMbti: [INTP, ISTJ]
 traits: [極致務實, 臨場洞察, 孤高求道]
-avatar: assets/images/samurai/miyamoto-musashi.svg
+avatar: assets/images/male/miyamoto-musashi.svg
 mood: stoic
 estimatedMinutes: 7
 summary: 一生經歷六十餘次決鬥未嘗敗績的無雙劍豪，在刀光與寂靜中創立「二天一流」，晚年於洞窟寫下兵法經典《五輪書》。

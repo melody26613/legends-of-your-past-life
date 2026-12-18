@@ -2,12 +2,12 @@
 id: george-washington
 name: 喬治・華盛頓
 title: 美利堅合眾國國父
-theme: founding-leaders
+theme: male-legends
 era: 1732–1799｜美國獨立戰爭・維吉尼亞
 mbti: ISTJ
 secondaryMbti: [ESTJ, INTJ]
 traits: [嚴守紀律, 責任擔當, 制度遠見]
-avatar: assets/images/leaders/george-washington.svg
+avatar: assets/images/male/george-washington.svg
 mood: heroic
 estimatedMinutes: 8
 summary: 在絕境中以鋼鐵紀律凝聚大陸軍的開國統帥，更是人類近代史上極少數在掌握最高軍權與政權後，主動放棄權力以成全憲政秩序的領袖。

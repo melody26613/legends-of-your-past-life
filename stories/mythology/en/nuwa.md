@@ -2,12 +2,12 @@
 id: nuwa
 name: Nüwa
 title: Mother Goddess Who Mended the Sky
-theme: mythology-deities
+theme: mythology
 era: Ancient Mythological Era｜Huaxia (Ancient China)
 mbti: INFJ
 secondaryMbti: [ENFJ, INFP]
 traits: [Compassionate Creation, Resilient Protector, Systemic Vision]
-avatar: assets/images/myth/nuwa.svg
+avatar: assets/images/mythology/nuwa.svg
 mood: solemn
 estimatedMinutes: 7
 summary: The ancestral mother goddess of Chinese mythology who molded humanity from clay to soothe the loneliness of the world, and melted five-colored stones to mend the shattered heavens.

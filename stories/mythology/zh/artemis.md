@@ -2,7 +2,7 @@
 id: artemis
 name: 阿爾忒彌斯
 title: 月光與狩獵的女神
-theme: greek-mythology
+theme: mythology
 era: 古希臘神話｜奧林匹斯山・荒野森林
 mbti: ISTP
 secondaryMbti: [INTP, ISFP]

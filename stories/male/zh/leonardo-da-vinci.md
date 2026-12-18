@@ -2,12 +2,12 @@
 id: leonardo-da-vinci
 name: 李奧納多・達文西
 title: 文藝復興的通才
-theme: renaissance-masters
+theme: male-legends
 era: 1452–1519｜文藝復興・義大利／法國
 mbti: ENTP
 secondaryMbti: [INTP, ENFP]
 traits: [無盡好奇, 跨界思維, 完美主義]
-avatar: assets/images/renaissance/leonardo-da-vinci.svg
+avatar: assets/images/male/leonardo-da-vinci.svg
 mood: visionary
 estimatedMinutes: 7
 summary: 身兼畫家、解剖學家與發明家的文藝復興巨擘，用雙眼觀察宇宙萬物，在無數草圖與未竟之作中預見了未來數百年的科學。

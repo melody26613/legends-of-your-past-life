@@ -2,12 +2,12 @@
 id: qin-shi-huang
 name: 秦始皇
 title: 千古一帝
-theme: empire-builders
+theme: male-legends
 era: 前 259–前 210｜戰國末期至秦朝・中國
 mbti: ENTJ
 secondaryMbti: [INTJ, ESTJ]
 traits: [宏大遠見, 鐵腕統治, 追求永恆]
-avatar: assets/images/qin-shi-huang.svg
+avatar: assets/images/male/qin-shi-huang.svg
 mood: imperial
 estimatedMinutes: 8
 summary: 結束五百年戰國亂世的開國君主，以鐵腕推行郡縣制與書同文，奠定中國兩千多年中央集權帝國的基礎。

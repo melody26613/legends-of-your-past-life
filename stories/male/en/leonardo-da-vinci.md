@@ -2,12 +2,12 @@
 id: leonardo-da-vinci
 name: Leonardo da Vinci
 title: The Renaissance Polymath
-theme: renaissance-masters
+theme: male-legends
 era: 1452–1519 | Renaissance · Italy / France
 mbti: ENTP
 secondaryMbti: [INTP, ENFP]
 traits: [Endless Curiosity, Cross-Disciplinary Thinking, Perfectionism]
-avatar: assets/images/renaissance/leonardo-da-vinci.svg
+avatar: assets/images/male/leonardo-da-vinci.svg
 mood: visionary
 estimatedMinutes: 7
 summary: A Renaissance giant who was simultaneously a painter, anatomist, and inventor. He observed the universe through his own eyes, envisioning the science of centuries to come through countless sketches and unfinished works.

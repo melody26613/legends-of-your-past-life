@@ -2,12 +2,12 @@
 id: prometheus
 name: Prometheus
 title: The Prophet Who Stole Fire
-theme: myth-legends
+theme: mythology
 era: Ancient Greek Mythology｜Olympus & the Caucasus
 mbti: INTP
 secondaryMbti: [ENTP, INFJ]
 traits: [Foresight, Rebellious Wit, Rational Compassion]
-avatar: assets/images/myth/prometheus.svg
+avatar: assets/images/mythology/prometheus.svg
 mood: philosophical
 estimatedMinutes: 8
 summary: A Titan blessed with foresight who repeatedly challenged Zeus, King of the Gods, with logic and cunning. In the end, he stole the sacred fire symbolizing civilization and reason for fragile humanity, willingly enduring eternal torment.

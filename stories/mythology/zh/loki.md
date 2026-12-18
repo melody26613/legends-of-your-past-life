@@ -2,12 +2,12 @@
 id: loki
 name: 洛基
 title: 詭計與火焰之神
-theme: norse-mythology
+theme: mythology
 era: 神話時代｜阿斯嘉特（北歐神話）
 mbti: ENFP
 secondaryMbti: [ENTP, INFP]
 traits: [機智多變, 渴望認同, 破局者]
-avatar: assets/images/myth/loki.svg
+avatar: assets/images/mythology/loki.svg
 mood: mischievous
 estimatedMinutes: 7
 summary: 身具巨人血統卻與奧丁結為義兄弟的阿斯嘉特異類，以天馬行空的詭計屢次拯救眾神，卻也在不斷的猜忌與嘲弄中，將世界推向諸神黃昏。

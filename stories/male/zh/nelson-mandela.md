@@ -2,12 +2,12 @@
 id: nelson-mandela
 name: 納爾遜·曼德拉
 title: 彩虹之國的國父
-theme: modern-leaders
+theme: male-legends
 era: 1918–2013｜種族隔離時期・南非
 mbti: ENFJ
 secondaryMbti: [INFJ, ENTJ]
 traits: [寬恕和解, 堅韌意志, 團結感召]
-avatar: assets/images/leaders/nelson-mandela.svg
+avatar: assets/images/male/nelson-mandela.svg
 mood: inspiring
 estimatedMinutes: 8
 summary: 歷經二十七年牢獄仍未曾屈服的反種族隔離領袖，以非凡的寬恕與智慧終結南非種族隔離制度，帶領分裂的國家走向和平共融。

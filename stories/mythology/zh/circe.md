@@ -2,7 +2,7 @@
 id: circe
 name: 喀耳刻
 title: 艾尤島的魔女
-theme: greek-mythology
+theme: mythology
 era: 古希臘神話｜艾尤島（Aeaea）
 mbti: ISFP
 secondaryMbti: [INFJ, INFP]

@@ -2,12 +2,12 @@
 id: sima-qian
 name: Sima Qian
 title: Guardian of the Grand History
-theme: ancient-scholars
+theme: male-legends
 era: 145–86 BCE｜Western Han Dynasty・China
 mbti: INFJ
 secondaryMbti: [INTJ, INFP]
 traits: [Unwavering Endurance, Independent Vision, Compassion for Humanity]
-avatar: assets/images/scholars/sima-qian.svg
+avatar: assets/images/male/sima-qian.svg
 mood: reflective
 estimatedMinutes: 7
 summary: As the Grand Historian of the Han Dynasty who suffered castration for defending a defeated general, Sima Qian chose to endure humiliation and live on to complete China's first comprehensive biographical history, the Records of the Grand Historian (Shiji).

@@ -2,12 +2,12 @@
 id: sun-wukong
 name: Sun Wukong
 title: Great Sage Equal to Heaven · Victorious Fighting Buddha
-theme: eastern-myths
+theme: mythology
 era: Mythological Era | Mount Huaguo · Heavenly Court · Journey to the West
 mbti: ESFP
 secondaryMbti: [ESTP, ENFP]
 traits: [Unruly Spirit, Quick-Witted, Fiercely Loyal]
-avatar: assets/images/myths/sun-wukong.svg
+avatar: assets/images/mythology/sun-wukong.svg
 mood: heroic
 estimatedMinutes: 7
 summary: A stone monkey born from an immortal boulder who sought eternal life, defied the Heavenly Court, and ultimately transformed from a rebellious demon king into the Victorious Fighting Buddha.

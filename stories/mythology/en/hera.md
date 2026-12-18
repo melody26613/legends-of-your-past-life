@@ -2,7 +2,7 @@
 id: hera
 name: Hera
 title: Queen of Olympus and Sovereign of Order
-theme: greek-mythology
+theme: mythology
 era: Greek Mythology｜Mount Olympus
 mbti: ENTJ
 secondaryMbti: [ESTJ, INTJ]

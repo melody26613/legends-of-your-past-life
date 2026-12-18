@@ -1,4 +1,3 @@
-```yaml
 ---
 id: helen-keller
 name: Helen Keller
@@ -154,4 +153,3 @@ You established an academy dedicated to training special education teachers, hel
 #### How She Shaped History
 - Miss Sullivan's "natural teaching method" (spelling out language in real-life situations rather than relying on rote memorization) remains a classic milestone in the history of special education.
 - This alternate path reflects Helen Keller's lifelong central belief: the true purpose of education is not to force everyone to see the world in the same way, but to help each person find their own light.
-```

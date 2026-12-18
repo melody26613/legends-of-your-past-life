@@ -2,12 +2,12 @@
 id: karna
 name: 迦爾納
 title: 太陽之子｜施捨之王
-theme: tragic-heroes
+theme: mythology
 era: 古印度神話｜《摩訶婆羅多》
 mbti: INFJ
 secondaryMbti: [ISFJ, ENFJ]
 traits: [極致奉獻, 宿命悲憫, 忠義無悔]
-avatar: assets/images/myth/karna.svg
+avatar: assets/images/mythology/karna.svg
 mood: tragic
 estimatedMinutes: 8
 summary: 誕生即被遺棄的太陽神之子，以一介車夫養子的身分成為當世最偉大的弓箭手之一。即使明知命運的殘酷與戰爭的結局，他仍選擇以鮮血與慷慨踐行一生的誓言。

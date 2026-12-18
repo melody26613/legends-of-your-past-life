@@ -2,12 +2,12 @@
 id: nelson-mandela
 name: Nelson Mandela
 title: Father of the Rainbow Nation
-theme: modern-leaders
+theme: male-legends
 era: 1918–2013｜Apartheid Era・South Africa
 mbti: ENFJ
 secondaryMbti: [INFJ, ENTJ]
 traits: [Forgiveness & Reconciliation, Unyielding Will, Unifying Charisma]
-avatar: assets/images/leaders/nelson-mandela.svg
+avatar: assets/images/male/nelson-mandela.svg
 mood: inspiring
 estimatedMinutes: 8
 summary: An anti-apartheid leader who endured 27 years in prison without breaking, ending South Africa's racial segregation with extraordinary forgiveness and wisdom to lead a divided nation toward peace.

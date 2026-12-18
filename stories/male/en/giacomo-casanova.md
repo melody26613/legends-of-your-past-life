@@ -2,7 +2,7 @@
 id: giacomo-casanova
 name: Giacomo Casanova
 title: The Legendary Libertine of Venice
-theme: enlightenment-rogues
+theme: male-legends
 era: 1725–1798｜The Enlightenment・Venice & Europe
 mbti: ESFP
 secondaryMbti: [ESTP, ENTP]

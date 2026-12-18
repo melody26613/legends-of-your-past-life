@@ -2,7 +2,7 @@
 id: artemis
 name: Artemis
 title: Goddess of the Moon and the Hunt
-theme: greek-mythology
+theme: mythology
 era: Ancient Greek Mythology | Mount Olympus & the Wild Forests
 mbti: ISTP
 secondaryMbti: [INTP, ISFP]

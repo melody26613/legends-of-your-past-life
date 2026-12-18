@@ -2,12 +2,12 @@
 id: abraham-lincoln
 name: 亞伯拉罕・林肯
 title: 誠實的亞伯
-theme: great-leaders
+theme: male-legends
 era: 1809–1865｜美國南北戰爭
 mbti: ESFJ
 secondaryMbti: [INFJ, ENFJ]
 traits: [堅守原則, 同理包容, 務實遠見]
-avatar: assets/images/leaders/abraham-lincoln.svg
+avatar: assets/images/male/abraham-lincoln.svg
 mood: solemn
 estimatedMinutes: 8
 summary: 出身肯塔基小木屋的美國第十六任總統，在國家瀕臨分裂的內戰危機中，以幽默、韌性與非凡的政治手腕維繫聯邦，並簽署《解放奴隸宣言》永遠改變了美國的命運。

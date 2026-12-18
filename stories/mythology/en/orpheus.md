@@ -2,12 +2,12 @@
 id: orpheus
 name: Orpheus
 title: The Poet Who Sang to the Underworld
-theme: greek-myths
+theme: mythology
 era: Greek Mythology | Thrace & the Underworld
 mbti: INFP
 secondaryMbti: [INFJ, ISFP]
 traits: [Deep Devotion, Artistic Resonance, Idealistic Tragedy]
-avatar: assets/images/myth/orpheus.svg
+avatar: assets/images/mythology/orpheus.svg
 mood: melancholic
 estimatedMinutes: 7
 summary: The greatest bard of Greek mythology, who ventured alone into the Underworld to rescue his deceased wife, Eurydice, moving the Lord of the Dead with his lyre—only to suffer an eternal tragedy at the final step back to the living world.

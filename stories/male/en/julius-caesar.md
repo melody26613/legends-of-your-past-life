@@ -2,12 +2,12 @@
 id: julius-caesar
 name: Julius Caesar
 title: Dictator Perpetuo of the Roman Republic
-theme: empire-builders
+theme: male-legends
 era: 100–44 BC｜Roman Republic・Gaul
 mbti: ENTJ
 secondaryMbti: [ESTP, ENTP]
 traits: [Strategic Vision, Decisive Action, Systemic Reform]
-avatar: assets/images/empire/julius-caesar.svg
+avatar: assets/images/male/julius-caesar.svg
 mood: ambitious
 estimatedMinutes: 8
 summary: The Roman general who conquered Gaul and crossed the Rubicon, reshaping the balance of power across the Mediterranean through military genius and sweeping reforms.

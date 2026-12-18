@@ -2,12 +2,12 @@
 id: su-shi
 name: 蘇軾
 title: 大宋最豁達的斜槓文豪
-theme: literary-legends
+theme: male-legends
 era: 1037–1101｜北宋・開封／黃州
 mbti: ISFP
 secondaryMbti: [ENFP, INFP]
 traits: [率真隨性, 豁達樂天, 生活美學]
-avatar: assets/images/literary/su-shi.svg
+avatar: assets/images/male/su-shi.svg
 mood: serene
 estimatedMinutes: 7
 summary: 歷經烏台詩案與半生貶謫，卻總能把苦日子過成詩的北宋文豪。在政治風暴中守住本心，於黃州赤壁寫下千古絕唱。

@@ -2,12 +2,12 @@
 id: anubis
 name: 阿努比斯
 title: 冥界天平的守護者
-theme: egyptian-mythology
+theme: mythology
 era: 約西元前 3100 年起｜古埃及
 mbti: ISTJ
 secondaryMbti: [ISFJ, INTJ]
 traits: [恪守秩序, 嚴謹公正, 默默守護]
-avatar: assets/images/myth/anubis.svg
+avatar: assets/images/mythology/anubis.svg
 mood: solemn
 estimatedMinutes: 7
 summary: 擁有胡狼頭部的古埃及死神，發明了木乃伊製作儀式，並在冥界大廳以「真理之羽」稱量亡者心臟，是亡靈永生之路上最可靠的引路人。

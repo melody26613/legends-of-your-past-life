@@ -2,12 +2,12 @@
 id: abraham-lincoln
 name: Abraham Lincoln
 title: Honest Abe
-theme: great-leaders
+theme: male-legends
 era: 1809–1865 | American Civil War
 mbti: ESFJ
 secondaryMbti: [INFJ, ENFJ]
 traits: [Principled, Empathetic and Inclusive, Pragmatic Visionary]
-avatar: assets/images/leaders/abraham-lincoln.svg
+avatar: assets/images/male/abraham-lincoln.svg
 mood: solemn
 estimatedMinutes: 8
 summary: The 16th President of the United States, born in a log cabin in Kentucky, held the Union together through humor, resilience, and extraordinary political skill during the Civil War, when the nation teetered on the brink of division. By signing the Emancipation Proclamation, he forever changed the course of American history.

@@ -2,7 +2,7 @@
 id: alexander-the-great
 name: Alexander the Great
 title: The Boy King at World's End
-theme: ancient-conquerors
+theme: male-legends
 era: 356–323 BCE｜Macedon・Persian Empire・India
 mbti: ESTP
 secondaryMbti: [ENTJ, ENTP]

@@ -2,12 +2,12 @@
 id: wolfgang-amadeus-mozart
 name: 沃夫岡・阿瑪迪斯・莫札特
 title: 音樂神童與自由靈魂
-theme: classical-masters
+theme: male-legends
 era: 1756–1791｜薩爾茲堡・維也納
 mbti: ENFP
 secondaryMbti: [ESFP, INFP]
 traits: [天賦異稟, 叛逆自由, 幽默赤誠]
-avatar: assets/images/masters/wolfgang-amadeus-mozart.svg
+avatar: assets/images/male/wolfgang-amadeus-mozart.svg
 mood: whimsical
 estimatedMinutes: 7
 summary: 三歲摸琴、五歲作曲的天才，厭惡宮廷束縛而成為音樂史上最早的「自由接案者」，用最純粹的靈魂寫下無數不朽樂章。

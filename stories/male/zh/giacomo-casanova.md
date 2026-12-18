@@ -2,7 +2,7 @@
 id: giacomo-casanova
 name: 賈科莫・卡薩諾瓦
 title: 威尼斯的傳奇浪子
-theme: enlightenment-rogues
+theme: male-legends
 era: 1725–1798｜啟蒙時代・威尼斯與歐洲各國
 mbti: ESFP
 secondaryMbti: [ESTP, ENTP]

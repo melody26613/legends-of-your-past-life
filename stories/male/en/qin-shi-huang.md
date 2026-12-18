@@ -2,12 +2,12 @@
 id: qin-shi-huang
 name: Qin Shi Huang
 title: The First Emperor
-theme: empire-builders
+theme: male-legends
 era: 259–210 BCE｜Warring States to Qin Dynasty・China
 mbti: ENTJ
 secondaryMbti: [INTJ, ESTJ]
 traits: [Grand Vision, Iron Rule, Pursuit of Eternity]
-avatar: assets/images/qin-shi-huang.svg
+avatar: assets/images/male/qin-shi-huang.svg
 mood: imperial
 estimatedMinutes: 8
 summary: The founding monarch who ended five centuries of Warring States chaos, forging China's first centralized empire through iron-fisted reforms and standardization.

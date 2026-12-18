@@ -2,12 +2,12 @@
 id: apollo
 name: 阿波羅
 title: 光明與預言之神
-theme: greek-gods
+theme: mythology
 era: 古希臘神話｜奧林匹斯・德爾斐
 mbti: ENFJ
 secondaryMbti: [INFJ, ENFP]
 traits: [理性秩序, 預言洞察, 藝術感召]
-avatar: assets/images/gods/apollo.svg
+avatar: assets/images/mythology/apollo.svg
 mood: radiant
 estimatedMinutes: 7
 summary: 宙斯與勒托之子，掌管光明、預言、音樂與醫藥的奧林匹斯男神。他在德爾斐建立神諭聖地，以金弓捍衛秩序，也用七弦琴教化凡人。

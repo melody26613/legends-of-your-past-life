@@ -2,12 +2,12 @@
 id: mazu
 name: Mazu (Lin Moniang)
 title: Heavenly Empress & Guardian of the Seas
-theme: female-legends
+theme: mythology
 era: 960–987｜Northern Song Dynasty・Meizhou, Fujian
 mbti: ISFJ
 secondaryMbti: [INFJ, ESFJ]
 traits: [Compassionate Protector, Quiet Foresight, Devoted Duty]
-avatar: assets/images/female/mazu.svg
+avatar: assets/images/mythology/mazu.svg
 mood: serene
 estimatedMinutes: 7
 summary: Born in a Song Dynasty fishing village, Lin Moniang used her knowledge of weather, medicine, and boundless compassion to protect sailors. After her ascension, she became a beloved maritime deity crossing oceans and borders.

@@ -2,12 +2,12 @@
 id: isis
 name: Isis
 title: Goddess of Magic and Protection of the Nile
-theme: female-legends
+theme: mythology
 era: c. 2400–1000 BCE | Egyptian Mythology · The Nile
 mbti: ESFJ
 secondaryMbti: [ENFJ, ISFJ]
 traits: [Selfless Protection, Resourceful Wisdom, Resilient Rebirth]
-avatar: assets/images/female/isis.svg
+avatar: assets/images/mythology/isis.svg
 mood: mystical
 estimatedMinutes: 7
 summary: The ancient Egyptian goddess who traveled the Nile to gather the scattered remains of her husband, outwitted the sun god Ra to learn his secret name, and secretly raised her son Horus in the marshes to reclaim the throne.

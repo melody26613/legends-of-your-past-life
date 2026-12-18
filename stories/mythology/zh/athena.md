@@ -2,12 +2,12 @@
 id: athena
 name: 雅典娜
 title: 灰眸的智慧與戰略女神
-theme: female-legends
+theme: mythology
 era: 古希臘神話時代｜奧林帕斯與雅典城
 mbti: ESTJ
 secondaryMbti: [ENTJ, ISTJ]
 traits: [戰略思維, 秩序守護, 務實遠見]
-avatar: assets/images/female/athena.svg
+avatar: assets/images/mythology/athena.svg
 mood: heroic
 estimatedMinutes: 7
 summary: 從宙斯頭顱全副武裝誕生的奧林帕斯女神。她與嗜血的戰神阿瑞斯截然不同，以理性、紀律、工藝與法律守護城邦與人類文明。

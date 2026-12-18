@@ -2,7 +2,7 @@
 id: circe
 name: Circe
 title: Witch of Aeaea
-theme: greek-mythology
+theme: mythology
 era: Greek Mythology | Island of Aeaea
 mbti: ISFP
 secondaryMbti: [INFJ, INFP]

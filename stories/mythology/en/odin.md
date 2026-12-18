@@ -2,12 +2,12 @@
 id: odin
 name: Odin
 title: Allfather ・ God of Wisdom and Death
-theme: norse-mythology
+theme: mythology
 era: Pre-Viking Age ・ Norse Mythology｜Asgard
 mbti: INTJ
 secondaryMbti: [INFJ, ENTP]
 traits: [Farsighted, Knowledge-Seeking, Relentless]
-avatar: assets/images/norse/odin.svg
+avatar: assets/images/mythology/odin.svg
 mood: mysterious
 estimatedMinutes: 8
 summary: The chief Norse god ruling Asgard. To foresee and defy the apocalyptic fate of Ragnarök, he sacrifices his right eye and hangs from the World Tree, trading immense pain for cosmic truth through sheer rationality.

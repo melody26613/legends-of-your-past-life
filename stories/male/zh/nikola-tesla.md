@@ -2,12 +2,12 @@
 id: nikola-tesla
 name: 尼古拉・特斯拉
 title: 交流電的先知
-theme: science-pioneers
+theme: male-legends
 era: 1856–1943｜塞爾維亞裔美籍・紐約
 mbti: INTJ
 secondaryMbti: [INTP, INFJ]
 traits: [超凡想像, 系統思維, 孤高理想]
-avatar: assets/images/science/nikola-tesla.svg
+avatar: assets/images/male/nikola-tesla.svg
 mood: visionary
 estimatedMinutes: 7
 summary: 能在腦海中直接模擬整座發電廠的發明奇才，憑藉交流電系統點亮了現代文明，卻在商業算計與無線夢想之間走向孤獨的晚年。

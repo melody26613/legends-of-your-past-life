@@ -2,12 +2,12 @@
 id: vincent-van-gogh
 name: Vincent van Gogh
 title: The Painter of Burning Starry Nights
-theme: art-masters
+theme: male-legends
 era: 1853–1890 | Post-Impressionism・Netherlands / France
 mbti: INFP
 secondaryMbti: [INFJ, ISFP]
 traits: [Deep Empathy, Color Obsession, Solitary Soul]
-avatar: assets/images/art/vincent-van-gogh.svg
+avatar: assets/images/male/vincent-van-gogh.svg
 mood: melancholic
 estimatedMinutes: 7
 summary: A Dutch painter who chased light through poverty and loneliness, capturing suffering and starry skies with blazing brushstrokes. Though he sold almost nothing in his lifetime, he forever transformed the language of color in modern art.

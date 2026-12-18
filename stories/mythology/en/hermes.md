@@ -2,12 +2,12 @@
 id: hermes
 name: Hermes
 title: Swift Messenger of Olympus
-theme: greek-gods
+theme: mythology
 era: Ancient Greek Mythology｜Arcadia・Mount Olympus
 mbti: ENTP
 secondaryMbti: [ESTP, ENFP]
 traits: [Witty Debater, Endless Creativity, Cross-Boundary Communicator]
-avatar: assets/images/greek/hermes.svg
+avatar: assets/images/mythology/hermes.svg
 mood: witty
 estimatedMinutes: 7
 summary: A mischievous prodigy who invented the lyre and stole Apollo's cattle on the very day he was born, talking his way into becoming the messenger of the gods and patron of travelers and merchants.

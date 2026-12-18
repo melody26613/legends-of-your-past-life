@@ -2,12 +2,12 @@
 id: apollo
 name: Apollo
 title: God of Light and Prophecy
-theme: greek-gods
+theme: mythology
 era: Greek Mythology｜Olympus・Delphi
 mbti: ENFJ
 secondaryMbti: [INFJ, ENFP]
 traits: [Rational Order, Prophetic Insight, Artistic Inspiration]
-avatar: assets/images/gods/apollo.svg
+avatar: assets/images/mythology/apollo.svg
 mood: radiant
 estimatedMinutes: 7
 summary: Son of Zeus and Leto, the Olympian god of light, prophecy, music, and healing. He established the oracle at Delphi, defended order with his golden bow, and guided mortals with his lyre.

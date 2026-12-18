@@ -2,12 +2,12 @@
 id: julius-caesar
 name: 尤利烏斯・凱撒
 title: 羅馬共和國的終身獨裁官
-theme: empire-builders
+theme: male-legends
 era: 前100–前44｜羅馬共和國・高盧
 mbti: ENTJ
 secondaryMbti: [ESTP, ENTP]
 traits: [戰略遠見, 果斷決策, 制度重構]
-avatar: assets/images/empire/julius-caesar.svg
+avatar: assets/images/male/julius-caesar.svg
 mood: ambitious
 estimatedMinutes: 8
 summary: 征服高盧、渡過盧比孔河的羅馬統帥，以天才般的軍事謀略與大刀闊斧的改革，改寫了地中海世界的權力版圖。

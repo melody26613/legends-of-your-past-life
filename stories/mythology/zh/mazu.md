@@ -2,12 +2,12 @@
 id: mazu
 name: 媽祖（林默娘）
 title: 天上聖母・海上守護神
-theme: female-legends
+theme: mythology
 era: 960–987｜北宋・福建湄洲
 mbti: ISFJ
 secondaryMbti: [INFJ, ESFJ]
 traits: [慈悲守護, 洞察先機, 孝義篤行]
-avatar: assets/images/female/mazu.svg
+avatar: assets/images/mythology/mazu.svg
 mood: serene
 estimatedMinutes: 7
 summary: 出生於宋代湄洲漁村的少女林默娘，以觀天象、通醫理的智慧與無私慈悲守護航行者，羽化後成為跨越海洋與國界的信仰象徵。

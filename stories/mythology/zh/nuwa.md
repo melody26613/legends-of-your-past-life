@@ -2,12 +2,12 @@
 id: nuwa
 name: 女媧
 title: 煉石補天的創世之母
-theme: mythology-deities
+theme: mythology
 era: 遠古神話時代｜華夏大地
 mbti: INFJ
 secondaryMbti: [ENFJ, INFP]
 traits: [悲憫創生, 堅韌守護, 系統遠見]
-avatar: assets/images/myth/nuwa.svg
+avatar: assets/images/mythology/nuwa.svg
 mood: solemn
 estimatedMinutes: 7
 summary: 華夏神話中的人文始祖與大地之母，因不忍天地寂寥而摶土造人，更在天崩地裂之際煉五色石補天，守護蒼生。

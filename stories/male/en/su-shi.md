@@ -2,12 +2,12 @@
 id: su-shi
 name: Su Shi
 title: The Song Dynasty's Most Easygoing Renaissance Man
-theme: literary-legends
+theme: male-legends
 era: 1037–1101｜Northern Song・Kaifeng / Huangzhou
 mbti: ISFP
 secondaryMbti: [ENFP, INFP]
 traits: [Authentic & Spontaneous, Optimistic & Resilient, Aesthetic Living]
-avatar: assets/images/literary/su-shi.svg
+avatar: assets/images/male/su-shi.svg
 mood: serene
 estimatedMinutes: 7
 summary: Surviving the Crow Terrace Poetry Trial and a lifetime of exile, this Northern Song literary giant turned hardship into poetry, composing timeless masterpieces beneath the Red Cliffs of Huangzhou.

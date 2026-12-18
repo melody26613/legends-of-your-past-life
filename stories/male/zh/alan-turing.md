@@ -2,12 +2,12 @@
 id: alan-turing
 name: 艾倫·圖靈
 title: 電腦科學與人工智慧之父
-theme: science-pioneers
+theme: male-legends
 era: 1912–1954｜二戰・英國
 mbti: INTP
 secondaryMbti: [INTJ, INFP]
 traits: [邏輯破譯, 孤獨先驅, 跨越邊界]
-avatar: assets/images/science/alan-turing.svg
+avatar: assets/images/male/alan-turing.svg
 mood: thoughtful
 estimatedMinutes: 7
 summary: 在二戰的陰影下破譯德軍恩尼格瑪密碼的數學家，更奠定了現代電腦與人工智慧的理論基石，卻在時代的偏見中迎來悲劇結局。
