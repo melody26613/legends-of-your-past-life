@@ -1,164 +1,159 @@
 ---
 id: athena
 name: Athena
-title: Arbiter of the Olive Branch and Bronze Shield
-theme: mythology
-era: Age of Olympus | Greek Mythology, City of Athens
+title: Grey-Eyed Goddess of Wisdom and Strategy
+theme: female-legends
+era: Ancient Greek Mythology｜Mount Olympus & Athens
 mbti: ESTJ
 secondaryMbti: [ENTJ, ISTJ]
-traits: [Strategic Order, Strict Discipline, Guardian of Civilization]
-avatar: assets/images/mythology/athena.svg
-mood: dramatic
+traits: [Strategic Mind, Guardian of Order, Pragmatic Vision]
+avatar: assets/images/female/athena.svg
+mood: heroic
 estimatedMinutes: 7
-summary: Goddess of wisdom, strategy, crafts, and civic order. Unlike the reckless fury of Ares, she shapes the greatest civilization of Greece through cool discipline, long-term planning, and unyielding law.
-quote: Strength wins a battlefield, but only order wins the future.
+summary: Born fully armed from the head of Zeus, this Olympian goddess stands apart from the bloodthirsty Ares. She guards city-states and human civilization through reason, discipline, craftsmanship, and law.
+quote: Brute force wins only a fleeting slaughter; only order and wisdom make a city endure.
 ---
 
 ## start
-### Act I: The Salt Sea and the Olive Tree
-Ever since you sprang fully armored from the forehead of Zeus with a resounding cry, you knew your purpose was never indulgence or blind bloodshed—it was to forge clear, unshakable order out of chaos.
+### Act I: The Split Skull and the Order of Olympus
+In ancient Greek mythology, you are the child of Zeus, King of the Gods, and Metis, Goddess of Wisdom. Because a prophecy warned Zeus that "a child born of Metis will surpass his father," a fearful Zeus swallowed the pregnant Metis whole.
 
-Today, you and Poseidon stand atop the highest cliff of Attica, vying for the patronage of a rising city. King Cecrops and his citizens hold their breath below.
+Yet wisdom cannot be imprisoned. One day, tormented by a splitting headache, Zeus had Hephaestus, God of Craftsmen, strike his skull open with a divine axe—and amid golden light and thunder, **you emerged fully armored, wielding a spear and round shield, letting out a battle cry that shook heaven and earth.**
 
-Poseidon strikes the rock first with his trident. A surging spring of saltwater bursts forth—a bold display of raw power and naval ambition.
+Your bright grey eyes sweep across the gods of Olympus. This realm holds immense power, yet it is also filled with whimsy, vengeance, and chaos. Zeus needs a right hand who can uphold order and execute strategy. Newly born, how do you choose to establish your authority?
 
-Now it is your turn. You must offer a gift that proves you are the city's worthiest leader.
+> I was not born for chaos, but to make chaos bow before the rules.
 
-- [Plant your spear into dry stone, summoning an olive tree that yields food, oil, and timber] -> olive_victory
-- [Present the king with a complete legal code and defensive blueprint for an unbreakable city] -> city_blueprint
+- [Reorganize the duties of Olympus, emphasizing reason, strategy, and discipline] -> god_of_strategy
+- [Leave the temple to observe the mortal world, considering how gods can truly help humanity build civilization] -> watch_mortals
 
-## olive_victory
-### Act II: The First Cornerstone of Civilization
-The emerald olive tree spreads its branches against the dry wind. Calmly, you address the people: "Saltwater cannot irrigate your fields or feed your children. This tree will give you nourishment, light, and the wealth of trade."
+## god_of_strategy
+### Act II: First Clash with Ares, God of War
+Soon after, a conflict erupts between mortal city-states. Your half-brother—**Ares**, God of War—eagerly gears up for battle. In Greek mythology, Ares represents the **bloodshed, frenzy, and pure destruction** of war, whereas you are entrusted with **tactics, defense, and righteous warfare**.
 
-The king and citizens cheer and choose you without hesitation. From this day forward, the city bears your name: Athens.
+On the battlefield, Ares roars as he drives soldiers into reckless charges. Casualties mount on both sides, and even civilian farmlands burn. Zeus frowns and asks how you would handle the situation.
 
-Poseidon retreats to the sea in bitter fury, muttering dark threats. Yet you do not linger over victory. Immediately, you plan the Acropolis fortifications, organize courts of law, and teach weaving and crafts—channeling raw energy into an orderly system.
+- ["Brute force is inefficient." Design a disciplined formation to teach mortals how to defend their homes at minimal cost] -> contest_announcement
+- ["Rules must come before the sword." Publicly challenge Ares and demand that Olympus establish boundaries for war] -> contest_announcement
 
-Soon, however, a sharp rumor reaches you: a mortal girl named Arachne stands in the market boldly boasting that her weaving surpasses yours, refusing to credit any god for her gift.
+## watch_mortals
+### Act II: Sparks of the Mortal World and the First City
+You leave dazzling Olympus and walk along the coast of Attica in Greece. At this time, humans have just learned to use fire, yet they lack organization and skill—they do not know how to farm or weave efficiently, and against beasts and bandits they can only scatter and flee.
 
-- [Visit her workshop in disguise, giving her one last chance to show humility and respect the divine order] -> arachne_test
-- [Treat it as open defiance of civic authority and descend at once to challenge her to a public contest] -> arachne_contest
+You realize that handing out mere miracles only makes mortals dependent; true help lies in teaching them **systematic knowledge and institutions**. Disguised as an old woman, you teach the women to weave and spin, and demonstrate how to craft sturdy pottery and farm tools. Your pragmatism and clarity soon draw the attention of **Poseidon**, God of the Sea.
 
-## city_blueprint
-### Act II: A Model of Efficiency and Order
-The citizens are awed by your rigorous design. Under your guidance, Athens rapidly evolves from scattered villages into a disciplined powerhouse—assemblies, workshops, and hoplite phalanxes operating smoothly like bronze clockwork.
+- [Explain your long-term plan and vision for this rising city to Poseidon] -> contest_announcement
+- [Hold off on arguing for now, quietly noting that this dry land is well-suited for growing olive trees] -> contest_announcement
 
-Yet wherever order rises, defiance follows. A gifted weaver named Arachne begins mocking the temples openly: "I need no prayers and no rules written by gods! My hands weave tapestries that leave Olympus in shame."
+## contest_announcement
+### Act III: The Contest for a City
+A promising new city-state has risen in Attica, and it needs an Olympian patron. Aside from you, your hot-tempered uncle **Poseidon**, Lord of the Sea and Earthquakes, has also set his sights on it.
 
-Young citizens linger to laugh, and a hairline crack appears in the city's respect for authority.
+To keep a divine feud from destroying the mortal world, you both agree to let **the citizens and their first king, Cecrops**, act as judges: whoever offers **"the most useful gift"** will have the city named after them.
 
-- [Swallow your irritation and visit her disguised as an old woman to warn her gently about limits] -> arachne_test
-- [Accept her challenge—only a decisive victory in public view will keep order intact] -> arachne_contest
+Poseidon strikes first. He raises his trident and smashes it into the rock of the Acropolis. A fissure cracks open, and a surging spring bursts forth (in another version, he gifts the warhorse, symbol of strength and battle). Yet when the eager citizens scoop up the water to drink, they find it is **salty, bitter seawater**.
 
-## arachne_test
-### Act III: Threads of Hubris
-Cloaked in tattered gray, you step into Arachne's workshop as a white-haired old woman. Her silk threads truly shimmer like drifting mist, yet her eyes gleam with contempt and pride.
+Now, every eye turns to you.
 
-You speak softly: "Child, talent is worth honoring, but humility before the gods and proper order ensures it endures."
+- [Drive your spear into the rock and plant Greece's first olive tree, offering oil, timber, and food] -> olive_gift
+- [Promise the citizens that beyond a sacred gift, you will establish written laws and a civic council] -> law_gift
 
-Arachne scoffs and waves you away. "Mind your own business, old woman! If Athena dares to face me, let her come prove it herself!"
+## olive_gift
+### Act IV: The Birth of Athens and Its Trials
+You tap the ground lightly with your spear, and a lush **olive tree** heavy with dark green and purple fruit rises from the rock.
 
-You straighten slowly. The gray cloak dissolves into gleaming bronze armor as your golden spear strikes the stone floor. Instant silence swallows the room.
+In a calm, clear voice, you explain to the crowd: "Seawater cannot be drunk, and warhorses bring only endless strife; but this olive tree will give you **oil for your lamps, food for your tables, timber for your homes, and wealth through trade with other cities.**"
 
-- [Hold a fair contest, yet strictly decree afterward that her disrespect must face punishment] -> spider_punishment
-- [Acknowledge her undeniable mastery and spare her human form while giving her a stern warning] -> respect_talent
+This deeply practical, far-sighted proposal wins unanimous approval. The king declares you the victor, and the city is named **"Athens"**—destined to become the cradle of Greek civilization and democracy.
 
-## arachne_contest
-### Act III: Olympian Glory and Mortal Flaws
-Two looms stand side by side in the public square. You weave grand, stately scenes of the twelve Olympians in glory—and the grim fate of mortals who dare defy them. Every thread reinforces the truth of order and reverence.
+Yet becoming a patron goddess is only the beginning. Soon, a ten-year war sweeps across the Aegean Sea—the **Trojan War**. Among the impatient Greek commanders, your eyes settle on the resourceful king of Ithaca, **Odysseus**.
 
-Yet when you glance at Arachne's loom, your brow tightens. Her craftsmanship is flawless—but her tapestry depicts the scandals, deceits, and abuses committed by Zeus, Poseidon, and the other gods against mortal women.
+- [Guide Odysseus from behind the scenes, helping him devise the Trojan Horse to end the long war] -> trojan_strategy
+- [Grow weary of mortal pride and chaos; focus solely on guarding order and craft within Athens] -> stay_athens
 
-A hushed gasp ripples through the crowd. This is no longer a mere contest of skill; it is a public mockery of divine authority.
+## law_gift
+### Act IV: The Price of Order and Mortal Pride
+Your speech shows the citizens a blueprint for prosperity, and they cheer as they dedicate the city to you. Under your protection, Athens rises swiftly into a center of art, philosophy, and law; even your sacred bird, the **owl**, becomes an enduring emblem of reason and wisdom.
 
-- [Tear down the defiant tapestry and transform her into a spider condemned to weave forever in dark corners] -> spider_punishment
-- [Restrain your anger—destroy the offending cloth, yet permit her to keep her human life and form] -> respect_talent
+Yet as a guardian of order, nothing troubles you more than **arrogance and overstepping one's bounds (hubris)**. One day, a mortal girl named **Arachne** boasts that her weaving surpasses yours—and brazenly depicts the scandals and failures of the gods in her tapestry. Citizens gather in crowds, waiting to see how this notoriously strict goddess will respond.
 
-## spider_punishment
-### Act IV: The Price of Discipline
-You sprinkle dark aconite juice across Arachne. Her body shrinks rapidly, arms dividing into eight slender legs. "Since you love spinning threads so dearly, you and your line shall hang in the corners weaving forever."
+- [Accept her challenge, then deliver a stern lesson under divine rules to preserve the boundary between gods and mortals] -> arachne_trial
+- [Set aside divine pride, calmly acknowledge her skill, and appoint her chief artisan of the temple] -> mercy_choice
 
-No one in the plaza dares question divine order again. With cool decisiveness, you preserve the hierarchy and discipline of the city.
+## trojan_strategy
+### Act V: Shadow of the Horse and the Long Voyage Home
+Guided by your strategy, the Greek army feigns retreat and leaves behind a giant hollow wooden horse. The Trojans take the bait and haul it inside their walls, ending a ten-year siege in a single night.
 
-Yet as you return to the Acropolis wiping dust from your bronze shield, thunderous war drums echo across the Aegean Sea—the Trojan War has erupted. For ten long years, Agamemnon's Greek alliance has besieged the fortified city without success.
+Yet victory brings human excess. Some Greek warriors loot temples and desecrate priests after the city falls, violating the very "discipline of war" you cherish most. Meanwhile, your protégé Odysseus angers Poseidon on his voyage home and is forced to wander the seas for ten long years in despair.
 
-- [Back the clever strategist Odysseus and design the Trojan Horse to end the war decisively] -> troy_strategy
-- [Feel a lingering sting from Arachne's tapestry and begin questioning whether Olympus's rules are always just] -> question_authority
+High atop Olympus, you must decide how to wield your authority:
 
-## respect_talent
-### Act IV: Measure Beyond Punishment
-Taking a slow breath, you lower your spear. Though her tongue was reckless, the truth woven into her tapestry is difficult to deny—the gods of Olympus often break the very laws they demand mortals keep.
+- [Uphold divine order: punish the unruly looters, and argue in the Olympian council for a fair ruling to bring Odysseus home] -> ending_myth
+- [Conclude that mortals cannot be bound by rules alone; step back gradually and let humanity bear the weight of building democracy] -> ending_democracy
 
-Coldly, you warn her: "Skill does not grow greater through arrogance. Remember your place." Turning away, you leave the citizens staring after a figure both stern and deeply respected.
+## stay_athens
+### Act V: A Golden Age Behind High Walls
+You stay out of the bloodshed at Troy and pour your energy into building the Athenian Acropolis. You oversee architects raising the grand Parthenon, standardize weights and measures in the marketplace, and ensure every merchant ship leaving Piraeus honors fair trade contracts.
 
-Soon afterward, the fires of the Trojan War rage across the sea. Ten years of stalemate drain Greece's strength and treasury. Your gaze settles on the sharpest tactical mind in the Greek camp: Odysseus.
+Athens grows into the wealthiest, most orderly city-state in Greece—yet the chaotic, warring kingdoms around it begin eyeing this shining jewel with envy.
 
-- [Hand Odysseus the blueprint of the Trojan Horse to secure victory with maximum efficiency] -> troy_strategy
-- [Wonder whether true order might be achieved through negotiation rather than deceit and slaughter] -> question_authority
+- [Answer the Athenians' plea, raise your shield once more, and guide the city through history's glory and trials with defensive strategy] -> ending_myth
+- [Lay down divine intervention altogether, entrusting governance and wisdom entirely to Athens' philosophers and citizens] -> ending_democracy
 
-## troy_strategy
-### Act V: The Wooden Horse and the Ashes
-Guided by your strategy, the Greeks build a colossal wooden horse and feign retreat. Blinded by premature celebration, the Trojans haul the trap straight through their own gates.
+## arachne_trial
+### Act V: Threads Woven into Fate
+The weaving contest begins. You weave a solemn scene of the gods upholding order and doling out justice; Arachne weaves the harsh reality of divine lust and unfairness. Her craftsmanship is flawless, forcing you to realize for the first time that "the rules themselves" can sometimes be twisted by the powerful.
 
-That night, flames swallow the sky. A mighty fortress that stood unbroken for a decade collapses in one calculated stroke.
+As the crowd holds its breath for your verdict, you must make the final call:
 
-Ares laughs madly in the bloodshed, yet you calmly lower your spear. This war has spent enough resources. Now, you must efficiently restore order—guiding Odysseus safely home and setting the Greek world back on track.
+- [Uphold the majesty of divine order: transform her into a spider doomed to weave forever, while reminding yourself to remain ever fair] -> ending_myth
+- [Break the old rule that "gods are always right"; honor her talent and set a new standard of respect for mortal craftspeople] -> ending_mercy
 
-- [Stand forever as the eternal symbol of wisdom, civilization, and decisive victory] -> ending_myth
-- [Gaze over Troy's ruins and wonder whether wisdom might have forged a less destructive ending] -> ending_peace
+## mercy_choice
+### Act V: A Glimmer of a New Order
+When you calmly help Arachne to her feet and praise her unmatched skill, the entire Athenian square falls silent. Even Zeus peers down through the clouds in surprise—the fiercely upright grey-eyed goddess has chosen mercy over punishment.
 
-## question_authority
-### Act V: Reflections of the Owl
-Your sacred bird—the owl of clear sight and discernment—settles quietly upon your shoulder.
+Arachne sheds tears of humility. She vows to abandon arrogance and offers to weave vast tapestries recording Athens' laws and history.
 
-For the first time since your birth, you step outside the role of enforcing rules to examine the rules themselves. You have safeguarded Athens's prosperity, yet across long myths you also tolerated cruel costs in the name of the greater order.
-
-Night wind brushes the stone pillars of the Acropolis, carrying the distant hum of citizens weaving, debating, and singing in peace.
-
-- [Commit to shaping Athens into a city ruled by rational debate and law rather than blind obedience] -> ending_reform
-- [Remain convinced that firm authority and strict discipline are civilization's only safeguard] -> ending_myth
+- [Use this mercy as a starting point to redefine the relationship between Olympus and humanity] -> ending_mercy
+- [Establish the principle that "mortals can earn respect through skill and self-discipline," ushering in an era of human self-rule] -> ending_democracy
 
 ## ending_myth
-### Ending: Eternal Ruler of Shield and Olive (Mythological Path)
-<!-- ending: true, badge: Mythological Path, historical: true -->
-You are the most reliable—and most commanding—strategist of Greek myth. Unlike the reckless fury of Ares, your wars carry clear objectives and precise calculation. Unlike other capricious deities, you place civilization and order above all else.
+### Ending: Eternal Guardian of the Parthenon (Mythological Mainline)
+<!-- ending: true, badge: Mythological Mainline, historical: true -->
+You fulfill your calling as the pillar of Olympian order. With the olive tree you win Athens; on the battlefield you counter Ares' fury with reason; and in the Olympian council you fight for Odysseus' right to return home, serving as the steadfast mentor behind heroes like Perseus, Heracles, and Odysseus.
 
-The Parthenon gleams atop Athens for centuries as mortals gaze upon your shield and olive branch. They respect your discipline and cherish your wisdom—for it is your unyielding standard that allowed humanity to build great cities amid a chaotic world.
+For millennia, people looking up at the Parthenon on the Acropolis have remembered the grey-eyed goddess. Neither fragile with romance nor reckless with divine power, she used composure, discipline, craft, and justice to build the framework of civilization inside a chaotic mythological world.
 
-#### How She Shaped Mythology
-- **Embodiment of Strategy and Civilization**: Athena governs wisdom, crafts, and strategic warfare, serving as the decisive mastermind behind the Greek victory at Troy.
-- **Arachne and Cosmic Hierarchy**: Her stern judgment against mortals who challenge divine authority reflects ancient Greek warnings against hubris.
-- **MBTI Perspective (ESTJ)**: She exemplifies classic ESTJ traits—goal-oriented, efficient, disciplined, and decisive, willing to make cool-headed choices to preserve long-term stability.
+#### How She Shaped History and Culture
+- **Symbol of Athens and Democracy**: In ancient Greece, Athena was not merely a patron goddess, but the embodiment of civic law and order; Athens' council on the Areopagus was said to have been founded by her own hand.
+- **Rational Warfare and Strategy**: The Greeks deliberately distinguished the brutal Ares from the rational Athena, laying the foundation for Western military thought centered on strategy, discipline, and legitimacy.
+- **Wisdom and the Owl**: Her sacred bird, the owl, remains a classic emblem of wisdom, learning, and truth in universities, libraries, and philosophy worldwide.
 
-#### Further Reading
-- Classical Text: Ovid, *Metamorphoses* (The Tale of Arachne)
-- Classical Text: Homer, *The Odyssey*
+#### Further Reading & References
+- Ancient Greek Epic: *The Odyssey* by Homer (depicting Athena guiding Odysseus home)
+- Mythological Text: *Metamorphoses* by Ovid (recording the weaving contest with Arachne)
 
-## ending_reform
-### Ending: Dawn of Reason and Law (Extension Path)
-<!-- ending: true, badge: Civic Reform Path, historical: false -->
-This time, you did not reserve your wisdom solely for wooden siege horses or punishing proud mortals. Beneath the Acropolis, you establish the first court where citizens debate openly and rule by written law.
+## ending_democracy
+### Ending: Returning the Torch to the Citizens (Alternate Line)
+<!-- ending: true, badge: Historical What-If, historical: false -->
+Standing on the steps of the Parthenon, you watch the citizens of Athens below fiercely debating laws and budgets in the agora.
 
-You tell the city: "Gods may falter and kings grow old, yet law forged through reason and shared consent carries civilization furthest." Athens becomes not merely a city protected by a goddess, but the cradle of Western democracy and philosophy.
+You finally understand that the finest order is not imposed from above by gods, but forged when mortals learn to **make their own rules and bear their own consequences**. So you lower your gleaming spear, transform your wisdom into scrolls in libraries, tools in artisans' hands, and pottery shards cast as votes, and quietly step out of the spotlight.
 
-#### How She Shaped Mythology
-- In Aeschylus's tragedy *The Eumenides*, Athena formally establishes the court of the Areopagus, replacing blood vengeance with structured legal trials.
-- This path expands her foresight as an institution builder, evolving from strict authority to civic law.
+The Age of Myth draws to a close—yet beneath your watchful gaze, humanity's age of reason and democracy rises.
 
-#### Further Reading
-- Classical Text: Aeschylus, *The Eumenides*
+#### How She Shaped History and Culture
+- In real history, Athens did indeed evolve from divine and aristocratic rule into the ancient world's most celebrated direct democracy.
+- This path echoes Athena's deepest trait: she is not a ruler seeking total control, but the ultimate mentor teaching humanity how to build order for itself.
 
-## ending_peace
-### Ending: The Unburned Olive Branch (What-If Path)
-<!-- ending: true, badge: What-If Path, historical: false -->
-In this alternate myth, facing ten years of bloody stalemate at Troy, you withheld the blueprint of the Trojan Horse. Instead, you brought the wisest leaders of both sides to a stern, relentless negotiation table before either kingdom bled dry.
+## ending_mercy
+### Ending: Wisdom Softer Than Divine Law (Extended Virtue Line)
+<!-- ending: true, badge: Virtue Extended, historical: false -->
+In the original myth, proud Arachne was turned into a spider; yet through your choice, you prove that **true strength and discipline do not need fear or harsh punishment to endure.**
 
-Poets might lose a grand tragedy without the burning of Troy—yet across the Aegean fields, countless young soldiers return home alive to harvest the olives. That, after all, was the truest promise of the tree you planted first.
+By making room for mercy and respect for individual talent inside reason and law, Athens enjoys an unprecedented cultural flowering. Artisans no longer fear surpassing the gods, and scholars dare to question old dogma. You remain the sharp-eyed, spear-bearing ESTJ guardian—only now, your shield protects not just the city walls, but humanity's courage to reach beyond its limits.
 
-#### How She Shaped Mythology
-- In traditional myth, Athena fiercely backed Troy's destruction after Paris failed to award her the golden apple of beauty.
-- This alternate path imagines an Athena who sets aside personal pride to pursue pure efficiency and preservation.
-
-#### Further Reading
-- Cultural Study: Athena and Civic Religion in Ancient Greece
+#### How She Shaped History and Culture
+- Many tragedies in Greek mythology stem from divine jealousy and harsh punishment toward mortals (such as Arachne and Medusa).
+- This ending shows how a strict guardian of order who learns to blend empathy with openness can turn rigid rules into a force that truly drives civilization forward.

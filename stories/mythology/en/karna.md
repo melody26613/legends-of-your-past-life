@@ -1,143 +1,139 @@
 ---
 id: karna
 name: Karna
-title: The Fated Son Beneath Golden Armor
-theme: mythology
-era: Epic Era | Indian Mythology, Battlefield of Kurukshetra
+title: Son of the Sun | King of Charity
+theme: tragic-heroes
+era: Ancient Indian Mythology｜Mahabharata
 mbti: INFJ
-secondaryMbti: [ISFJ, INFP]
-traits: [Unwavering Loyalty, Compassionate Solitude, Acceptance of Fate]
-avatar: assets/images/mythology/karna.svg
-mood: dramatic
-estimatedMinutes: 7
-summary: Son of the sun god Surya and Princess Kunti, born with divine golden armor and earrings yet cast into a river at birth. Facing cruel caste prejudice, he stands torn between loyalty to his one true friend Duryodhana, his newly revealed bloodline, and the courage to forge his own peace.
-quote: Fate stole my birthright and my glory, yet it can never steal my loyalty to a promise.
+secondaryMbti: [ISFJ, ENFJ]
+traits: [Ultimate Devotion, Tragic Compassion, Unwavering Loyalty]
+avatar: assets/images/myth/karna.svg
+mood: tragic
+estimatedMinutes: 8
+summary: Abandoned at birth, the son of the Sun God rises from a charioteer's foster home to become one of the greatest archers of his era. Even knowing his cruel fate and the war's end, he chooses to fulfill his vows with his blood and boundless generosity.
+quote: Fate decreed my humble birth, but who I become is decided by my own hands.
 ---
 
 ## start
-### Act I: The Basket on the River and the Tournament Scorn
-For as long as you can remember, your life has been shaped by a quiet contradiction.
+### Act I: Humiliation at the Arena and a Crown
+The great kingdom of Kuru in ancient India is holding a grand martial arts tournament. The princes display astonishing archery on the field, especially the third prince, Arjuna, hailed as the "greatest archer alive." His arrows strike like a torrential storm, earning thunderous applause.
 
-Your adoptive father Adhiratha, a gentle charioteer, pulled you from a floating basket on the river and raised you with unconditional love. Yet gleaming seamlessly against your skin are the **golden armor (Kavacha) and earrings (Kundala)**—sacred gifts fused to your flesh by the sun god Surya himself.
+At this moment, clad in **golden armor and earrings** born into your very flesh and shining like the sun, you stride into the arena. You are the illegitimate son of the Sun God Surya and Queen Kunti. Fearing rumors of an unwed birth, your mother placed you in a basket and set you adrift down a river, where a humble charioteer (Suta) couple found and raised you.
 
-You trained harder than any royal prince. Yet during the grand tournament to crown the greatest archer in the realm, when you stepped forward to challenge Prince Arjuna, the noble crowd erupted in scorn: "How dare a mere charioteer's son challenge a Kshatriya prince?"
+You publicly demonstrate divine skills rivaling Arjuna's and even challenge him to a one-on-one duel. However, the master overseeing the ceremony coldly interrupts you: "How can a prince fight a commoner of unknown origin? State your royal lineage!"
 
-In that crushing moment of humiliation, a young prince stepped forward from the stands: Duryodhana. Removing a gleaming crown, he named you King of Anga and declared you his closest friend.
+The crowd erupts in laughter. Just as you grip your bow in burning humiliation, the eldest prince, Duryodhana, steps forward and places a crown upon your head, announcing loudly: "If only a king may fight Arjuna, then I hereby crown him the King of Anga!"
 
-- [Accept the crown and his unwavering support gratefully, vowing lifelong loyalty to Duryodhana] -> oath_loyalty
-- [Notice the fierce ambition hidden behind Duryodhana's eyes—knowing this debt will carry a heavy cost, yet accepting cautiously] -> guarded_alliance
+> No one knows your true bloodline, and no one has asked about your dreams. Yet in this moment, Duryodhana has given you the very first dignity of your life.
 
-## oath_loyalty
-### Act II: An Unbreakable Vow and the Disguised Brahmin
-Duryodhana gave you dignity, a kingdom, and your very first true friend. From that day onward, you became the strongest shield and sharpest arrow of the Kaurava camp.
+- [Kneel on one knee and vow to Duryodhana: "From this day on, I ask only for your friendship in life and death."] -> vow_to_duryodhana
+- [Silently accept the crown, telling yourself inside: "I must never forget that I come from a charioteer's home."] -> remember_roots
 
-Yet as hatred between the Kauravas and the Pandavas deepens into the looming Great War of Kurukshetra, no one sees the truth more clearly than you: Duryodhana is flawed, proud, and reckless. Still, whenever you remember the one voice that defended you before a mocking crowd, you know you can never walk away.
+## vow_to_duryodhana
+### Act II: The Point of No Return
+Duryodhana embraces you tightly, treating you as his most trusted brother from that day forward. Yet deep down, you know clearer than anyone that the conflict between the two factions of the Kuru clan—the Kauravas led by Duryodhana and the Pandavas led by Arjuna and his four brothers—is like dry tinder, bound to ignite a war that destroys everything.
 
-One dawn, standing waist-deep in the Ganges praying to the rising sun, an elderly Brahmin approaches and asks for alms. Quietly, you realize he is Indra—Arjuna's divine father—in disguise.
+What makes you even lonelier is that despite your unmatched martial prowess, you constantly face rejection due to your birth. Even Drona, the greatest weapons master of the age, refused to take you as a student. To master the "Brahmastra," a forbidden weapon capable of rivaling the gods, you disguised yourself to study under the sage Parashurama. When an insect bit deeply into your thigh and you refused to move—fearing you would wake your sleeping master—he saw through your disguise, realizing you were not a Brahmin (priestly caste).
 
-- ["My vow refuses no one who asks." Carve away your own golden armor and earrings without hesitation] -> strip_armor
-- [Smile calmly, acknowledge his disguise, and offer the armor in exchange for a weapon worthy of the coming storm] -> bargain_armor
+In a fit of rage, the sage placed a vicious curse upon you: **"At the most crucial moment of your life, you will completely forget how to summon your strongest mantra!"**
 
-## guarded_alliance
-### Act II: Lucid Solitude by the River
-You accepted the throne of Anga, yet you never allowed glory to blind your eyes. Sooner than anyone in the Kaurava court, you saw how Duryodhana's pride and envy would inevitably drag the entire realm into ashes.
+- [Calmly accept the curse, believing your own will and pure archery can still protect Duryodhana] -> indra_begs
+- [Try to repeatedly rehearse the mantra in your mind, hoping to find a sliver of hope against fate's curse] -> indra_begs
 
-More than once you tried to counsel him gently toward peace, only to be met with his impatient laugh: "Karna, so long as you stand beside me, no one can defeat us!"
+## remember_roots
+### Act II: Silent Charity and the Shadow of the Curse
+Though now the King of Anga, you still pray to the sun every morning and maintain a vow famous throughout all of India: **"If anyone begs anything of me during my morning prayers, whatever it may be, I will never refuse."**
 
-One morning during your prayers by the Ganges, the disguised thunder god Indra approaches, softly asking for the golden armor and earrings fused to your flesh.
+This vow earned you the title "King of Charity (Daanveer)," yet it also burdened you with profound solitude. In a world strictly divided by the caste system, no one truly understands your compassion. To protect Duryodhana and yourself from constant oppression, you disguised yourself to learn the "Brahmastra" from the hermit Parashurama.
 
-- [Knowing losing your armor seals your doom, still carve it away freely for the sake of your vow] -> strip_armor
-- [Meet Indra's gaze calmly and ask for an equal trade: a celestial weapon for your divine shield] -> bargain_armor
+However, when your true identity was exposed, your master laid a cruel curse upon you: "When you face your mortal enemy in your most desperate hour, the ultimate mantra you learned will vanish from your mind."
 
-## strip_armor
-### Act III: The Bloodstained Gift and a Belated Truth
-The blade slices cleanly against your skin as blood warms the riverbanks. With your own hands, you peel away the indestructible armor and earrings gifted by the sun god and lay them at Indra's feet.
+You know the gears of fate have begun to turn without mercy.
 
-Shaken deeply by your courage and generosity, Indra refuses to leave without offering a gift in return: the **Vasavi Shakti**—a divine dart usable only once, yet capable of slaying any mortal or god.
+- [Harbor no resentment, devoting more time to inner cultivation and daily charity] -> indra_begs
+- [Privately warn Duryodhana that this coming war will likely have no true winners] -> indra_begs
 
-On the very eve of war, another unexpected figure approaches along the river: Kunti, mother of the five Pandava brothers. Trembling in tears, she reveals a secret buried for decades: "Karna... you are my eldest son."
+## indra_begs
+### Act III: Morning Charity Carved from Flesh
+The Kurukshetra War is finally on the brink of eruption, drawing in nearly every kingdom of ancient India.
 
-- [Lift your weeping mother gently, yet vow firmly that you will never betray Duryodhana's friendship] -> final_choice_loyal
-- [Feel a deep exhaustion stir within you—wondering for the first time whether setting aside vengeance could save everyone] -> peace_crossroads
+On the eve of battle, your biological father—the Sun God Surya—appears in your dream to warn you: "Arjuna's divine father, **Indra**, King of the Gods, will disguise himself as a poor Brahmin tomorrow morning. During your prayers, he will beg for the **golden armor and earrings** born with you! Once you lose them, you will no longer be invincible. Do not give them to him!"
 
-## bargain_armor
-### Act III: The Divine Dart and a Mother's Tears
-Indra pauses briefly before nodding with a wry smile, dropping his disguise. Calmly, you carve away your golden armor and earrings in exchange for the peerless dart, the Vasavi Shakti.
+The next morning, as you finish your prayers by the Ganges River, a ragged old man indeed shuffles toward you, his eyes fixed on your gleaming chest plate. "Great King of Charity," he says, "please grant me the golden armor and earrings upon your body."
 
-That very night, as you wipe the cool sheen along the weapon's edge beside the river, Kunti steps trembling from the trees and kneels before you—revealing the secret you waited a lifetime to hear: you are not an orphan of the river, but her eldest son, elder brother to Arjuna himself.
+The breeze around you seems to freeze. You know who he is, and you know that giving up this armor means handing over your own life.
 
-Watching her tears spill over the sand, your grip on the weapon briefly shakes.
+- [Draw your dagger and, with a smile, carve the golden armor and earrings from your own flesh to give to him] -> cut_armor
+- [Try to bargain with the old man: "I can give you countless cattle, gold, and land—please leave only this armor."] -> refuse_first
 
-- [Offer her one sorrowful vow: you will remain loyal to Duryodhana, yet spare her other four sons aside from Arjuna] -> final_choice_loyal
-- [Propose one bold meeting before dawn—facing Arjuna and Krishna honestly as both eldest brother and King of Anga] -> peace_crossroads
+## cut_armor
+### IV Act: The God-King's Remorse and the Eve of War
+Blood streams down your chest, yet there is not a trace of hatred on your face—you do not even furrow your brow.
 
-## final_choice_loyal
-### Act IV: The Chariot Wheel in the Mud
-The seventeenth day of Kurukshetra burns fiercely. Named commander of the Kaurava army, your chariot flashes across the field like golden lightning.
+Indra, King of the Gods, is completely overwhelmed by your nobility and generosity. Revealing his true form, he speaks in both shame and awe: "Karna, your radiance surpasses even your father, the Sun. To repay your charity, I grant you the 'Vasavi Shakti' (Spear of Indra)—it is invincible and even gods cannot withstand it, though it may only be used once."
 
-At last you meet Arjuna face to face. Yet in that decisive instant, old curses strike simultaneously: your left chariot wheel sinks deep into soft mud, and the sacred mantra to summon your greatest celestial weapon slips suddenly from your mind.
+On your way back to camp carrying the divine spear, a veiled woman stops you. She is the mother of the five Pandava brothers, and also the birth mother who abandoned you—**Kunti**.
 
-Leaping down from the chariot, you strain with all your might to lift the heavy wheel. You are completely defenseless. Behind Arjuna, Lord Krishna urges him coldly to draw his bowstring.
+Through streaming tears, she reveals the secret hidden for decades: "Arjuna, Yudhishthira... they are all your younger brothers! Please return to your brothers' side. If you wish it, you are the true eldest son and rightful king of this land!"
 
-- [Calmly remind Arjuna of the warrior's code, then straighten your shoulders and meet the arrow with quiet dignity] -> ending_myth
-- [Lower your bow at the final breath, closing your eyes to entrust your honor and love to Surya] -> ending_myth
+> So the "dignity" and "bloodline" you searched for your entire life are finally revealed in the cruelest way imaginable.
 
-## peace_crossroads
-### Act IV: The Last Conversation Before Dawn
-You do not wait for the war drums. Through the mist before sunrise, you walk unarmed into the Pandava camp to face Arjuna, eldest brother Yudhishthira, and Krishna—who sees all things clearly.
+- [Gently wipe away her tears and refuse to betray Duryodhana, but promise: "I will not kill the other four brothers; I will only fight Arjuna to the death."] -> final_battle
+- [Your heart is torn apart, but thinking of Duryodhana's trust, you turn back to camp, burying the truth forever] -> final_battle
 
-Inside the tent, even the candle flames hold still. When you speak plainly of your true birth—and admit you will neither betray Duryodhana for a crown nor wish to see brothers slaughter one another—Yudhishthira's eyes fill instantly with tears: "Elder brother... if you simply speak the word, the throne is yours by right!"
+## refuse_first
+### Act IV: An Unbreakable Vow and a Mother's Confession
+The old man shakes his head stubbornly: "I do not want gold, nor land. I want only the armor upon your body."
 
-Even Arjuna slowly lowers his mighty bow, Gandiva.
+You let out a deep sigh. You have long seen through the nature of this game, yet you still choose to stay true to your own principles. You draw your dagger and carve away the golden armor and earrings born into your flesh.
 
-Krishna smiles quietly. "The wheel of history rarely halts for one man, Karna. Yet tonight, the choice rests in your hands."
+Humbled by your soul, Indra grants you a one-time, unstoppable divine weapon, the "Spear of Indra," before departing. Yet an even greater emotional storm follows—by the Ganges, Queen Kunti, who has been silently watching you, finally confesses: **You are her firstborn son, the elder brother of the five enemy princes!**
 
-- [Refuse the crown, yet step forward as eldest brother to broker peace between both sides before a single arrow flies] -> ending_reconcile
-- [Realize this hatred cannot be healed by force alone—lay down your armor and vanish quietly into the Himalayas] -> ending_renounce
+She kneels before you, begging you to stop this war of brothers fighting brothers.
 
-## ending_myth
-### Ending: The Solitary Sun of the Battlefield (Mythological Path)
-<!-- ending: true, badge: Mythological Path, historical: true -->
-Arjuna's arrow pierces your chest. In your final breath, as you fall across the dusty earth of Kurukshetra, the quiet warmth of the sun covers your face.
+- [Gently help your mother up: "If I defect now, the world will call me a coward. But I promise that when this war ends, you will still have five living sons."] -> final_battle
+- [Hold back your tears and vow that even knowing you are the eldest, you will fulfill Duryodhana's final dream] -> final_battle
 
-You knew this war could not be won—yet you spent your entire life honoring gratitude, loyalty, and boundless generosity. In the vast sweep of the *Mahabharata*, you claimed no crown and no easy birthright, yet you won a dignity of soul that moved even the gods.
+## final_battle
+### Act V: Sunset over Kurukshetra and the Sunken Wheel
+On the seventeenth day of the great war, casualties are devastating on both sides. Forced earlier to save your allies from crisis, you already used up the "Spear of Indra"—the only weapon guaranteed to kill Arjuna. Now, on the blood-soaked field of Kurukshetra, you finally face your mortal rival—and younger brother—Arjuna in a final duel.
 
-#### How He Shaped Mythology
-- **India's Most Tragic Hero**: Throughout the *Mahabharata*, Karna embodies noble character standing unbroken against a doomed destiny.
-- **Daanveer (The Greatest Giver)**: Stripping away his own divine armor to uphold his vow made him an eternal symbol of selfless generosity in South Asian culture.
-- **MBTI Perspective (INFJ)**: He reflects deep INFJ traits—an unbending inner moral compass, clear intuition of tragic outcomes, profound empathy, and quiet willingness to sacrifice himself for those he chose to stand beside.
+Divine arrows collide in the sky in bursts of thunder and fire, darkening the heavens and earth. Yet at the very peak of the battle, **the left wheel of your chariot suddenly sinks deep into the mud** (another curse laid upon you by the Earth Goddess long ago).
 
-#### Further Reading
-- Classical Text: *The Mahabharata* (Karna Parva)
+As you leap down from the chariot, straining with both hands to lift the heavy wheel, horror strikes you—your mind is completely blank. Master Parashurama's curse has come true: you have completely forgotten the mantra to summon the "Brahmastra"!
 
-## ending_reconcile
-### Ending: Oath of Brothers at Dawn (What-If Path)
-<!-- ending: true, badge: What-If Path, historical: false -->
-In this gentler alternate myth, you refuse to let prophecy write the final line. Taking Yudhishthira by one hand and Duryodhana by the other beneath the first light of morning, you lay bare every buried truth and quiet ache in the open sun.
+Standing unarmed and covered in mud beside your chariot, Arjuna raises his divine bow from across the field.
 
-"If I must spill the blood of either side to prove my loyalty," your voice falls calm and steady, "then I would rather hold nothing at all."
+- [Look straight at Arjuna and his charioteer, Krishna, shouting: "By the laws of warriors, you must not attack an unarmed enemy fixing his chariot!"] -> ending_history
+- [Abandon all excuses and curses, calmly opening your arms to welcome the final sunset of your life] -> ending_history
+- [What if, in that moment when Kunti revealed the truth, you had chosen a different path...? (Unlock If-Route)] -> ending_if
 
-Silence settles over two vast armies poised for slaughter. Krishna smiles faintly and waves away the gathering storm clouds. The war meant to claim millions transforms instead into a hard, honest council over land and honor. You did not become a lonely martyr—you found a quieter, braver way to protect everyone you loved.
+## ending_history
+### Ending: Where the Sun Sets (Historical Mainline)
+<!-- ending: true, badge: Historical Mainline, historical: true -->
+"The laws of warriors? When you humiliated Draupadi (the Pandava queen) in the gambling hall, and when six of you surrounded and killed Arjuna's unarmed son—where were your laws then?" the charioteer—and incarnation of God—**Krishna** retorts coldly.
 
-#### How He Shaped Mythology
-- In the traditional *Mahabharata*, Karna's tragedy stems from hidden lineage and unyielding vows; even Krishna privately invited him to switch sides before the war, which Karna declined out of loyalty.
-- This alternate path explores another side of INFJ strength: using truth and empathy to break a fatal loop rather than merely enduring it.
+Arjuna takes a deep breath and releases the bowstring.
 
-#### Further Reading
-- Classical Text: *The Mahabharata* (Udyoga Parva)
+A golden arrow tears through the sky, piercing your throat. As your blood spills out, your soul feels as though it transforms into a beam of golden light, soaring toward the setting sun on the horizon. The eighteen-day war finally ends in tragedy. Only after the battle do the five Pandava brothers learn the devastating truth from their mother: the charioteer's son they viewed as a mortal enemy and endlessly humiliated was their greatest, most generous eldest brother.
 
-## ending_renounce
-### Ending: The Hermit of the Himalayas (Extension Path)
-<!-- ending: true, badge: Renunciation Path, historical: false -->
-When dawn breaks over the silent tents, only the gleaming Vasavi Shakti remains behind—resting beside two gentle letters addressed to Duryodhana and Kunti.
+#### How He Shaped Myth & Culture
+- **Dignity Beyond Birth**: In the strictly caste-bound epics of ancient India, Karna is the most rebellious figure. He proves that a person's nobility depends on their character and choices, not their bloodline.
+- **A Complex View of Good and Evil**: The *Mahabharata* has no purely flawless heroes. Though Karna stands on the side of the "villain" Duryodhana, he possesses the purest friendship and generosity in the entire epic, moving countless readers to tears across centuries.
+- **The Exemplar of Charity**: To this day in Indian culture, the name "Karna" remains synonymous with selfless generosity and absolute loyalty.
 
-You refused to betray your friend to join his enemies, and you refused to raise a blade against your own brothers for someone else's pride. Casting aside heavy royal robes, you walk barefoot toward the snow-white quiet of the Himalayas.
+#### Further Reading & References
+- Original Epic: *Karna Parva* (The Book of Karna) from the ancient Indian epic *Mahabharata*
 
-Beneath icy wind and pure starlight, you no longer have to be "the charioteer's son," "King of Anga," or "Kunti's eldest child." You are simply Karna—a free soul resting at last in silence.
+## ending_if
+### Ending: Brothers Before Dawn (If-Route)
+<!-- ending: true, badge: Mythical If-Route, historical: false -->
+When you remove your armor and walk into the Pandava camp, the five opposing brothers are stunned into silence. The eldest brother, Yudhishthira, immediately kneels, offering to place the future kingdom's throne into your hands.
 
-#### How He Shaped Mythology
-- In ancient Indian philosophy, *Tyaga* (renunciation) and *Moksha* (liberation) honor the courage to step away when worldly duty and pride become cages for the spirit.
-- This path grants a hero who spent his whole life carrying others' burdens a quiet home of his own.
+Facing this humble younger brother, you smile and help him up, speaking your true heart: "I do not want this crown. All I have ever sought is not power, but a peace free of senseless sacrifice."
 
-#### Further Reading
-- Cultural Study: The Philosophy of *Dharma* in *The Mahabharata*
+Through your mediation and the prestige of winning without fighting, the Kurukshetra War miraculously avoids the most tragic bloodshed between kin. Though Duryodhana is initially furious at your departure, when you gift the peace of the entire kingdom to everyone, the "curse of identity" that haunted your entire life finally dissolves in the morning sunlight.
+
+#### How He Shaped Myth & Culture
+- **The Regret of the Original**: In the *Mahabharata*, Krishna personally tries to persuade Karna to switch sides, promising that all five brothers will obey him if he returns. Yet Karna tearfully refuses this "most perfect future" so as not to betray Duryodhana, the only man who gave him dignity.
+- **A Different Meaning of Closure**: This hypothetical ending fulfills the wish of countless readers who grieve for Karna—if fate had been just a little kinder to this gentle Son of the Sun, he would have been the dawn that illuminated an entire era.

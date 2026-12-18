@@ -1,140 +1,143 @@
 ---
 id: loki
 name: Loki
-title: The Two-Faced Spark Between Gods and Chaos
-theme: mythology
-era: Age of the Gods | Norse Mythology, Asgard
+title: God of Mischief and Fire
+theme: norse-mythology
+era: Mythic Age | Asgard (Norse Mythology)
 mbti: ENFP
 secondaryMbti: [ENTP, INFP]
-traits: [Mercurial Wit, Craving Belonging, Embracing Chaos]
-avatar: assets/images/mythology/loki.svg
-mood: dramatic
+traits: [Quick-Witted, Craving Acceptance, Rule-Breaker]
+avatar: assets/images/myth/loki.svg
+mood: mischievous
 estimatedMinutes: 7
-summary: Born of giant blood yet sworn as Odin's blood-brother, the god of mischief dances along the thin line between Asgard's order and his own chaotic nature—saving the gods countless times before sparking Ragnarök itself.
-quote: You love my jokes and rely on my schemes, yet you never truly looked at me as family.
+summary: An outcast of frost giant blood sworn as Odin's blood brother, Loki repeatedly saves Asgard with wildly inventive schemes—only for constant suspicion and mockery to push the world toward Ragnarök.
+quote: Rules? Those are for fools who can't improvise. I'm the god who turns dead ends into games.
 ---
 
 ## start
-### Act I: The Golden Feast and the Quiet Outsider
-Inside the towering halls of Asgard, battle horns and honey-sweet mead fill the air. You are the brightest anomaly among the gods: born with frost giant blood in your veins, yet bound by blood-oath as brother to Allfather Odin himself.
+### Act I: Golden Hair and a Harmless Prank
+In radiant Asgard, most gods are solemn, obsessed with honor and brute strength. Only you—Loki—find this heavenly realm painfully boring.
 
-The gods adore your wit. Whenever crisis strikes, their first shout is always: "Loki, think of something!" Yet the moment danger passes and golden cups rise in celebration, you catch that fleeting flicker of caution and distance hiding behind their smiles.
+Born of frost giant blood yet sworn as blood brother to the Allfather Odin through sheer wit and charm, you barely fit into Asgard’s inner circle. One dull afternoon, while Sif—the goddess of harvest and wife of Thor—is fast asleep, your fingers itch with mischief. You shear off all of her prized, flowing golden hair.
 
-Today, Thor's wife Sif—goddess of golden wheat—wakes from a nap to find her prized golden hair completely shorn off.
+By the time you realize what you’ve done, storm clouds choke the sky and thunder shakes the halls. A furious Thor grabs you by the collar, his hammer Mjölnir hovering an inch from your nose: "Loki! You’d better make her hair grow back, or I’ll crush every bone in your body!"
 
-Clutching Mjölnir in roaring fury, Thor kicks open the door and glares straight at you: "Loki! No other madman in the nine realms would dare pull a stunt like this!"
+> Oops, went a little too far... Still, panicking never helps. Nothing sparks a brilliant idea like imminent death!
 
-- [Flash an innocent, infuriating grin and slip out of Asgard to "borrow" a wig of spun gold from the dwarfs] -> dwarf_forging
-- [Admit it cheerfully, claiming everyone needed a good laugh—and turn the mess into a clever bargain] -> dwarf_forging
+- [Talk your way out of it and promise to visit the dwarfs of Svartalfheim for legendary treasures] -> dwarf_forging
+- [Play the victim for Odin’s sympathy and blame your "stubborn giant nature"] -> odin_mediation
 
 ## dwarf_forging
-### Act II: A Wager Gone Too Far
-With effortless charm, you sweet-talk the dwarven Sons of Ivaldi into forging living hair of pure gold for Sif—plus Odin's spear Gungnir and a magic folding ship for good measure.
+### Act II: A High-Stakes Gamble in Svartalfheim
+Putting on your best apologetic grin, you race down to the subterranean realm of the dwarfs and seek out the master smiths, the Sons of Ivaldi. Not only do you convince them to spin real gold into living hair for Sif, you also swindle them out of a spear that never misses and a magical ship that folds into a pocket.
 
-Any sensible god would stop right there. Yet the spark in your chest dances too brightly to sit still. Spotting two proud rival dwarfs, Brokkr and Sindri, you grin boldly and wager your very **head** that they cannot craft anything finer!
+Any sensible person would head straight back to Asgard. Naturally, you can't stop there—you spot another famous pair of dwarven brothers: Brokkr and Sindri. A wicked grin spreads across your face. "Hey! I bet my very own head that you two can't forge three treasures finer than these!"
 
-To your dismay, the brothers hammer out an unstoppable masterpiece: Thor's hammer, Mjölnir. Grinding a heavy axe clean, they march straight toward you to collect their prize.
+Stung by your taunt, the brothers fire up the forge. Determined to cheat your way to victory, you shapeshift into a biting gadfly and buzz right over to Brokkr, who is working the bellows.
 
-- [Blink rapidly and point out a razor-sharp loophole: "I wagered my head, gentlemen—not my neck!"] -> trickster_escape
-- [Laugh off the close call and ask Odin to step in, talking your way out of the execution] -> trickster_escape
+- [Go all out and sting Brokkr’s eyelid until blood blinds him] -> hammer_creation
+- [Hold back and just nudge them into making something ordinary] -> odin_mediation
 
-## trickster_escape
-### Act III: The Bruised Jester and Cooling Glances
-You keep your head—though the furious dwarfs sew your lips shut with leather cord as consolation. When you quietly snip the threads and stumble back into the hall bruised and silent, the gods do not ask if you are hurt. They simply point at your swollen face and roar with laughter.
+## odin_mediation
+### Act II: A Wall Under Siege and a Fresh Pitch
+Thor is forced to let you off the hook—for now—because Asgard faces a bigger headache. A mysterious giant stonemason has offered to build an impenetrable fortress wall in just one season. His price? The beautiful goddess Freyja, plus the sun and the moon!
 
-In that instant, a hairline crack splits open inside your longing to belong.
+The gods erupt in outrage, but you tilt your head at the impossible deadline and start scheming: *If we make him fail on the very last day, we get a magnificent wall completely for free!*
 
-Worse still, when the gods learn of the three children you fathered with the giantess Angrboða—the great wolf Fenrir, the world-serpent Jörmungandr, and half-shadowed Hel—Odin hears no plea. Without mercy, your children are cast into the deep sea, banished to the dead, and bound forever in magic chains.
+At your urging, the gods sign the deal. Too late, you discover the mason owns a supernaturally strong stallion, Svaðilfari. With only three days left, the wall is nearly finished! The gods glare at you with murderous rage, blaming you for the whole mess.
 
-- [Swallow the sting, put on a brighter grin, and hide your growing loneliness behind wilder pranks] -> mistletoe_plot
-- [Feel the last thread of trust snap; begin quietly studying every god's weakness—especially flawless Baldr] -> mistletoe_plot
+- [Shapeshift into a dazzling mare and lure the giant's stallion away] -> sleipnir_birth
+- [Try to convince the gods to sneak out and burn the scaffolding at night] -> wall_chaos
 
-## mistletoe_plot
-### Act IV: The Arrow of Mistletoe
-Baldr, god of light, stands blessed by every creature and stone in creation: no blade, flame, or poison can harm him. The gods gather in a joyful circle, hurling spears and boulders just to laugh as they bounce harmlessly away.
+## hammer_creation
+### Act III: The Birth of Mjölnir and a Double Standard
+Fighting through the pain of his bleeding eyelid, Brokkr refuses to drop the bellows. In the end, the brothers pull a masterpiece from the fire: the mighty hammer Mjölnir—unstoppable, though slightly short in the handle because of your sting.
 
-Watching from the shadowed edge of the crowd, a quiet ache twists in your chest—that golden child loved effortlessly by everyone has never once known suspicion, exile, or losing his own blood.
+Odin and the gods cheer, claiming the treasures and pushing Asgard’s might to its peak. Yet when Brokkr steps forward to claim your head, you flash your silver tongue: "I wagered my **head**, not my **neck**!" You keep your life, though the furious dwarf sews your lips shut with leather thong.
 
-Quietly, you uncover the one oversight: humble mistletoe, overlooked as too small and harmless to swear the oath.
+What cuts deepest isn’t the needle—it’s that the very gods who praised your treasures just moments ago don't lift a finger to defend you. They simply watch you stumble away, bleeding in silence.
 
-Carving a slender dart from its branch, you press it gently into the hands of blind god Höðr and whisper softly: "You want to join everyone's game too, don't you?"
+- [Force a laugh, bury the humiliation, and hide your loneliness behind more pranks] -> baldr_feast
+- [Slip away to the borders of the realm to visit the "monstrous" children the gods shun] -> children_fate
 
-- [Let go, letting the dart fly—and shattering Asgard's hollow peace forever] -> ragnarok_spark
-- [One heartbeat before Höðr releases the string, hesitate and catch the bowstring back] -> quiet_hesitation
+## sleipnir_birth
+### Act III: The Eight-Legged Steed and an Unforgiving Label
+Your gamble pays off spectacularly. Transformed into a gorgeous mare, you lure Svaðilfari away from the construction site. The giant misses his deadline, and once again, the gods win an unbreakable fortress on your cunning alone.
 
-## ragnarok_spark
-### Act V: The Fuse of Ragnarök
-The mistletoe dart strikes clean through Baldr's chest. Laughter freezes into silence as grief swallows Asgard whole.
+Months later, you return with a foal you gave birth to yourself: Sleipnir, an eight-legged marvel and the fastest horse in the Nine Realms. You gift the colt to your blood brother Odin. He accepts with delight—yet the way the hall looks at you has changed.
 
-Fleeing into the wild, you leap into rushing rapids disguised as a salmon—only to be dragged back by furious gods and bound to cold stone beneath a dripping serpent's venom.
+Before, they laughed at you as a harmless troublemaker. Now, behind their smiles lies a cold wariness of the "outsider."
 
-Long darkness turns. When the mountain finally shudders and chains snap apart, you smile knowingly: Fenrir has broken free, and the world-serpent lifts roaring waves across the sky. Ragnarök has arrived.
+- [Pretend you don’t notice and keep cracking wild jokes to amuse Odin] -> baldr_feast
+- [Leave Asgard for a while to be with your real family] -> children_fate
 
-- [Rise with a wild, liberated grin and lead giants and shadows toward Asgard's final hour] -> ending_myth
-- [Before flames swallow the sky, glance once toward Odin and bid quiet farewell to the brother you once knew] -> ending_twilight
+## wall_chaos
+### Act III: Out-of-Control Flames and Broken Trust
+Your clumsy attempt to sabotage the wall is caught red-handed by the furious giant mason. In the end, Thor has to crush the giant with his hammer. Asgard keeps the sun and moon, but for the first time, you didn’t pull off a miraculous save—you just earned the label of a reckless liability.
 
-## quiet_hesitation
-### Act V: A Spark Held Back
-Just before the mistletoe leaves the bow, your hand clamps firmly around Höðr's wrist. The slender branch drops quietly into the grass, noticed by no one.
+From that day on, the gods stop trusting your promises. Your place in Asgard hangs by a thread.
 
-Walking alone to the edge of the Bifröst bridge, you gaze across the misty nine realms. You still do not know whether you truly belong here, and you cannot easily forgive what was done to your children—yet for this one breath, you refused to let grief burn the whole world down.
+- [Refuse to be looked down upon and resolve to make a splash at the next grand feast] -> baldr_feast
+- [Give up on Asgard entirely and turn to your three exiled children] -> children_fate
 
-- [Turn away from Asgard toward Hel's shadowed hall, seeking freedom beside the family who truly needs you] -> ending_exile
-- [Step back before Odin without disguise or joke, finally speaking every hurt honestly] -> ending_reconcile
+## children_fate
+### Act IV: Children Condemned by Prophecy
+The gods don’t know the full story of your family in Jötunheimr—your three children with the giantess Angrboða: the great wolf Fenrir, the World Serpent Jörmungandr, and Hel, goddess of the dead with a body half-decayed.
 
-## ending_myth
-### Ending: The Spark That Lit Ragnarök (Mythological Path)
-<!-- ending: true, badge: Mythological Path, historical: true -->
-You stand among the most fascinating—and most dangerous—figures in Norse myth. Neither pure villain nor obedient hero, you serve as a mirror reflecting every fear, bias, and quiet hypocrisy hiding behind Asgard's gleaming walls.
+When you return to visit them, you find only barren silence. Having learned from prophecy that they might one day threaten Asgard, Odin had your children seized before they ever committed a crime: Jörmungandr was hurled into the endless sea, Hel was cast into the gloomy underworld, and Fenrir—who once trusted the gods—was bound with an unbreakable magical ribbon, a sword jammed upright between his jaws.
 
-Amid the roaring flames of Ragnarök, the old order crumbles so a cleaner world may rise from ash. Whether mortals remember you as trickster, traitor, or grieving father, you remain the restless spark that kept the entire myth alive.
+Your blood runs cold. You saved Asgard time and time again, gifted them their greatest weapons, and in return they tore your flesh and blood apart.
 
-#### How He Shaped Mythology
-- **The Ultimate Trickster**: Loki plays both vital problem-solver for the Aesir gods and the decisive catalyst of Baldr's death and Ragnarök.
-- **Chaos and Renewal**: In Norse cosmology, without the upheaval Loki sets in motion, the purified world that follows Ragnarök could never emerge.
-- **MBTI Perspective (ENFP)**: He embodies the high-voltage side of the ENFP spirit—endlessly inventive, impatient with rigid rules, deeply hungry for real belonging, and capable of turning wounded affection into explosive defiance.
+> If you’ve already decided we’re nothing but "monsters doomed to bring ruin"... then I’ll give you exactly what you expect.
 
-#### Further Reading
-- Classical Text: *The Poetic Edda* (*Lokasenna*)
-- Classical Text: *The Prose Edda*
+- [Head to the celebration for Baldr, armed with a harmless sprig of mistletoe for the cruelest joke of all] -> ending_ragnarok
+- [Swallow your rage and stay with your children in the underworld, never stepping foot in Asgard again] -> ending_exile
 
-## ending_twilight
-### Ending: A Gentle Ember in the Ash (Extension Path)
-<!-- ending: true, badge: Farewell Path, historical: false -->
-When the war horns of Ragnarök split the sky, you still stand opposite Asgard's walls. Yet in the final breath before fire consumes the rainbow bridge, you lift your eyes toward Odin standing tall above the fray.
+## baldr_feast
+### Act IV: The Endless Feast and the Mistletoe Dart
+Asgard is throwing its grandest party yet. Baldr, the beloved god of light, has been blessed by his mother Frigg—she made every living and non-living thing in the world swear never to harm him. The gods roar with laughter, tossing spears and axes at Baldr just to watch them bounce off.
 
-Offering no bitter roar, you simply raise an empty drinking horn in quiet salute—honoring all the chaotic adventures, shared laughs, and reckless days you once stood side by side. Then, smiling softly, you step into the renewing fire.
+Standing on the edge of the crowd, you watch this smug, picture-perfect spectacle. Suddenly, a thought strikes like lightning: you know the one harmless little plant Frigg overlooked—**mistletoe**.
 
-#### How He Shaped Mythology
-- In *Lokasenna*, Loki reminds Odin of their ancient blood oath: "Remember when in days of old we blended our blood together, and you swore never to drink unless a cup was poured for us both."
-- This path amplifies the bittersweet tragedy of brotherhood turned rivalry.
+You twirl a slender dart carved from mistletoe between your fingers and glance over at Höðr, the blind god left standing alone in the shadows. One quiet nudge, and this dull party becomes a drama the Nine Realms will never forget.
 
-#### Further Reading
-- Classical Text: *The Poetic Edda*
+- [Hand the mistletoe dart to Höðr and topple the first domino of Ragnarök] -> ending_ragnarok
+- [Crush the mistletoe in your palm, laugh to yourself, and walk away] -> ending_trickster
+
+## ending_ragnarok
+### Ending: The Spark of Ragnarök (Mythic Mainline)
+<!-- ending: true, badge: Mythic Mainline, historical: true -->
+The mistletoe dart pierces Baldr’s chest. Laughter shatters into stunned silence and weeping. You flee the gods’ wrath, only to be captured in a waterfall and bound with your own son’s entrails to three jagged stones. Above your head, a venomous serpent drips searing poison onto your face day after day.
+
+Yet your story doesn’t end in chains. When the endless Fimbulwinter strikes, earthquakes snap your fetters and free Fenrir. Leading the legions of the dead and the giants aboard Naglfar—a ship built from the fingernails of the dead—you sail toward the final battle against Asgard: **Ragnarök**.
+
+Fire consumes the old world, yet from its ashes, fresh green life rises anew. You are the destroyer—and the catalyst that finally forces a rigid, stagnant cosmos to be reborn.
+
+#### How Loki Shaped Mythology & Culture
+- **The Archetype of the Anti-Hero and Trickster**: Loki isn't a flat, purely evil villain. His blend of helpful brilliance and bitter resentment inspired centuries of fantasy literature and modern pop culture (most famously Marvel’s Loki).
+- **The Engine of the Myths**: In Norse mythology, most of the gods' iconic treasures—Thor’s hammer, Odin’s eight-legged horse, and his spear—exist only because Loki caused a crisis and had to scheme his way out of it.
+
+#### Further Reading & References
+- Primary Norse texts: *Poetic Edda* and *Prose Edda*
 
 ## ending_exile
-### Ending: Wanderer Beyond the Nine Realms (What-If Path)
-<!-- ending: true, badge: What-If Path, historical: false -->
-Refusing to wait inside Asgard for a doomed prophecy, you climb quietly down the roots of Yggdrasil into the shadowed realm of Hel. There you embrace your daughter and gently loosen the bindings around Fenrir's neck.
+### Ending: Watcher at the Edge of the Underworld (What-If Line)
+<!-- ending: true, badge: What-If Line, historical: false -->
+You skip Baldr’s feast and refuse to be dragged into an endless cycle of revenge. Instead, you find a quiet corner with Hel in the misty underworld, occasionally taking bird form to visit Jörmungandr by the sea and comfort Fenrir beneath the moonlight.
 
-Ragnarök never arrives—and you no longer twist yourself into jokes or tricks just to earn a seat at someone else's table. Beyond the borders of proud gods, you finally light a warm, honest campfire beside the family who truly belongs to you.
+Without your sparks and pranks, Asgard grows duller and strictly by-the-book—yet no one can pin every disaster on you anymore. On stormy nights, Odin sometimes stands alone at the edge of the rainbow bridge, perhaps missing the unpredictable blood brother who made the gods laugh and pulled them out of impossible jams.
 
-#### How He Shaped Mythology
-- Much of Loki's tragedy in traditional myth grows out of longing for acceptance inside a court that always kept him at arm's length.
-- This alternate path imagines the quiet liberation of walking away toward your own people.
+#### How Loki Shaped Mythology & Culture
+- This alternate path highlights a frequently overlooked tragedy in Norse myth: **much of Loki’s downfall stems from the gods’ fear of the "other" (his giant blood) and self-fulfilling prophecy**.
+- Without constant suspicion and exclusion, Loki’s sharp mind and fierce loyalty might have led to a completely different fate.
 
-#### Further Reading
-- Classical Text: *The Prose Edda*
+## ending_trickster
+### Ending: A Free, Wandering Flame (Breakaway What-If Line)
+<!-- ending: true, badge: Trickster Freedom Line, historical: false -->
+You crush the mistletoe in your hand and smile—a smile purely for yourself. If the gods only treat you as a tool when they need you and an outcast when they don’t, why waste your life trying to win their approval *or* chasing revenge?
 
-## ending_reconcile
-### Ending: The Unmasked Truth (Reconciliation Path)
-<!-- ending: true, badge: Reconciliation Path, historical: false -->
-For the first time, you drop every smirk and barbed joke. Standing calmly before Odin and the hall of gods, you speak without armor—laying bare years of loneliness, suspicion, and quiet heartbreak.
+Before anyone notices, you shift into a fiery red fox and slip out of Asgard, roaming Midgard and the edges of the Nine Realms. Sometimes you secretly guide lost travelers home; other times you swap an arrogant king’s crown for a pumpkin. Nobody gets to define whether you’re a god, a monster, or a savior anymore.
 
-Heavy silence fills the golden chamber. For once, Odin does not ask you to fix a crisis. Stepping down from his high throne, he pulls you into a steady embrace: "Forgive me, brother. We forgot that even you needed a home."
-
-#### How He Shaped Mythology
-- The gentlest rewriting of Norse myth: when a spirit hungry for belonging is finally seen and heard, even the shadow of doom dissolves.
-
-#### Further Reading
-- Cultural Study: Outsiders and Tricksters in Old Norse Mythology
+#### How Loki Shaped Mythology & Culture
+- In world mythology, the "Trickster" embodies the power to disrupt rigid order, spark change, and bring humor to life.
+- Once Loki lets go of craving Asgard’s validation, he finally embodies his truest trait: an unbound, wildly creative spirit.

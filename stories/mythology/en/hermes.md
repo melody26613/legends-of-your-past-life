@@ -1,121 +1,125 @@
 ---
 id: hermes
 name: Hermes
-title: The Border-Crossing Trickster
-theme: mythology
-era: Age of Olympus | Greek Mythology, Mount Cyllene
+title: Swift Messenger of Olympus
+theme: greek-gods
+era: Ancient Greek Mythology｜Arcadia・Mount Olympus
 mbti: ENTP
 secondaryMbti: [ESTP, ENFP]
-traits: [Quick-Witted, Rule Breaker, Boundlessly Curious]
-avatar: assets/images/mythology/hermes.svg
-mood: inspiring
+traits: [Witty Debater, Endless Creativity, Cross-Boundary Communicator]
+avatar: assets/images/greek/hermes.svg
+mood: witty
 estimatedMinutes: 7
-summary: Barely a day old when he steals Apollo's sacred cattle and invents the lyre from a tortoise shell. Master of clever debate and swift deals, Hermes glides between Olympus, earth, and the underworld—solving every crisis with wit rather than force.
-quote: Rules are merely suggestions, and every locked door is just an invitation that hasn't heard a good joke yet.
+summary: A mischievous prodigy who invented the lyre and stole Apollo's cattle on the very day he was born, talking his way into becoming the messenger of the gods and patron of travelers and merchants.
+quote: Rules are for those who lack imagination; I can always find a better deal.
 ---
 
 ## start
-### Act I: The Infant Prodigy and the Cattle Beyond the Cave
-You have been alive for less than half a day. Your mother Maia has just wrapped you snugly in swaddling clothes, tucked you into a cradle inside a quiet Arcadian cave, and drifted off to sleep.
+### Act I: The Cradle of Mount Cyllene and the Tortoise Shell
+In the region of Arcadia in ancient Greece, inside a dim cave on Mount Cyllene, you have just been born into the world. Your father is Zeus, king of the gods, and your mother is the nymph Maia.
 
-For any ordinary newborn, this would be the time for milk and naps. For you, however, the world outside looks far too lively, noisy, and ripe for mischief.
+Normally, a newborn baby should stay quietly in the cradle and sleep. However, a restless curiosity and a mischievous soul flow through your veins. While your mother is fast asleep, you sneak out of the cave. Sunlight spills across the meadow, and a leisurely crawling tortoise catches your eye.
 
-Kicking free of your blankets with effortless grace, you tiptoe straight out the cave mouth. Right at the entrance sits a slow, sturdy tortoise crawling across the stones.
+A brilliant idea strikes you—this shell holds the potential for some kind of "music." At the same time, the distant lowing of cattle echoes from a valley where someone very important keeps his herd.
 
-- [Eyes light up: "Stretch gut strings across that shell and it'll sing!" Build the world's first lyre on the spot] -> invent_lyre
-- [Slip down the mountain first to explore the world—and check out Apollo's sleek white cattle] -> steal_cattle
+- [Inspect the tortoise shell first and try to craft the world's first stringed instrument] -> invent_lyre
+- [Slip away to the valley of Pieria at dusk to "borrow" the cattle of Apollo, the sun god] -> steal_cattle
 
 ## invent_lyre
-### Act II: Birth of the First Lyre
-Grinning cheerfully, you thank the tortoise, trim slender reeds, and stretch seven tuned strings neatly across the polished shell. One gentle pluck—and clear, playful melody dances across the stone walls.
+### Act II: The World's First Lyre
+You smile at the tortoise and say, "In life you were silent and ordinary, yet in death you shall sing at the feasts of gods!" Using reeds, sheepskin, and seven strings stretched across the hollow shell, you pluck the cords—clear, melodious notes echo through the valley. You have just invented the very first **Lyre**.
 
-"Brilliant! Much livelier than those stiff Olympian hymns." Tucked safely beneath your cradle, your invention is ready. Still, your curiosity hasn't even begun to slow down.
+As you play, your stomach suddenly rumbles. Now that you have created such wonderful music, you figure it is time for an exciting "midnight snack" or adventure. You hide the lyre in your cradle and sprint north to the valley of Pieria, where Apollo, the sun god, grazes his fifty most prized sacred cattle.
 
-As dusk settles, you wander down the slopes of Pieria and spot fifty gleaming white cattle belonging to your older brother Apollo. They graze lazily while even their watchmen nod off.
-
-- [Tie willow branches to the cattle's tails and lead them backward to disguise every footprint] -> steal_cattle
-- [Hum a quick lullaby to keep the herdsmen snoring before guiding the herd briskly away] -> steal_cattle
+- [Tie branches to your feet to disguise your tracks and lead the cattle backward to create false clues] -> reverse_tracks
+- [Drive the herd straight into a cave and prepare a grand sacrificial feast] -> feast_sacrifice
 
 ## steal_cattle
-### Act II: Backward Hoofprints and Perfect Innocence
-Weaving clever sandals out of twigs and tying them beneath the hooves, you march all fifty cattle backward straight into your hidden cave—leaving a baffling trail of reversed tracks.
+### Act II: The Mysterious Heist of Pieria
+You jog all the way to the valley of Pieria, where Apollo's fifty snowy-white, golden-horned sacred cattle are grazing peacefully. You know full well that simply stealing them will get you caught—but the higher the difficulty of a prank, the more thrilled you become!
 
-Before sunrise, you stash the herd away, roast two oxen cleanly in honor of the "twelve Olympians" (counting yourself early), then dash back into your cradle. Pulling the blanket tight and popping your thumb into your mouth, you become the picture of newborn innocence.
+Before making your move, you need a way to fool the tracking eyes of the gods. You casually snap off oak and willow branches and begin sketching out a plan in the dirt.
 
-Less than an hour later, furious footsteps thunder outside the cave—Apollo bursts inside, radiating blazing heat.
+- [Weave the branches into bizarre oversized sandals and make the cattle walk backward to confuse the tracks] -> reverse_tracks
+- [Use clever trickery to muffle their hooves and swiftly drive them toward a cave near Mount Cyllene] -> feast_sacrifice
 
-- [Blink wide, innocent eyes: "Brother, I was born yesterday! I don't even know what a cow is!"] -> witty_debate
-- [Mix half-truths with dazzling wordplay, flipping the blame effortlessly back onto Apollo] -> witty_debate
+## reverse_tracks
+### Act III: The Perfect Trick and the Sleeping Infant
+You force the cattle to walk backward so their hoofprints look as though they are returning to the pasture rather than leaving it. Then you strap on your makeshift sandals woven from branches, obscuring your own footsteps, and secretly hide all fifty cattle inside a distant cave.
 
-## witty_debate
-### Act III: Olympus's First Great Debate
-Apollo points straight at your cradle and roars: "Little thief! Drop the act! I know you stole my cattle—return them at once!"
+As dawn approaches, you sneak back into your cradle, swaddle yourself like an innocent newborn, and hug your newly invented lyre tightly to your chest (if you hadn't made it earlier, you quickly finish it before sunrise).
 
-With a dramatic sigh, you sit upright and spread your tiny hands reasonably: "Brother, think like a rational god. How could a newborn infant who only drinks milk and naps possibly haul fifty half-ton cattle across a mountain? You haven't a single witness—honestly, this sounds like bullying a baby!"
+> "Oh dear, those are Apollo's favorite cows... Still, watching him find out is going to be hilarious."
 
-Flustered beyond words, Apollo scoops you up right in your blanket and marches you straight before Zeus on Olympus.
+Before long, a furious roar echoes outside the cave. Golden-haired Apollo bursts in, pointing directly at you in your cradle: "Stop pretending to sleep, little rascal! Where are my cattle?"
 
-- [Deliver a brilliant, hilarious closing argument in Zeus's throne room until the whole hall roars with laughter] -> zeus_court
-- [Quietly pluck a hidden string of your lyre—ready to close a deal far sweeter than any argument] -> deal_maker
+- [Open your eyes wide with innocence and ask: "I was literally born yesterday—how could I steal cattle?"] -> olympus_trial
+- [Admit half of it casually and suggest taking this to your father, Zeus, for a "public debate"] -> olympus_trial
 
-## zeus_court
-### Act III: The Laughter of Zeus
-Inside the golden hall of Olympus, Apollo lays out a solemn, airtight accusation. Sitting comfortably in your diaper, you present a dizzying defense full of razor-sharp technicalities: "If I am guilty, I swear upon Father's throne—I never *walked* into Apollo's pasture, because I *slipped* in sideways!"
+## feast_sacrifice
+### Act III: The First Sacred Feast and Apollo's Wrath
+You pull two of the sacred cattle out of the cave, kindle a fire by rubbing sticks together, and neatly divide the meat into twelve portions—this becomes the origin of the ancient Greek ritual honoring the twelve Olympian gods. Though the aroma is tempting, as a god yourself you refrain from eating the mortal offering, neatly hide the rest, and slip back into your cradle to feign sleep.
 
-Seated high on his throne, Zeus bursts out laughing so hard the clouds rattle beneath him.
+Yet smoke and clues cannot fool Apollo, the god of prophecy, for long. At first light, the sun god descends in a flash of gold and rips away your swaddling blanket: "You cunning little thief! If you do not hand over my cattle, I will hurl you into the deepest pit of Tartarus!"
 
-"Now that's my boy!" Zeus chuckles, wiping a tear from his eye. "Still, Apollo did lose his herd—lead him back and return his cattle."
+- [Look utterly wronged: "I don't even know what a 'cow' is! Stop bullying a newborn!"] -> olympus_trial
+- [Flash a cheeky grin and decide to face your proud older brother before Zeus on Mount Olympus] -> olympus_trial
 
-- [Agree cheerfully to guide Apollo back—while casually revealing the tortoise-shell lyre for the deal of the century] -> deal_maker
-- [Return the herd promptly, already plotting how to turn this prank into an official seat on Olympus] -> deal_maker
+## olympus_trial
+### Act IV: The Trial of the Century on Mount Olympus
+The two of you arrive atop cloud-wreathed Mount Olympus. Zeus sits high upon his throne. Apollo angrily recounts how you erased your tracks and stole his sacred herd, while you stand calmly in the center of the grand hall wrapped in a loose baby blanket.
 
-## deal_maker
-### Act IV: The Greatest Trade in Myth
-Leading Apollo back toward the hidden cave, you pause just as he moves to reclaim his herd. Reaching behind your cloak, you gently draw out the tortoise-shell lyre and sweep your fingers across the strings.
+You clear your throat and launch into your very first courtroom speech: "Father, just look at me! I was born only yesterday—I don't even know how to get dressed yet! How could I possibly have the strength to steal fifty sacred cattle? The sun god is supposedly all-knowing, yet here he is falsely accusing a helpless baby who only wants milk and sleep..."
 
-Bright, crystalline notes ripple through the mountain air, washing away Apollo's anger in an instant. Wide-eyed and breathless, the sun god stares at the instrument: "Little brother... what *is* this? Its voice heals every restless ache in my chest!"
+Your innocent tone is laced with clever logical traps, causing the surrounding gods to stifle their laughter. Even Zeus bursts out laughing, though he knows full well you are the culprit. Tapping his scepter, Zeus declares, "Enough excuses, little one. Lead your brother to his cattle."
 
-Smiling like a born merchant, you hush the strings. The deal is yours.
+- [Cheerfully guide Apollo to the cave and pull out the lyre along the way to disarm his anger with music] -> bargain_apollo
+- [Lead him to the herd, then deliberately propose an irresistible "business exchange"] -> bargain_apollo
 
-- [Gift him the lyre freely in exchange for his golden caduceus staff and full ownership of the fifty cattle] -> messenger_birth
-- [Propose a lasting partnership in music and prophecy—securing your official rank as herald of the gods] -> messenger_birth
+## bargain_apollo
+### Act V: A Deal That Reshapes the Divine Order
+When you reach the hidden cave, Apollo is just about to bind you up and teach you a lesson. Unhurriedly, you pull out the tortoise-shell lyre and gently pluck the strings. Clear, enchanting melodies instantly fill the cavern. Even the proud sun god listens in complete awe—he has never heard anything so wondrous in all of creation.
 
-## messenger_birth
-### Act V: Winged Sandals and the Caduceus
-Delighted beyond measure, Apollo hugs the lyre tight and seals the bargain immediately. Overnight, you leap from mischievous cattle thief to Olympus's savviest dealmaker.
+Sharp-eyed as ever, you catch the longing in Apollo's gaze. You immediately tuck the instrument back and flash a merchant's smile: "Brother, these fifty cattle are dear to you, yet this lyre can make you the star of every feast in the cosmos. What do you say we strike a **win-win deal**?"
 
-Soon afterward, Zeus gifts you winged sandals and a traveler's cap—appointing you **Messenger of the Gods, Patron of Travelers, Merchants, and Orators, and sole Guide of Souls to the Underworld**.
+This is the defining moment of your place on Mount Olympus. How will you settle your agreement with Apollo, and what role will you carve out for yourself?
 
-Standing at the edge of the clouds, you gaze down at bustling markets, winding highways, open seas, and the shadowy gates of Hades—and let out a joyful whistle.
-
-- [Slip on the winged sandals and embrace life as Olympus's swiftest, never-bored herald] -> ending_myth
-- [Go beyond delivering messages—build a vast mortal network of trade, language, and shared ideas] -> ending_merchant
+- [Gift the lyre to Apollo in exchange for the cattle and his golden staff, becoming the free-spirited messenger of the three realms] -> ending_myth
+- [Keep joint ownership of the lyre and co-found the "Olympian Academy of Music and Commerce" with Apollo] -> ending_guild
+- [Ask Zeus to grant you authority over all mischief and cross-realm negotiation, becoming the Chief Diplomat of the gods] -> ending_diplomat
 
 ## ending_myth
-### Ending: Free Herald of Three Worlds (Mythological Path)
-<!-- ending: true, badge: Mythological Path, historical: true -->
-From that day onward, whether carrying Olympus's secrets, mediating market bargains, or guiding wary souls across the edge of the underworld, your gleaming winged sandals flash everywhere boundaries meet.
+### Ending: Legend of the Swift Wind and the Caduceus (Mythological Canon)
+<!-- ending: true, badge: Mythological Mainline, historical: true -->
+Apollo gladly accepts your offer. He receives the lyre he has dreamed of and becomes the supreme god of music and the arts, while you keep the cattle and receive the golden staff entwined with serpents—the **Caduceus**, symbol of peace and guidance.
 
-You dislike rigid dogma and refuse to fit inside a single title. To gods, you are the cleverest negotiator; to mortals, the sparkling traveler bringing luck, laughter, and unexpected ideas. So long as curiosity stays alive, the laugh of Hermes never fades.
+Impressed by your quick wit and persuasive tongue, Zeus officially names you the **Messenger of the Olympian Gods**, granting you dominion over commerce, travel, roads, eloquence, and the duty of guiding departed souls to the Underworld. Donning your winged sandals and hat, you glide effortlessly between heaven, earth, and Hades, becoming the most popular—and busiest—all-rounder in Greek mythology.
 
-#### How He Shaped Mythology
-- **Master of Boundaries**: Hermes is one of the very few Greek deities allowed to travel freely across Olympus, earth, and Hades—embodying language, commerce, travel, and communication.
-- **Inventor and Negotiator**: Tradition credits him with inventing the lyre, panpipes, scales, and letters, resolving conflict through wit and barter rather than violence.
-- **MBTI Perspective (ENTP)**: He radiates classic ENTP energy—inventive, sharp-tongued, playful with rules, and uniquely gifted at turning tight corners into win-win trades.
+#### How He Shaped Myth & Culture
+- **Symbol of Commerce and Communication**: Closely identified with the Roman god Mercury (associated with quicksilver/fluidity), Hermes remains an enduring emblem of trade, diplomacy, postal services, and rapid exchange to this day.
+- **Cross-Boundary Guide (Psychopomp)**: Not only the protector of travelers (ancient Greeks placed stone markers called *herms* at crossroads for safe journeys), he is also one of the few deities able to freely enter and exit the Underworld, lending crucial aid to heroes like Perseus and Odysseus.
+- **Wit Over Brute Force**: Hermes proves that beyond strength and warfare, **intelligence, humor, and win-win negotiation** can resolve conflicts—even among immortal gods.
 
-#### Further Reading
-- Classical Text: *Homeric Hymn to Hermes*
+#### Further Reading & References
+- Classical Greek Literature: *Homeric Hymn to Hermes*
+- Mythology Reference: [Theoi Greek Mythology - Hermes](https://www.theoi.com/Olympios/Hermes.html)
 
-## ending_merchant
-### Ending: Golden Network of Ideas (Extension Path)
-<!-- ending: true, badge: Cultural Exchange Path, historical: false -->
-In this ending, you channel every ounce of your cleverness into connecting human civilization.
+## ending_guild
+### Ending: The Olympian Alliance of Art and Commerce (What-If Line)
+<!-- ending: true, badge: Alternate What-If, historical: false -->
+Instead of handing over the lyre outright, you propose a partnership: "Why not team up? You handle the performances and tours, and I'll take care of ticket promotion, venue bookings, and merchandise!"
 
-You teach merchants across rival cities how to draft written contracts, weigh goods fairly, and replace pointless raids with sharp negotiation and trade. As white sails multiply across the Aegean and strangers exchange stories in busy plazas, you perch happily atop a mast—strumming a brand-new tune.
+The proud sun god is won over by your grand vision. Before long, Mount Olympus hosts the first-ever "Festival of the Gods," drawing crowds from the Temple of Delphi to the Acropolis of Athens. You even invent the earliest "event vouchers" and "inter-city delivery service," boosting the economy of ancient Greece centuries ahead of schedule.
 
-#### How He Shaped Mythology
-- Ancient Greeks erected stone boundary markers called *hermae* at crossroads and markets, honoring Hermes as protector of safe roads and fair trade.
-- This path expands his legacy as the spark behind commerce, language, and cross-cultural exchange.
+#### How He Shaped History & Imagination
+- While traditional myths tell of Hermes trading the lyre outright, this alternate path highlights his true essence as the **god of commerce**: with enough demand and creativity, anything can be turned into value.
 
-#### Further Reading
-- Cultural Study: Hermes and Trade Networks in the Ancient Aegean
+## ending_diplomat
+### Ending: Chief Negotiator of the Three Realms (Character Extension Line)
+<!-- ending: true, badge: Debater's Path, historical: false -->
+Beyond trading the lyre and the cattle, you make a bold request to Zeus: establish an "Olympian Crisis Management & Mediation Office," with you as its Chief Negotiator.
+
+From then on, whenever Greek deities squabble over territory, worship, or pride—even threatening to spark divine wars—you swoop in right on time in your winged sandals, waving the Caduceus. You defuse fury with humor and craft compromises that leave both sides convinced they got the better end of the bargain. Thanks to your efforts, countless tragedies in Greek mythology quietly turn into lively, well-resolved debates.
+
+#### How He Shaped History & Imagination
+- Hermes frequently served as Zeus's trusted envoy in myth (such as persuading Calypso to release Odysseus). This ending amplifies his **ENTP debater** and **diplomatic mediator** charm, reminding us that clever communication can rewrite destiny.

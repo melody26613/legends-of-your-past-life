@@ -1,174 +1,147 @@
 ---
 id: apollo
 name: Apollo
-title: Prophet Beneath the Scorching Light
-theme: mythology
-era: Age of Olympus | Greek Mythology, Temple of Delphi
+title: God of Light and Prophecy
+theme: greek-gods
+era: Greek Mythology｜Olympus・Delphi
 mbti: ENFJ
-secondaryMbti: [ENFP, ENTJ]
-traits: [Radiant Charisma, Idealistic Guide, Fear of Rejection]
-avatar: assets/images/mythology/apollo.svg
-mood: dramatic
+secondaryMbti: [INFJ, ENFP]
+traits: [Rational Order, Prophetic Insight, Artistic Inspiration]
+avatar: assets/images/gods/apollo.svg
+mood: radiant
 estimatedMinutes: 7
-summary: God of light, music, prophecy, and healing. He illuminates the path for gods and mortals alike, yet faces a haunting question in both love and prophecy: is his radiance guiding others, or burning them?
-quote: People gaze up at the sun, forgetting that those who stand too close lose even their own shadows.
+summary: Son of Zeus and Leto, the Olympian god of light, prophecy, music, and healing. He established the oracle at Delphi, defended order with his golden bow, and guided mortals with his lyre.
+quote: Know thyself, and nothing in excess.
 ---
 
 ## start
-### Act I: The Golden Lyre and Eros's Arrow
-The laurel trees of Delphi sway gently in the morning breeze as you pluck the strings of your golden lyre, enchanting all of Olympus. You are the embodiment of light, art, medicine, and prophecy. Wherever you walk, gods and mortals alike naturally turn toward your radiance.
+### Act I: Birth on the Floating Island
+Long ago, before clear order was established in the world, your mother Leto became pregnant with the twin children of Zeus, King of the Gods. Driven by jealousy, Queen Hera cursed the earth so that no land dared shelter Leto to give birth.
 
-Today, in the sunlit woods, you spot young Eros stringing his small bow and tease him with a confident smile: "Little one, bows are weapons for warriors and hunters. Leave the serious archery to us, and stick to lighting small sparks in mortal hearts."
+In the end, only the barren, floating island of Delos opened its arms to her. You were born amidst golden radiance and the song of swans. Unlike your twin sister Artemis, you declared your mission from the very moment of your birth: *"The lyre and the curved bow shall be dear to me, and I will declare to mortals the unerring will of Zeus."*
 
-Eros narrows his eyes without a word. Quietly, he draws two arrows from his quiver: one gleaming with gold strikes your chest, while the other—dull and heavy with lead—flies straight into the river nymph Daphne.
+Because of your birth, Delos was transformed into an eternal sanctuary. Yet, as you gaze toward the distant Greek mainland, you see humanity still groping through fear and chaos. You decide to leave your birthplace and seek a sacred mountain where mortals can hear the voice of the divine—
 
-- [Ignore the sudden ache in your chest and return to your duties at the Oracle of Delphi] -> oracle_duty
-- [Follow the fierce pull in your heart and chase after the fleeing nymph through the forest] -> chase_daphne
+- [Sling your golden bow over your shoulder and journey to Delphi at the foot of Mount Parnassus] -> delphi_python
+- [Take up your lyre and wander through the Greek city-states to soothe restless hearts with music] -> music_wandering
 
-## oracle_duty
-### Act II: An Echo That Cannot Be Ignored
-Suppressing the unfamiliar heat in your chest, you return to the Temple of Delphi. Kings, philosophers, and poets from across Greece kneel before your sanctuary, desperate to hear your prophecies of the future.
+## delphi_python
+### Act II: Shadow of the Delphic Serpent
+Following the clear mountain springs, you arrive at Delphi—a valley cradled by peaks, regarded as the very center of the earth. However, local shepherds warn you in terror that a massive, ancient serpent named **Python** lurks deep within the cavern. It guards the sacred spring, and having once pursued your mother under Hera's orders, it now keeps mortals away in fear.
 
-You generously offer them hope, poetry, and guidance. Yet once the crowds disperse, your gaze drifts back to the emerald laurel groves outside—your mind filled with the image of Daphne running free beneath the canopy.
+The giant serpent slithers slowly out of the cave, its scales gleaming with dark, venomous green light in the sun. Its low hiss shakes the entire valley. This is not merely a personal grudge; it decides whether Delphi can become a beacon guiding all of humanity.
 
-For the first time, you realize that even a god who foresees everything can be overwhelmed by a desire he cannot control.
+- [Draw your golden bow and end the serpent's threat with a volley of radiant arrows] -> build_oracle
+- [Suppress the serpent with blinding divine light and compel it to yield guardianship of the sanctuary] -> purify_sanctuary
 
-- [Go to her and pour out your heart with all the grace and glory you possess] -> chase_daphne
-- [Turn this longing into music and watch over her from afar, respecting her freedom] -> distant_song
+## music_wandering
+### Act II: Lyre Songs and Plagues in the Cities
+You walk along the Aegean Sea, playing the lyre gifted to you by Hermes in bustling markets and plazas. Farmers and nobles who had been bitterly feuding over land and water gradually lower their weapons, their eyes clearing with sudden peace at the sound of your strings.
 
-## chase_daphne
-### Act II: Pursuit Beneath the Laurels
-"Daphne, stop! I am no beast, nor your enemy!" you call out through the trees, your golden cloak billowing behind you. "I am the son of Zeus, master of the sun and music—stand beside me, and I will give you the brightest glory in the universe!"
+Yet in the city-state of Crisa, you hear distant wails drifting down from Mount Parnassus—pilgrims terrified by the serpent Python. The city elders turn to you in plea: "Noble God of Light, without a deity anchored at the center, humanity easily falls back into fear."
 
-Yet the lead arrow fills Daphne's heart with inexplicable dread. Running faster toward the riverbank, she cries out desperately to her father, the river god: "Father! Save me—take away this form that invites the chase of gods!"
+- [Accept the elders' plea and set out immediately for Delphi to challenge the serpent] -> build_oracle
+- [Leave behind knowledge of medicine and calendars for the city first, then depart for Delphi] -> purify_sanctuary
 
-Just as your fingertips brush her shoulder, her skin turns rough as bark. Her feet root deep into the earth, and her outstretched arms bloom into green laurel branches.
+## build_oracle
+### Act III: Oracle and Remorse Beneath the Laurel
+*Twang—!* Your arrows of light pierce Python straight through its vital spot. As the great serpent falls, stillness returns to the valley, and the sunlight over Delphi shines clearer and warmer than ever before.
 
-- [Embrace the cold tree in grief, vowing that the laurel will forever be your sacred crown] -> laurel_grief
-- [Step back immediately, kneeling before the tree to question why your "love" became a chase] -> laurel_reflection
+Yet you do not let pride consume you. By sacred ancient law, even a god must undergo purification after taking a life. You quietly weave a wreath of laurel branches, travel to the Vale of Tempe in Thessaly to cleanse your hands, and then return to Delphi to establish the most famous **Temple of Apollo** in all of Greece, where the priestess Pythia delivers prophecies of the future.
 
-## distant_song
-### Act II: An Unanswered Melody
-Restraining your impulse, you sit upon a cliffside and play the tenderest melody you have ever composed. The notes drift over the valley; birds pause in midair, and wild beasts bow their heads, moved by your devotion.
+Just as the temple is completed, two very different figures appear before you: Marsyas, a talented yet proud mortal musician, and Daphne, a river nymph whom Eros's golden arrow has compelled your heart to desire.
 
-Yet Daphne simply frowns slightly and retreats deeper into the forest.
+- [Remind yourself of divine restraint and grace, turning first to answer the mortal musician's challenge] -> music_contest
+- [Follow the surge of emotion in your chest and step forward to confess your love to Daphne] -> daphne_pursuit
 
-A minor deity whispers beside you: "Lord Apollo, no one can resist your light forever. If you wish to win a heart, why not offer a gift too magnificent to refuse—such as the sight of the future?"
+## purify_sanctuary
+### Act III: Covenant of Light and Order
+With dazzling golden light, you banish the miasma surrounding Python. Instead of rushing to destroy it, you strike a covenant with the ancient creature, letting it slumber peacefully beneath the temple to become the spiritual root of the prophetic spring. Witnessing both your majesty and your mercy, the people of Delphi gather and acclaim you as guardian of the sanctuary.
 
-- [Shake your head, accepting that love cannot be forced, and turn your gaze toward Troy and Princess Cassandra] -> cassandra_gift
-- [Give in to your longing and walk into the woods once more to speak to her honestly] -> laurel_reflection
+Upon the stone pillars of the temple, you carve two maxims that will echo across millennia: **"Know Thyself"** and **"Nothing in Excess."**
 
-## laurel_grief
-### Act III: The Unfading Wreath
-Your fingers trace the rough bark, where a faint heartbeat still seems to linger. Gathering a few emerald leaves, you weave them into a wreath and set it upon your brow. "If you cannot be my bride," you whisper hoarsely, "you shall be my sacred tree. From this day on, my lyre, my bow, and every hero and poet shall wear your leaves."
+Yet light brings its own trials—even a god, when facing mortal praise and personal desire, must learn not to cross the line.
 
-You turn your heartbreak into immortal legend, and Olympus praises your devotion.
+- [Accept the challenge of a musician from afar and prove through music what true "harmony" means] -> music_contest
+- [Catch sight of Daphne running through the woods and find yourself unable to stop from chasing after her] -> daphne_pursuit
 
-Not long after, in the mortal city of Troy, you encounter another clear-eyed soul hungry for truth—Princess Cassandra. Once again, you long to pour all your light into her life.
+## music_contest
+### Act IV: Symphony of Lyre and Double Flute
+The satyr Marsyas has found the double flute discarded by Athena. Blowing wild, feverish melodies from it, he boldly challenges you: "Your lyre is far too rational—my flute is what sets the soul ablaze!"
 
-- [Grant her the gift of prophecy without hesitation, hoping she will stand beside you as an equal] -> cassandra_gift
-- [Remember Daphne's tragedy, and pause first to ask Cassandra what she truly desires] -> listen_first
+You invite the nine Muses to serve as judges. Marsyas's flute burns like wildfire, setting even the beasts of the forest dancing. Then you pluck the strings of your lyre; crystal-clear notes wash over the valley like dawn, weaving order, poetry, and sacred dignity into one. In the end, the Muses declare you the victor.
 
-## laurel_reflection
-### Act III: The Blind Spot of Brilliance
-You sit alone beneath the laurel tree, your golden lyre resting silent across your knees. Only as dusk falls do you recognize your blind spot: you always believed that offering someone your greatest glory, wisdom, and light was the highest form of love.
+Looking down at the defeated challenger trembling with pride turned to fear, you recall the maxim carved upon your own temple—"Nothing in excess."
 
-You never once stopped to ask whether she simply wanted to breathe freely inside her own shade.
+- [Enforce the harsh mythic law to punish hubris, upholding the absolute order of gods and art] -> final_crossroad
+- [Spare Marsyas, asking only that he use his flute to comfort weary travelers rather than defy the gods] -> mercy_crossroad
 
-As evening wind rustles the leaves, a prayer drifts up from Troy—young Princess Cassandra stands in the temple, seeking the wisdom to foresee her city's fate.
+## daphne_pursuit
+### Act IV: The Running Laurel Tree
+Struck by Eros's leaden arrow, Daphne's heart rejects all romance; struck by the golden arrow, you experience for the first time a burning longing that even the God of Reason cannot control.
 
-- [Still unable to resist offering a grand gift, bestow upon her the power of prophecy] -> cassandra_gift
-- [Approach her with newfound humility, offering only the guidance she can bear and respecting her choice] -> listen_first
+You call her name through the woods, promising protection and glory, yet the more urgently you pursue, the faster she flees. Reaching the riverbank, exhausted, she cries out to her father, the river god: "Change my form, and save me from this suffocating love!"
 
-## cassandra_gift
-### Act IV: The Cursed Truth
-You bestow the gift of prophecy upon Cassandra, expecting her to look up at you with devotion. Yet when she glimpses the blazing future of Troy's destruction, she recoils in terror and rejects your love.
+In an instant, her feet take root deep in the soil, her arms stretch into emerald branches, and she becomes a graceful laurel tree. You halt in your tracks and gently touch the bark where you can still feel a faint heartbeat, overwhelmed by sorrow and regret.
 
-Humiliation and wounded pride overwhelm your reason. You do not take back the gift of prophecy; instead, you lean close and seal her lips with a cold curse: "Since you reject the god who gave you light, keep the truth—yet no one shall ever believe a word you speak!"
+- [Let go of your obsession and pluck a single laurel branch to weave into a crown, forever honoring this unrequited love] -> final_crossroad
+- [Declare before all the Olympians: true light must never force anyone against their will] -> mercy_crossroad
 
-Cassandra widens her eyes in despair as tears spill down her cheeks. Yet the moment you turn away, an unexpected emptiness hollows out your chest—is this truly what victory feels like?
+## final_crossroad
+### Act V: The Radiant Throne of Olympus
+As centuries pass, the Oracle of Delphi becomes the foremost spiritual beacon of the Greek world. Whether city-states debate going to war, voyagers prepare to sail across uncharted seas, or the philosopher Socrates seeks the meaning of wisdom, all journey to your temple for guidance.
 
-- [Harden your heart and return to Olympus, guarding the dignity and majesty of the sun god] -> pride_path
-- [Return to her side on the eve of Troy's fall to undo the cruelty you inflicted] -> atonement_path
+Yet in the long river of myth, your prophecies are often cryptic—you do not make choices for mortals, offering instead a riddle they must spend a lifetime deciphering.
 
-## listen_first
-### Act IV: Learning to Dim the Light
-Instead of pouring divine visions into Cassandra's mind, you sit calmly on the temple steps and ask: "Seeing the future often brings the pain of knowing what cannot be changed. Knowing that, do you still wish for this power?"
+> "Light does not walk the road for you; it illuminates the choices beneath your feet."
 
-Cassandra remains silent for a long moment before shaking her head. "I am simply afraid of losing the people and city I love."
+Now, facing a young pilgrim standing before your temple doors, lost about the future of their city, how do you choose to answer the world?
 
-With a quiet smile, you withhold the overwhelming prophecy and teach her instead how to face an uncertain tomorrow with music and courage. This time, you do not gain a worshipper—you gain a true friend.
+- [Maintain sacred mythic distance and deliver a veiled prophecy, letting mortals grasp their fate themselves] -> ending_myth
+- [Set aside divine aloofness, sit beside the pilgrim, and share music and healing as knowledge mortals can hold] -> ending_enlightenment
 
-- [Carry this wisdom of restraint and listening back to Delphi, becoming a gentler god of prophecy] -> gentle_sun
-- [Continue watching over the rise and fall of mortal kingdoms, fulfilling the grand shape of myth] -> pride_path
+## mercy_crossroad
+### Act V: Gentle Radiance and a New Choice
+Through the trials of artistic rivalry and lost love, you have come to understand the true weight of restraint. You are no longer merely the distant God of the Sun and Prophecy; you have begun to listen to the quietest sighs in mortal hearts.
 
-## pride_path
-### Act V: The Maxim of Delphi
-Troy eventually falls to ash, and Cassandra walks her tragic road crying warnings to deaf ears.
+The young poet who once sought your counsel returns to Delphi holding a sprig of laurel and asks softly: "Noble Apollo, if even gods can err and know heartbreak, how should we mortals face our own imperfections?"
 
-Returning to the Temple of Delphi, your eyes rest upon the words carved into the stone pillar: *"Know Thyself."* You guided countless mortals to see their destinies clearly, yet across the long centuries of myth, you lost yourself again and again between love and control.
+You smile and pluck your lyre, letting warm golden light spill across the entire valley.
 
-- [Remain the radiant, magnificent, yet deeply tragic sun god of Greek legend] -> ending_myth
-- [Before dawn breaks, sing a quiet elegy of apology toward the laurel grove and distant ruins] -> ending_atonement
-
-## atonement_path
-### Act V: A Belated Dawn
-On the final night before Troy falls, you step quietly into the shadowed temple and lift the curse from Cassandra's lips. Though the wheel of fate can no longer be halted, this time the people around her finally hear her truth—and hold her close.
-
-You do not demand her love or her gratitude. Dimming your blinding radiance into the soft glow of early morning, you simply illuminate the path before her.
-
-- [Return to Olympus knowing that true love sets others free rather than claiming them] -> ending_atonement
-- [Content with this quiet peace, remain forever a gentle spark guarding mortal art and hope] -> ending_gentle
-
-## gentle_sun
-### Act V: The Right Amount of Warmth
-From that day onward, the Temple of Delphi becomes more than a hall of stern omens—it becomes a sanctuary for weary hearts.
-
-People still revere your music, healing, and poetry, not out of fear of your scorching authority, but because they know Apollo's light keeps a gentle measure: bright enough to banish the dark, yet never so fierce that it burns a free soul.
-
-- [Guard human art and reason with clear, steady warmth until the end of time] -> ending_gentle
-- [At quiet dusks, remember Daphne running beside the river and smile a silent blessing] -> ending_myth
+- [Weave this lesson into your oracles, reminding posterity that "knowing one's own limits" is where wisdom begins] -> ending_myth
+- [Leave the high temple above the clouds, disguise yourself as a mortal minstrel, and walk among humanity to bring light and healing] -> ending_humanity
 
 ## ending_myth
-### Ending: Radiant and Solitary Sun God (Mythological Path)
-<!-- ending: true, badge: Mythological Path, historical: true -->
-You are the most brilliant—and most paradoxical—deity of Greek myth. Blessed with unmatched artistry, charm, and authority, your lyre calms wars and your oracles steer empires.
+### Ending: The Eternal Oracle of Delphi (Mythic Mainline)
+<!-- ending: true, badge: Mythic Mainline, historical: true -->
+You remain the most radiant god atop Mount Olympus. In the sanctuary of Delphi, your laurel trees stay evergreen, the priestess Pythia speaks your prophecies amidst rising mists, and your lyre forever leads the chorus of the Muses.
 
-Yet between the rustle of laurel leaves and the tears of Cassandra, you remain forever touched by divine pride and fierce passion: you illuminate the entire world, yet often forget in your overwhelming devotion to ask what others truly want.
+Just as ancient Greek mythology portrays you, you hold both the gentleness of healing and enlightenment and the majesty of order with a touch of divine distance. Whenever mortals gaze up at the sun and stars, they remember the two reminders carved into stone: "Know thyself," and "Nothing in excess."
 
-#### How He Shaped Mythology
-- **Master of Many Domains**: In Greek mythology, Apollo governs light, music, poetry, prophecy, and medicine, embodying the pinnacle of reason, order, and artistic beauty.
-- **The Oracle of Delphi**: His sanctuary at Delphi stood at the heart of ancient Greek spiritual life, bearing the famous maxim *"Know Thyself"*—a cornerstone of Western philosophy.
-- **MBTI Perspective (ENFJ)**: He reflects both sides of the ENFJ archetype—deeply inspiring and eager to uplift others with his vision, yet vulnerable to controlling impulses when his guidance or affection is rejected.
+#### How He Shaped Culture & History
+- **Influence of the Oracle of Delphi**: In real ancient Greek history, the Temple of Apollo at Delphi served as a major political and religious center across city-states, shaping countless wars, colonies, and laws.
+- **Symbol of Reason and Art**: The philosopher Friedrich Nietzsche famously coined the "Apollonian" spirit (representing reason, restraint, harmony, and order), which became a cornerstone of Western aesthetics and philosophy.
+- **Patron of Medicine and Literature**: Apollo's son Asclepius was revered as the god of medicine, while Apollo himself inspired countless poems, paintings, and sculptures (such as the *Apollo Belvedere*).
 
-#### Further Reading
-- Classical Text: Ovid, *Metamorphoses* (Apollo and Daphne)
-- Classical Text: Aeschylus, *Agamemnon* (The Prophecy of Cassandra)
+#### Further Reading & References
+- Classical literature references: *Homeric Hymn to Apollo* and Ovid's *Metamorphoses*
 
-## ending_atonement
-### Ending: Dawn of Letting Go (Extension Path)
-<!-- ending: true, badge: Redemption Path, historical: false -->
-This time, you did not allow pride to eclipse your tenderness. With a quiet elegy, you apologized to every soul once scorched by your brilliance and learned the courage to step back.
+## ending_enlightenment
+### Ending: The Enlightener Among Mortals (What-If Route)
+<!-- ending: true, badge: Historical What-If, historical: false -->
+You refused to let your oracles remain trapped in obscure riddles. Under your guidance, Delphi became not only a shrine for seeking the future, but an academy gathering musicians, physicians, astronomers, and philosophers.
 
-The laurel wreath still crowns your brow, yet it no longer symbolizes possession. Instead, it serves as a gentle reminder: true glory lies in knowing when to soften your light so others have room to breathe.
+Mortals no longer merely feared divine power; they learned to observe the stars with rational eyes, fight disease with herbs, and soothe grief with poetry. Your radiance fell from the skies directly into the eyes of every human being.
 
-#### How He Shaped Mythology
-- Though many of Apollo's traditional love myths end in tragedy, he also stood throughout antiquity as a deity of music, purification, and healing.
-- This path explores another possibility of brilliance: when a charismatic guide learns to listen and let go, his light finally heals rather than wounds.
+#### How He Shaped Culture & History
+- In this alternate ending, Apollo embodies the pinnacle of ancient Greek enlightenment and reason—a deity who is not merely worshipped, but serves as a guide to human knowledge and self-awareness.
 
-#### Further Reading
-- Classical Text: Ovid, *Metamorphoses*
+## ending_humanity
+### Ending: The Minstrel in the Marketplace (Gentle Extension)
+<!-- ending: true, badge: Gentle Extension, historical: false -->
+For a time, you leave your golden bow upon Olympus, taking only your lyre and a single laurel sprig as you walk the earth disguised as a young traveler.
 
-## ending_gentle
-### Ending: Just Enough Light (What-If Path)
-<!-- ending: true, badge: What-If Path, historical: false -->
-In this gentler alternate myth, you refused to let Eros's arrow drive you into blind pursuit, nor did wounded pride lead you to curse a mortal prophetess.
+No one knows that the gentle minstrel singing in taverns and tending sick children in plague-stricken towns is the mighty God of the Sun and Prophecy. You learn to view the world from a mortal's height—and whenever people lose their way in the dark, a clear melody from your strings rises quietly alongside the first light of dawn.
 
-You remain Olympus's brightest god of music and truth, having learned to treat every human heart like a delicate lyre string: pull too tightly and it snaps; only the right distance and warmth create harmony.
-
-#### How He Shaped Mythology
-- Apollo's dual symbols were the bow and the lyre invented by Hermes: the bow represented awe-inspiring distance and punishment, while the lyre stood for balance, harmony, and restraint.
-- This alternate path embraces the philosophy of the lyre, making him a gentle beacon of wisdom.
-
-#### Further Reading
-- Classical Text: *Homeric Hymn to Apollo*
+#### How He Shaped Culture & History
+- This ending echoes the Greek myth in which Apollo walked among mortals (such as tending herds for King Admetus), highlighting that beneath his majesty, the God of Light also possesses deep empathy for mortal joys and sorrows.

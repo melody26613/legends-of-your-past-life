@@ -1,165 +1,175 @@
 ---
 id: artemis
 name: Artemis
-title: Law of the Wild Beneath the Silver Bow
-theme: mythology
-era: Age of Olympus | Greek Mythology, Forests of Arcadia
+title: Goddess of the Moon and the Hunt
+theme: greek-mythology
+era: Ancient Greek Mythology | Mount Olympus & the Wild Forests
 mbti: ISTP
-secondaryMbti: [INTJ, ISFP]
-traits: [Fiercely Independent, Clear Boundaries, Wild Instinct]
+secondaryMbti: [INTP, ISFP]
+traits: [Fierce Independence, Precise Decisiveness, Strong Boundaries]
 avatar: assets/images/mythology/artemis.svg
-mood: dramatic
+mood: mysterious
 estimatedMinutes: 7
-summary: Virgin goddess of the hunt, wilderness, and the crescent moon. Rejecting the hollow ceremonies and bonds of Olympus, she runs free with her silver bow—enforcing the pure, unyielding laws of the forest when mortals cross the line.
-quote: The forest listens to no excuses; a silver arrow only knows the boundary.
+summary: One of the twelve Olympian gods, goddess of the hunt, wilderness, and the moon. Rejecting marriage and the confines of temples, she roams the mountains with her silver bow and hounds, guarding the vulnerable and the boundaries of her freedom.
+quote: My arrows are never loosed to please anyone; they guard only the quiet of the wild.
 ---
 
 ## start
-### Act I: A Silver Bow Beyond the Temples
-The golden halls of Olympus are always loud and artificial. While your twin brother Apollo plucks his lyre to the applause of banqueting gods, you slip silently into the forests of Arcadia, clad in a short tunic with the silver bow forged by the Cyclopes across your back.
+### Act I: Birth on Delos and a Father's Promise
+The sea breeze is sharp with salt, and the palm trees of Delos rustle beneath the stars. Because the queen of the gods, Hera, pursued your mother Leto in jealousy, no land on earth dared offer her a place to give birth. At last, she delivered you on this floating island—and moments after your own birth, you helped her deliver your twin brother, Apollo.
 
-At three years old, sitting on your father Zeus's knee, you asked for no palace and no marriage—only eternal freedom, untamed wilderness, and sixty swift nymphs to run beside you.
+Years later, Zeus, king of the gods, sits upon his golden throne on Mount Olympus, eager to make amends for the hardships you and your mother endured. He lifts the young you onto his knee and asks gently, "My brave daughter, what gift do you desire? Grand cities, wealthy altars, or a divine husband worthy of your name?"
 
-Tonight, moonlight filters through pine needles onto damp moss. The faintest snap of a dry twig instantly sharpens your instinct: an outsider has crossed into sacred ground.
+The gods around the hall smile as they wait for your answer, as though your future were already decided. You look down at your dirt-stained hands and realize you already know the exact answer you want.
 
-- [Hold your breath, nock a silver arrow, and track the scent and footprints in silence] -> track_intruder
-- [Lower your bow and give the low cry of an owl, warning the wanderer to turn back] -> silent_warning
+- ["I want neither marriage nor cities. Give me a silver bow, sixty attendants, and freedom that never bows."] -> ask_for_freedom
+- ["Give me all the untamed mountains and forests. Only where mortals cannot reach can I truly breathe."] -> claim_wilderness
 
-## track_intruder
-### Act II: The Trespasser by the Spring
-Gliding silently through the branches like a shadow, you drop onto a mossy rock beside the hidden forest spring.
+## ask_for_freedom
+### Act II: The Silver Bow, the Hounds, and the Cyclopes' Forge
+Zeus bursts into laughter, delighted by your rare independence and ambition, and nods in agreement to every request. You waste no time lingering at the banquets of Olympus and set out at once.
 
-Beneath the moonlight, a young mortal hunter pushes through the bushes and freezes at the water's edge. It is Actaeon, prince of Thebes, who wandered into your sacred grove while chasing a white stag with his pack of fierce hounds.
+You travel to the volcanic island of Lipara, where the Cyclopes hammer thunderbolts upon deafening anvils. Sparks erupt in blinding showers that keep even many male gods at bay, yet you calmly state what you need: the lightest, deadliest silver bow ever forged, and a quiver full of arrows.
 
-Water splashes as your nymphs cry out in alarm, gathering tightly around you to shield you with their cloaks. In Actaeon's eyes shines shock—alongside the breathless, unguarded awe of a mortal who has stumbled upon a divine secret.
+Next, you journey to Arcadia to visit Pan, the half-man, half-goat god of the wild, who stands ready to offer you his fiercest hunting hounds to track prey through the dense woods.
 
-- [Without hesitation, scoop up the icy spring water and cast it at him to enforce the law of the grove] -> stag_curse
-- [Aim your silver arrow at his brow and coldly demand he lower his weapon and explain himself] -> interrogate_hunter
+- [Choose the fastest hounds with the sharpest sense of scent and begin your first patrol of the wild] -> forest_patrol
+- [Stay at camp to test the bow's draw weight and wind resistance until you know every detail of your weapon] -> test_bow
 
-## silent_warning
-### Act II: An Unheeded Warning
-Your owl call echoes across the quiet night, causing nearby deer to lift their heads and listen carefully. It is the wilderness's final gesture of mercy toward an intruder.
+## claim_wilderness
+### Act II: Stillness Far from the Temples
+Your answer hushes the great hall for a moment. The gods, so accustomed to mortal worship and offerings, struggle to understand why anyone would willingly turn down thriving cities.
 
-Yet moments later, the frantic baying of hounds and pounding footsteps shatter the stillness. Rather than retreating, the hunter bursts eagerly through the vines straight toward the spring.
+Still, Zeus honors his word. You accept your silver bow and gold-trimmed quiver, gather a band of forest nymphs who have also sworn never to marry, and leave the glittering halls of Olympus without looking back.
 
-It is young Actaeon. Seeing you and your startled nymphs in the moonlight, he stops abruptly—yet his fingers remain tightly clenched around his spear.
+To you, the scent of pine needles and damp earth is far preferable to courtly intrigue. As you set up your first camp deep in the Arcadian mountains, unfamiliar noises and the clatter of hooves suddenly echo from the distant trees.
 
-- [Treat it as deliberate defiance of the wild and deliver swift punishment upon him] -> stag_curse
-- [Step calmly onto the bank and give him three seconds to turn away and forget what he saw] -> interrogate_hunter
+- [Climb silently into the treetops to observe the intruders' identity and intent] -> forest_patrol
+- [Draw your silver bow and loose a warning shot straight into the tree trunk ahead of them] -> test_bow
 
-## stag_curse
-### Act III: Antlers and Silence
-Cold spring water splashes across Actaeon's face. You do not shout in fury; instead, your voice falls flat and chillingly calm: "Go tell the world what you saw here—if you can still speak."
+## forest_patrol
+### Act III: Actaeon's Accidental Intrusion
+Years later, you discover a hidden spring deep in a valley of Mount Cithaeron. Noon sunlight filters through the leaves onto the water. Setting aside your heavy quiver and tunic, you step into the cool pool with your nymphs to wash away the exhaustion of the hunt.
 
-In the next breath, branching antlers sprout from his brow. His arms lengthen into slender hooves, and the plea rising in his throat twists into the terrified bark of a stag.
+Suddenly, the snap of a dry twig breaks the silence behind the bushes. It is Actaeon, a young mortal hunter. He meant no offense; he simply lost his way while chasing a stag and stumbled upon the clearing at the exact moment you were bathing.
 
-Crueler still, his own loyal hounds catch the sudden scent of wild game. Barking furiously, the pack lunges straight toward their transformed master.
+Your nymphs shriek in panic, rushing to shield you from view. Actaeon freezes, shock and guilt written across his face. He is a mortal—if he leaves these woods, he might boast to others that he saw the goddess of the hunt naked.
 
-- [Turn calmly back toward the spring—the law of the wild demands a price for crossing the line] -> cold_law
-- [Before the hounds reach him, loose a warning arrow into the ground to scatter the pack] -> spare_prey
+- [Offer no chance for excuses; splash him with spring water and transform him into a stag] -> actaeon_stag
+- [Fix him with a cold stare and demand he swear an oath never to speak of what he saw today] -> actaeon_oath
 
-## interrogate_hunter
-### Act III: The Line Between Mortal and God
-Your arrowhead rests half an inch from Actaeon's brow, gleaming pale silver beneath the moon.
+## test_bow
+### Act III: Arrogant Provocation from the Mortal World
+While you sharpen your archery in the quiet mountains, rumors carried on the wind shatter your peace. During a festival in Thebes, Queen Niobe loudly mocks your mother, Leto, before all her citizens.
 
-Actaeon drops instantly to his knees on the moss, his voice trembling. "Goddess... I meant no offense! I lost my way pursuing a deer. I swear I will never speak a word of tonight to anyone!"
+"Why worship a goddess who could bear only two children?" Niobe boasts proudly. "I have seven handsome sons and seven beautiful daughters! In glory and strength, I far surpass her!"
 
-You watch him in silence. Across long centuries, you have heard countless hunters swear restraint, only to burn whole groves later for trophies. His eyes show no malice—yet how fragile is a mortal promise against time?
+In the world of ancient Greece, openly mocking the gods is the gravest offense (*hybris*, the sin of excessive pride). Your twin brother Apollo's face turns cold with rage as he lifts his golden bow and turns to you. "Sister, we must collect this debt with our own hands."
 
-- [Trust no mortal oath; transform him into a stag so the secret can never escape his lips] -> stag_curse
-- [Follow your instinct and let him go, taking his hounds as the price for his intrusion] -> spare_prey
+- [Descend upon Thebes beside Apollo and deliver a devastating lesson with your unerring arrows] -> niobe_judgment
+- [Hold your furious brother back and remind him that mortal foolishness is not worth staining your arrows] -> restrain_apollo
 
-## cold_law
-### Act IV: The Price of the Wild
-You do not turn back to watch Actaeon's fate. In the forest, wolves owe no apology to the deer, and storms ask no forgiveness from the nests they sweep away. You keep this sanctuary safe not through sentiment, but through boundaries that never bend.
+## actaeon_stag
+### Act IV: Silent Punishment and the Law of the Wild
+You say nothing more than necessary. Scooping up a handful of icy spring water, you fling it with precision straight into Actaeon's face.
 
-Yet as silence settles back over the clearing, a young nymph asks softly: "Lady Artemis... were we perhaps a little too cruel?"
+"Now go ahead and tell others you saw me—if you can," you say coldly.
 
-Wiping moisture from the curve of your silver bow, you pause in silence.
+In an instant, antlers sprout from his forehead, and human speech leaves his throat forever. Terrified, he turns to flee, only for his own beloved hunting hounds to mistake him for prey and give chase. Word of the tragedy spreads quickly across the Greek wilderness; from that day on, no mortal or god dares casually cross your boundaries.
 
-- [Tell her: "So long as mortals fear to trespass here, a thousand other creatures live in peace."] -> ruthless_guardian
-- [Offer no reply; slip deeper into the trees and gaze at the cold, solitary crescent moon] -> moon_reflection
+Yet on the moonlit journey back, looking across the empty ravine, a rare companion enters your sight: Orion, a towering giant and skilled hunter. He is one of the very few who can keep pace with you without ever trying to cage you.
 
-## spare_prey
-### Act IV: An Unlikely Exception
-You draw the silver bow and loose an arrow deep into the earth beside the pack. The sharp crack scatters the hounds whimpering into the undergrowth.
+- [Silently allow Orion to become your hunting partner, running side by side beneath the moon] -> orion_tragedy
+- [Notice yourself growing used to his presence and deliberately pull back into solitude] -> solitary_moon
 
-Gasping for air, Actaeon scrambles to his feet and flees blindly into the night. Only when his footsteps vanish down the valley do you lower your weapon.
+## actaeon_oath
+### Act IV: Rare Mercy and an Unexpected Companion
+You suppress the instinct to reach for your bow. Looking into Actaeon's panicked eyes, you judge him to be merely a lost youth, not a deliberate intruder. Pulling on your tunic, you speak with a voice like winter water: "Turn around and leave at once. If you ever breathe a word of today, the next thing you see will be my arrow."
 
-Your nymphs exhale with relief, yet look at you in quiet surprise—it is the first time they have seen the stern goddess of the hunt let a trespasser walk away.
+Actaeon trembles, swears a desperate oath, and scrambles out of the forest. The moment leaves you with a rare sliver of patience for humanity—but your real test arrives soon after. During a long hunt, you meet Orion, a giant hunter whose skill nearly matches your own.
 
-- [Tell yourself you simply saw no point wasting an arrow, returning to your solitary freedom] -> moon_reflection
-- [Wonder whether a silent pact could exist between disciplined hunters and the living forest] -> coexistence_path
+Neither of you speaks much, yet you coordinate hunts for massive beasts without even needing to exchange a glance. This effortless harmony fills Apollo with unease and jealousy; he fears his sister might waver from her vow of independence for anyone.
 
-## ruthless_guardian
-### Act V: The Eternal Hunting Ground
-From that night forward, hunters across Thebes and beyond remember the warning written in blood: never trespass upon the sacred springs of Arcadia beneath the moon.
+- [Ignore Apollo's warnings and continue competing with Orion in archery along the shore] -> orion_tragedy
+- [Sensing your brother's hostility and your own hesitation, choose to leave Orion and return to the deep mountains] -> solitary_moon
 
-You continue moving freely across misty ridges and shadowed pines. You crave neither mortal affection nor Olympian praise. Your silver bow guards young beasts and free spirits alike—pure, direct, and unyielding as the north wind.
+## niobe_judgment
+### Act IV: Cold Precision and the Cost of Wrath
+Hidden in the clouds, you and Apollo release your bowstrings in almost the exact same instant. Your arrows fly without sound, precise as a cold verdict—no unnecessary torment, no hesitation.
 
-- [Remain forever the calm, unbending guardian of wilderness and boundaries] -> ending_myth
-- [On a quiet snowy night, pause to lay a branch of fir beside the clearing where the stag once ran] -> ending_solitude
+Within moments, the square of Thebes falls into deathly silence. Overcome with grief, Niobe turns into a stone statue that weeps forever. You lower your silver bow, certain no one will mock your mother again. Yet as the wind sweeps over the ruined square, a quiet thought strikes you: perhaps you are not so different from the wrathful gods of Olympus after all.
 
-## moon_reflection
-### Act V: Wanderer Beneath the Crescent
-You sit alone on the highest cliff above endless dark pines, with the slender silver crescent hanging overhead.
+Returning to your coastal hunting grounds, you meet Orion, a giant who carries his own solitude. Under the stars, the two of you share rare, peaceful hunts—until Apollo coldly points at a dark speck bobbing far out in the sea and challenges you: "Sister, even I cannot hit that target out on the waves. Care to try?"
 
-You have always known you are unlike the rest of Olympus. They thrive on politics, romance, applause, and grand drama; you care only for the direction of the wind, the tension of your bowstring, and the untroubled ground beneath your feet.
+- [Trust your eyes and skill; draw your silver bow without hesitation and loose an arrow at the speck] -> orion_tragedy
+- [Sense the strange edge in Apollo's tone and lower your bow, refusing the pointless contest] -> solitary_moon
 
-In the distance, tiny village bonfires flicker warmly. You glance at them once, calm and detached, before vanishing silently into the mist.
+## restrain_apollo
+### Act IV: A Hunter Above the Fray
+"Apollo, if we step down every time a mortal makes a foolish boast, how are we any different from the gods obsessed with power?" You sling your silver bow across your back, calmly stopping your brother.
 
-- [Stay true to your nature—unclaimed, unhurried, and defined by no one else] -> ending_myth
-- [Though you keep your distance from mortal noise, quietly guide lost travelers out of winter storms] -> ending_coexist
+Though still reluctant, Apollo respects your judgment and refrains from unleashing a massacre upon the city. That restraint leaves your mind clear to hear the true voice of the wilderness—including a solitary giant who hunts along the waves, named Orion.
 
-## coexistence_path
-### Act V: A Silent Pact
-Years pass, and an unspoken law takes root along the forest edge: mortal hunters enter only in proper seasons, sparing young deer and avoiding the sacred springs. In turn, whenever blizzards sweep the valley, lost travelers occasionally spot a silver hind silently guiding them back to safe trails.
+You become rare companions who can walk side by side. Yet Apollo remains wary of this male presence. One day, while Orion is swimming far out in the sea, Apollo points toward the faint speck breaking the surface and smiles slyly: "They say you are the greatest archer alive. Can you hit that distant rock?"
 
-You never become a gentle shepherd, nor do you set aside your silver bow. You simply establish, with quiet practicality, a clear boundary where both wild things and mortals may survive.
+- [Let your competitive instinct take over and loose an arrow at the distant target on pure reflex] -> orion_tragedy
+- [Calmly read the ocean currents and Apollo's eyes, refusing the suspicious wager] -> solitary_moon
 
-- [Guard this steady, unspoken balance while keeping your own freedom intact] -> ending_coexist
-- [Knowing mortals eventually forget their vows, reclaim the forest completely] -> ending_myth
+## orion_tragedy
+### Act V: A Shooting Star Across the Night Sky
+Your arrows never miss. It slices cleanly through the sea wind and strikes true—yet when the tide washes the body onto the shore, you see the silver shaft lodged in Orion's brow was forged by your own hands.
 
-## ending_myth
-### Ending: Goddess of the Wild and Silver Bow (Mythological Path)
-<!-- ending: true, badge: Mythological Path, historical: true -->
-You are the purest symbol of independence in Greek myth. Claimed by no husband and bound by no courtly ritual, you live solely by your own rhythm amid mountains, moonlight, and taut bowstrings.
+In all your long, precise existence as a goddess, this is your first irreversible mistake. Apollo stands nearby in silence. You know he laid this cruel trap to protect your name and your vow.
 
-The tragedy of Actaeon teaches mortals reverence and seals your place as the untouchable guardian of the wild. Whether the world calls you cold or fiercely pure matters little—so long as the bowstring holds and the moon rises, the forest remains free.
+The sea breeze remains bitterly cold. You do not wail aloud; instead, you kneel quietly in the sand and neatly gather Orion's bow and belt.
 
-#### How She Shaped Mythology
-- **Embodiment of Independence**: Rejecting marriage and subservience, Artemis stood as one of antiquity's strongest symbols of autonomy, youth, and untamed nature.
-- **The Myth of Actaeon**: This classic tale reflected ancient Greek reverence for sacred boundaries and the danger of mortal transgression against the wild.
-- **MBTI Perspective (ISTP)**: She exemplifies classic ISTP traits—deeply valuing autonomy and personal space, disliking hollow social rituals, acting calmly and decisively, and operating by clear, practical logic.
+- [Lift Orion's spirit into the night sky as the constellation Orion, remaining forever solitary] -> ending_constellation
+- [Sever all ties with the gods of Olympus and vanish into the far northern wilds forever] -> ending_wilderness
 
-#### Further Reading
-- Classical Text: Ovid, *Metamorphoses* (The Tale of Actaeon)
-- Classical Text: *Homeric Hymn to Artemis*
+## solitary_moon
+### Act V: Beneath the High, Cold Moon
+You lower your bow. Whether out of fierce respect for your own boundaries or a refusal to let emotion or another's schemes steer your hand, you know clearly what you value most: freedom.
 
-## ending_solitude
-### Ending: Silent Tribute in the Snow (What-If Path)
-<!-- ending: true, badge: Mythological What-If, historical: false -->
-You still uphold the unyielding laws of the forest—yet on one hushed winter night, you return quietly to the edge of the sacred spring.
+You bid Orion farewell and politely decline Apollo's offer to walk beside you. The moonlight stretches your shadow long across the earth as you lead your nymphs back into the untouched peaks of Arcadia.
 
-You offer no apology and compromise no principle. You simply break off a frost-dusted branch of fir and set it silently on the stone. Between absolute freedom and absolute solitude, you acknowledge for one brief breath that even a goddess cool as the moon can feel the chill of the dark.
+Here, there are no elders to please, no attachments to cloud your aim—only the crisp twang of the bowstring and the unchanging order of the forest.
 
-#### How She Shaped Mythology
-- Though famed in myth for swift retribution, Artemis was also widely worshipped in antiquity as a tender protector of young creatures, children, and childbirth.
-- This alternate path glimpses the quiet sensitivity tucked behind her calm, resolute boundaries.
+- [Continue patrolling the mortal world as the eternal guardian of the moon and wilderness] -> ending_constellation
+- [Set aside divine pride and become a nameless shadow quietly watching over lone travelers and vulnerable life] -> ending_protector
 
-#### Further Reading
-- Classical Text: Euripides, *Hippolytus*
+## ending_constellation
+### Ending: The Silver Bow in the Night Sky (Mythological Mainline)
+<!-- ending: true, badge: Mythological Mainline, historical: true -->
+You set Orion's likeness into the cold winter sky, becoming the constellation humanity looks up to see for millennia to come. From that night onward, whenever the moon rises, you still drive your silver chariot across the heavens and draw your bow in forests no mortal knows.
 
-## ending_coexist
-### Ending: Quiet Watch Beneath the Moon (Extension Path)
-<!-- ending: true, badge: Balance Path, historical: false -->
-In this ending, you neither withdraw completely into icy peaks nor surrender to the clamor of mortal towns. Instead, you carve out a fair, workable line between two worlds.
+You belong to no male god and to no mortal city. Your existence remains the purest expression of freedom and firm boundaries.
 
-Hunters learn to respect the forest, and on dark winter nights a flicker of silver light occasionally guides lost children home through the snow. You remain the solitary Artemis—only now, the moonlight carries a quiet mutual respect.
+#### How She Shaped Myth and Culture
+- **Archetype of Independence**: In heavily patriarchal ancient Greek mythology, Artemis stands out as one of the few core Olympians who fully controls her own life, refuses marriage, and stands as an equal to the male gods.
+- **Guardian of Nature and the Vulnerable**: Though she never marries or bears children, she governs both the wild and childbirth—reflecting the ancient Greek reverence for nature as both ruthless and life-giving.
+- **Modern Science**: NASA named its modern crewed lunar exploration mission the **Artemis program**, honoring her as the twin sister of Apollo (namesake of the original Apollo moon landings).
 
-#### How She Shaped Mythology
-- In real ancient Greek religious practice, Artemis served not only as a punisher of trespassers, but as a guardian of borders and transitional spaces between civilization and wilderness.
-- This path captures her pragmatic wisdom: the most enduring peace rests upon respected boundaries.
+#### Further Reading & References
+- Ovid, *Metamorphoses* — preserves classic accounts of Actaeon and Niobe.
+- Homer & the *Homeric Hymns* — hymns dedicated to Artemis, mistress of the wild.
 
-#### Further Reading
-- Cultural Study: Artemis and Sacred Wilderness in Ancient Greek Religion
+## ending_wilderness
+### Ending: Shadow of the Unseen Wild (Severance Route)
+<!-- ending: true, badge: Severance Route, historical: false -->
+You never forgive Apollo's deception, and you never attend another banquet on Mount Olympus. Taking your silver bow, you walk into the far northern evergreen forests where sunlight barely reaches, erasing your name from mortal altars.
+
+Centuries pass, and humans gradually forget the goddess with the silver bow. Yet whenever a lost hunter faces despair in a blinding snowstorm, a mysterious arrow suddenly strikes a tree trunk ahead—pointing the exact, safe path home.
+
+#### How She Shaped Myth and Culture
+- In traditional mythology, Artemis and Apollo actually share a deeply loyal sibling bond; this route explores what might happen if her ISTP independence and strict principles drove her to make a total break.
+- She reminds us that true freedom sometimes demands total solitude—yet grants a purity untouched by anyone's power.
+
+## ending_protector
+### Ending: Silent Watch Beneath the Moon (Guardian Route)
+<!-- ending: true, badge: Guardian Route, historical: false -->
+Through calm judgment, you avoid an irreversible tragedy. You become neither a cold executioner nor a captive of attachment, finding instead the exact distance that suits you best: outside the mortal world, quietly safeguarding wild creatures, forests, and every soul that refuses to be boxed in by convention.
+
+Whenever the full moon climbs overhead and wolves howl across the valley, people know Artemis is still patrolling her domain.
+
+#### How She Shaped Myth and Culture
+- Before marriage, ancient Greek girls often dedicated their childhood toys or locks of hair to Artemis to mark the transition from free youth into adult life. Many modern works celebrate her as a quiet protector of ecology and the untamed spirit.

@@ -1,167 +1,159 @@
 ---
 id: anubis
 name: Anubis
-title: Eternal Guardian of the Scales
-theme: mythology
-era: Old Kingdom | Egyptian Mythology, The Duat
+title: Guardian of the Underworld Scales
+theme: egyptian-mythology
+era: c. 3100 BCE onwards｜Ancient Egypt
 mbti: ISTJ
-secondaryMbti: [INTJ, ISFJ]
-traits: [Impartial Justice, Keeper of Order, Steadfast Duty]
-avatar: assets/images/mythology/anubis.svg
-mood: reflective
+secondaryMbti: [ISFJ, INTJ]
+traits: [Order-Keeper, Impartial & Rigorous, Silent Guardian]
+avatar: assets/images/myth/anubis.svg
+mood: solemn
 estimatedMinutes: 7
-summary: The jackal-headed god of mummification and the afterlife. At the border between life and death, he weighs every human heart against the feather of truth to decide its eternal fate.
-quote: The living lie, and memories fade—but a heart upon the scales never hides its true weight.
+summary: The jackal-headed Egyptian god of the dead who invented mummification and weighs the hearts of the deceased against the Feather of Truth in the Hall of Ma'at—the most reliable guide on the road to eternal life.
+quote: The scales do not lie; the weight of the feather reveals the truth.
 ---
 
 ## start
-### Act I: The Embalming Tent by the Nile
-The night wind off the Nile carries dry desert sand and the heavy scent of myrrh. Standing in the shadow of the embalming tent, your hands move with practiced precision, wrapping linen strips and placing the final protective amulet gently over the deceased's chest.
+### Act I: The Jackal by the Nile and the Dark Night
+In Ancient Egyptian legend, the god of order, Osiris, ruled over a fertile and prosperous kingdom, while you—**Anubis**, the deity with the jet-black head of a jackal—always walked quietly along the edge of the desert among the tombs.
 
-Ever since you prepared the first mummy for the slain Osiris, you have carried this endless duty: preserve the body from decay, and guide the soul safely through the dark realm of the Duat to the Hall of Truth.
+Your appearance inspires awe among mortals: ancient Egyptians often saw jackals roaming near cemeteries after dusk, and thus revered you as the protector of graves. To you, however, guarding the dead is not merely about driving away tomb robbers; it is a sacred duty to uphold cosmic order (known in Ancient Egypt as **Ma'at**).
 
-Tonight, hurried and heavy footsteps echo outside the tent. The first soul awaiting judgment was once a powerful vizier of the Pharaoh. Holding a gilded scroll from the *Book of the Dead*, he approaches you with unmistakable pride.
+Yet tonight, an unusually restless hot wind blows across the desert. Osiris's brother, Set, has staged a coup, murdering Osiris and scattering his body parts across the Nile. The grieving queen, Isis, has painstakingly gathered and pieced her husband's body back together, only to find that the flesh is rapidly decaying. Without an intact body, the soul can never enter the afterlife.
 
-- [Follow the ancient ritual strictly, taking his scroll and ordering him to begin the Negative Confession] -> ritual_trial
-- [Observe the fleeting flicker of panic in his eyes, and quietly advise him to speak honestly before the judgment] -> quiet_warning
+Isis looks at you through her tears: "Anubis, you are the master of embalming and tombs. Please save him."
 
-## ritual_trial
-### Act II: The Golden Scales in the Hall of Truth
-You lead the vizier into the Hall of Two Truths, where forty-two deities sit in solemn silence. At the center stands the golden scales calibrated by your own hands, bearing the white feather of Ma'at—truth and cosmic order—on the right pan.
+- [Immediately plan a rigorous embalming ritual to craft the first immortal body] -> first_mummy
+- [First investigate Set's curse and the fragments of the soul to ensure the ritual is foolproof] -> check_curse
 
-The vizier recites the spells from his scroll flawlessly: "I have not stolen. I have not killed. I have not deprived the farmers of grain..." His voice booms smoothly, as if addressing just another royal court.
+## first_mummy
+### Act II: Linen, Resin, and the First Mummy
+You offer no superfluous words of comfort. You simply nod and immediately launch into an unprecedentedly precise procedure. You take inventory of **natron (a natural salt compound)**, pine resin, beeswax, and pure white linen.
 
-Reaching forward, you lift his faintly glowing heart and set it gently on the left pan.
+You carefully remove the internal organs to prevent decay from moisture, immerse the body in natron to thoroughly dehydrate it, and wrap it layer by layer in linen soaked in spices and resin. The direction of every wrap and the utterance of every incantation must be exact. After a long seventy days, the world's **first mummy** is born.
 
-The beam trembles, then slowly dips—inside the heart lies a secret decree he once signed during a famine, sealing the royal granaries while thousands starved.
+As you tie the final knot, Osiris's soul (called the **Ba** in Ancient Egypt) smoothly returns to this imperishable vessel. This method would go on to become the standard funerary ritual of Ancient Egypt for thousands of years.
 
-- [Prepare to deliver the verdict without hesitation, signaling the devourer Ammit waiting in the shadows] -> strict_verdict
-- [Pause and steady the beam, granting him one chance to explain why he sealed the granaries] -> hear_plea
+Yet at the very moment Osiris awakens, the gates of the Nile's underworld tremble—the throne of the underworld, which was once yours alone to govern, seems to be facing a new claimant.
 
-## quiet_warning
-### Act II: The Unbribable Gatekeeper
-Your quiet warning freezes the arrogance on the vizier's face. Hurriedly, he pulls extra golden amulets from his sleeve and whispers, "Lord Anubis, grant me passage to the Field of Reeds, and I shall command a hundred bulls sacrificed at your temple!"
+- [Voluntarily hand the scepter of the underworld to the resurrected Osiris, stepping back into the role of guide and judge] -> bow_to_osiris
+- [Remind the gods that underworld order must not be altered lightly, and request a clear division of duties] -> define_duties
 
-You look down at the glittering metal without so much as a flicker of expression. Before death, wealth and power are nothing more than heavy dust.
+## check_curse
+### Act II: Protective Ward in the Dark Night
+You know Set's cunning well. Before laying hands on the body, you sprinkle sacred Nile water around the tomb and burn frankincense to dispel the aura of chaos. Alongside Isis and Nephthys (your mother, and a goddess who protects the dead), you keep vigil through the night, inspecting every fragment of Osiris's soul.
 
-Turning away, you open the massive bronze doors of the Hall of Truth and place his heart upon the left pan. The needle groans loudly, leaning unmistakably toward the heart.
+> Prepared in all things, success follows. Before the soul returns to its vessel, not a single grain of desert sand may disturb this sacred restoration.
 
-- [Calmly record that he violated the order of Ma'at and prepare to report the result to Osiris] -> strict_verdict
-- [Before the scales settle completely, ask if he remembers the citizens who perished during the famine] -> hear_plea
+Only after confirming that all evil forces have been sealed outside the ward do you begin the seventy-day mummification ritual. When the final layer of linen is wrapped, Osiris is reborn at last.
 
-## strict_verdict
-### Act III: The Price of Order
-You calmly mark the reading of the scales. In your office, there are no favors and no exceptions—the moment a single rule bends, the entire balance of the underworld collapses.
+At this moment, the gods gather at the entrance to the underworld, **Duat**. Though the resurrected Osiris cannot return to rule the living world, he radiates the solemn majesty of the King of the Dead.
 
-Yet just as Ammit lets out a low growl, preparing to pounce on the heavy heart, a faint sob echoes from the far end of the hall. A young mother steps forward, still clutching a stolen loaf of dry bread.
+- [Quietly step aside and focus on preparing the "Hall of Truth" to receive future souls] -> bow_to_osiris
+- [Personally draft a complete "Charter for the Judgment of the Dead" and present it to Osiris for review] -> define_duties
 
-In life, she stole food to feed her starving child and died fleeing the guards. Trembling, she approaches the scales, her heart weighed down by guilt and terror.
+## bow_to_osiris
+### Act III: The Transferred Scepter and the Unchanging Scales
+Many gods assumed you would resent losing the title of "Supreme Ruler of the Underworld," yet you simply bow calmly and usher Osiris onto the throne.
 
-- [Despite a quiet pang of sympathy, apply the exact same standard of the feather to her heart] -> mother_trial
-- [Set your reed pen down for a moment and wonder whether the letter of the law and the truth of Ma'at are always the same] -> question_maat
+To you, who sits upon the high throne does not matter; what truly matters is that the *system* guiding souls into the afterlife runs with absolute precision. You brief Osiris on the process for the departed: traveling from their mortal tombs, traversing the perilous paths of the underworld, and finally arriving at your **Hall of Two Truths**.
 
-## hear_plea
-### Act III: Two Weights Upon the Scale
-The vizier drops to his knees, his voice shaking. "Lord, had I opened those granaries, the mob would have devoured every seed in three days, and all of Upper Egypt would have perished the next year! I bore the curses and hatred of the people so that the kingdom might survive!"
+There, you have erected a massive golden scale with your own hands. On the left pan rests the **heart** of the deceased—which ancient Egyptians believed recorded every good deed and wicked thought of a lifetime. On the right pan sits the **ostrich feather** of Ma'at, goddess of truth.
 
-Your hand rests upon the crossbar of the scales. In thousands of years, this is the first time you have faced a soul so difficult to measure—his methods were cruel, yet not selfish; his heart is heavy, yet burdened by duty.
+The very first mortal soul to pass through the corridor stands trembling outside the doors. Behind him comes a low growl—it is **Ammit**, the beast with the head of a crocodile, the torso of a lion, and the hindquarters of a hippopotamus, waiting to devour any heart heavy with sin.
 
-At that moment, a young mother enters the hall in tears, arrested in death after stealing bread for her hungry child.
+- [Take the soul's hand, calmly guide him to the scales, and explain the rules] -> guide_soul
+- [Rigorously calibrate the balance of the scales and the feather first to ensure absolute impartiality] -> calibrate_scale
 
-- [Recognize that rules without context can be blind, and decide to weigh both souls' intentions] -> question_maat
-- [Remind them that gods do not erase mortal dilemmas—the scales simply measure the weight of every deed] -> mother_trial
+## define_duties
+### Act III: The Sacred Division of Labor
+You unroll a papyrus scroll inscribed with regulations and lay out your case with crystal clarity: Osiris, as the resurrected king, is best suited to preside at the end of the underworld and welcome the righteous; you, meanwhile, will oversee the most critical front-end operations—**conducting the embalming rites, escorting souls through the darkness, and operating the scales for the Weighing of the Heart**.
 
-## mother_trial
-### Act IV: Threshold of the Field of Reeds
-You place the mother's heart upon the scale first. Astonishingly, despite the theft she committed, the beam comes to rest in perfect equilibrium—the love and remorse within her balance the weight of the stolen bread.
+Osiris praises your rigor and foresight, bestowing upon you the titles "Lord of the Sacred Land" and "Guardian of the Scales." Nearby, the ibis-headed god of wisdom, **Thoth**, nods in approval, promising to stand beside the scales and record the outcome of every judgment.
 
-Yet when you look back at the vizier, his heart remains a fraction heavier than the feather.
+Soon after, the Hall of Judgment welcomes its first soul. In life, he was a minor scribe—someone who did good deeds, yet also harbored moments of selfishness. The forty-two divine judges inside the hall fix their gaze upon him, while the monster Ammit crouches beneath the scales.
 
-The scales do not lie. They measure every motive, every sacrifice, and every scar with absolute precision. Feeling the quiet gaze of Osiris upon you from his throne, you suddenly realize how profoundly lonely your unwavering duty truly is.
+- [Guide the soul to recite the "Negative Confessions" from the *Book of the Dead* and begin the trial] -> guide_soul
+- [Carefully inspect his heart for any hidden lies or deceptive magic] -> calibrate_scale
 
-- [Fulfill your office faithfully: guide the mother to the Field of Reeds and leave the vizier to the judgment of the law] -> duty_path
-- [Remember this painful dilemma, and wonder if you should ever step beyond the dark halls of the underworld] -> dawn_reflection
+## guide_soul
+### Act IV: The Duel Between Feather and Heart
+With trembling hands and under your steady gaze, the soul declares to the forty-two gods the sins he did not commit in life: "I have not stolen; I have not let others go hungry; I have not cheated at the weighing scales..."
 
-## question_maat
-### Act IV: The True Meaning of Ma'at
-For the first time, you do not rush to weigh the hearts. Instead, you look toward Ma'at, goddess of truth. She simply smiles back, offering no easy answers.
+You gently place his heart upon the left pan. The hall falls so silent that even the flicker of the torches is audible. The golden scales sway slightly, and the left pan dips for a moment. Immediately, Ammit opens her cavernous jaws.
 
-Suddenly you understand: Osiris entrusted these scales to you not merely because you are strict, but because you revere the true weight of a life. If judgment were only cold arithmetic, any stone mechanism could take your place.
+The soul squeezes his eyes shut in despair. At that moment, you notice his heart has merely contracted slightly out of *fear* of death. He lived without malice; he is simply overwhelmed by his own insignificance.
 
-Taking a slow breath, you prepare to render your verdict in the quiet dark.
+Thoth looks toward you, reed pen poised: "Anubis, the scales appear slightly off balance. What is your verdict?"
 
-- [Acknowledge the vizier's burden and the mother's love as real truths, granting them a path toward renewal and atonement] -> mercy_path
-- [Return to your foundational vow, upholding the absolute impartiality of the scales to protect the hall's order] -> duty_path
+- [Let the scales come to a natural rest without intervening in the outcome] -> final_verdict
+- [Quietly remind the soul to "let go of fear and face your life honestly," then weigh the heart again] -> compassionate_wait
 
-## duty_path
-### Act V: The Eternal Watchman
-Judgment concludes, and the Hall of Truth returns to absolute stillness. Ammit curls back into the shadows, and Osiris offers a single, quiet nod acknowledging your integrity.
+## calibrate_scale
+### Act IV: Unquestionable Precision
+You step forward and lightly calibrate the pointer of the scales with your finger. In Ancient Egyptian belief, if a heart is even **a fraction heavier** than the Feather of Truth, it means that person strayed from the order of Ma'at in life.
 
-Tomorrow, thousands more souls will cross the western bank of the Nile, bringing their pride, secrets, regrets, and hopes before you. Picking up your linen and reed pen, you prepare for the next eternal night.
+As the soul's heart settles into the left pan, the scales emit a heavy metallic creak. Thoth frowns as he checks his scrolls, discovering that this man once told a lie in order to protect his family.
 
-- [Stand your post steadfastly until the solar barque ceases to sail across the sky] -> ending_myth
-- [After guiding the final soul of the night, gaze quietly toward the faint dawn at the far edge of the hall] -> ending_mercy
+Ammit paces restlessly beneath the scales, eager to devour the heart—if consumed by Ammit, the soul will suffer the "Second Death," erased from the universe forever. The soul looks at you with pleading eyes.
 
-## mercy_path
-### Act V: When the Scales Tilt Slightly
-For the first time, you add a new notation to the scroll of truth: between absolute guilt and innocence lies the quiet weight of sacrifice and compassion.
+- [Enforce the law strictly; regardless of the reason, an imbalance is an imbalance] -> final_verdict
+- [Ask Thoth for the complete ledger of this man's life to evaluate his merits and faults as a whole] -> compassionate_wait
 
-With tears of gratitude, the mother steps into the golden Field of Reeds, while the vizier pauses beside the river of atonement, finally setting down a burden he carried for decades.
+## final_verdict
+### Act V: The Ultimate Balance of the Feather
+You are neither swayed by the soul's pleas nor tempted to adjust the pointer out of pity for his fear.
 
-No divine wrath shakes the hall. The feather of Ma'at remains pure and weightless—as though it had been waiting all along for this choice.
+"The scales do not lie; the weight of the feather reveals the truth." Your voice echoes through the vast hall.
 
-- [Let this union of order and compassion become the new eternal law of the Duat] -> ending_mercy
-- [Fearing exceptions might weaken the foundation, vow to return to strict discipline on the next trial] -> ending_myth
+When the golden scales finally come to a complete standstill, a miracle occurs—both pans rest on an absolute horizontal line. Though the soul had known fear and minor failings, the weight of a lifetime spent doing his duty and treating others with kindness exactly balanced out the impurities of the mortal world.
 
-## dawn_reflection
-### Act V: Wind Beyond the Underworld
-You walk alone to the border between the Duat and the living world, hearing the distant morning songs of fishermen along the Nile.
+Thoth offers a faint smile and inscribes the mark of **"True of Voice"** upon the papyrus—granting the soul passage into the eternal **Field of Reeds (Aaru)**.
 
-For millennia you have guarded death and preservation, yet you have never truly walked through sunlit markets, grain fields, or village courtyards. You find yourself wondering what warmth makes mortals love one another so fiercely, even knowing that death and judgment wait at the end of the road.
+After this judgment, countless more souls still wait in line at the entrance to the underworld. Thousands of years pass; the kingdoms of the pharaohs rise and fall, yet your scales remain standing in the Hall of Truth.
 
-- [Set aside your stern divine form, take the shape of a quiet black jackal, and slip into the morning breeze] -> ending_walker
-- [Listen to the song with a quiet smile, then turn back to your post to guard the peace of the living] -> ending_myth
+- [Continue standing guard beside the scales, ready to welcome the next wandering soul] -> ending_history
+- [After countless judgments, decide to occasionally walk among mortals to see how they define good and evil] -> ending_if
 
-## ending_myth
-### Ending: Eternal Guardian of the Scales (Mythological Path)
-<!-- ending: true, badge: Mythological Path, historical: true -->
-Over thousands of years, dynasties rise and fall, and pyramids weather beneath desert winds—yet your duty never wavers. You remain beside the golden scales of the Hall of Truth, unswayed by gold or fear, guiding every soul that completes its earthly journey.
+## compassionate_wait
+### Act V: A Glimmer Within the Law
+Though you strictly uphold the rules, you are not a statue devoid of warmth. You allow the soul to calm himself and ask Thoth to review his full life record—that one small lie was told to shield an innocent neighbor from crushing taxes.
 
-Among all the gods, you may not be the brightest or the loudest. Yet to mortals facing the terror of the unknown, you are the one deity they can trust absolutely—for everyone knows the scales of Anubis never lie, and never forget a single soul.
+In Ancient Egyptian judgment, justice means "seeing the whole truth." When the soul openly acknowledges his weakness and his intent, no longer cloaking his heart in fear, the pointer of the scales slowly returns to the center, achieving perfect harmony with the Feather of Truth.
 
-#### How He Shaped Mythology
-- **Lord of Mummification**: In ancient Egyptian belief, Anubis invented embalming to preserve the body from decay, enabling the soul to survive into the afterlife.
-- **The Weighing of the Heart**: He is the central figure in the judgment scene of the *Book of the Dead*, ensuring that Ma'at (truth, justice, and cosmic order) endures.
-- **MBTI Perspective (ISTJ)**: He embodies classic ISTJ traits—deep respect for procedure, fairness, and responsibility, standing as the unshakable pillar of order in the underworld.
+Thoth stamps his seal and leads the soul before Osiris, onward to the eternal Field of Reeds.
 
-#### Further Reading
-- Classical Text: *The Egyptian Book of the Dead* (Chapter 125, The Hall of Two Truths)
-- Cultural Study: The Philosophy of Ma'at and the Ancient Egyptian Afterlife
+Before leaving the hall, the soul turns back and bows deeply to you: "Thank you, Guardian. I thought death would be the most terrifying thing of all, yet because of you, it is fair and peaceful."
 
-## ending_mercy
-### Ending: Justice Tempered with Warmth (Extension Path)
-<!-- ending: true, badge: Order & Mercy Path, historical: false -->
-In this ending, you remain the Duat's most impartial judge, yet your scroll now holds a new principle: when measuring a soul, one must weigh not only its mistakes, but also the sorrow and love it carried along the way.
+- [Nod in farewell to the soul and return to your post to continue your work] -> ending_history
+- [Begin to wonder: if no gods stand watching in the future, can mortals guard the scales within their own hearts?] -> ending_if
 
-The night sky of the Duat no longer feels quite so cold. When frightened souls approach the golden scales, they see not only the stern eyes of the jackal god, but a guardian who truly understands the weight of being human.
+## ending_history
+### Ending: The Eternal Guide (Mythological Mainline)
+<!-- ending: true, badge: Mythological Mainline, historical: true -->
+For thousands of years, you remain clad in your sacred, eternal black robes, standing silently beside the scales in the Hall of Truth.
 
-#### How He Shaped Mythology
-- Though ancient Egyptian judgment was strict, the *Book of the Dead* is filled with prayers for protection and mercy, reflecting a timeless human longing for both justice and redemption.
-- This path reflects the mature empathy an ISTJ develops after upholding duty across countless years.
+In the evolution of Ancient Egyptian mythology, even after Osiris succeeded you as "King of the Underworld," your place in the hearts of mortals remained irreplaceable. To the ancient Egyptians, the pharaoh ruled the living world, while Anubis was the **final guardian** at the end of every life—ensuring every body was preserved whole, and every soul received absolute fairness.
 
-#### Further Reading
-- Classical Text: *The Egyptian Book of the Dead*
+#### How He Shaped History
+- **Ancient Egyptian Mummification Culture**: Revered as the inventor of embalming, Anubis was honored by priests who wore jackal-head masks during mummification rituals, symbolizing the god himself presiding over the ceremony.
+- **The Moral Compass of the "Weighing of the Heart"**: This judgment deeply shaped daily life in Ancient Egypt, reminding citizens to live by **Ma'at** (truth and justice). It is widely considered one of the earliest prototypes for concepts of "Final Judgment" and moral retribution in world religions.
+- **An Enduring Icon in Pop Culture**: To this day, Anubis remains one of the most recognizable deities of Ancient Egypt in film, games, and art—forever symbolizing the "rigorous guardian" and the "impartial guide."
 
-## ending_walker
-### Ending: The Black Jackal Between Worlds (What-If Path)
-<!-- ending: true, badge: What-If Path, historical: false -->
-Every now and then, before the morning mist lifts from the Nile, villagers spot a quiet black jackal with deep, watchful eyes resting at the edge between the cemetery and the wheat fields.
+#### Further Reading & References
+- Classic Text: The Ancient Egyptian *Book of the Dead* (especially Spell 125: "The Hall of Two Truths")
+- Museum Resource: [The British Museum: Anubis and Mummification](https://www.britishmuseum.org/)
 
-You are no longer merely a distant judge sitting inside a dark hall. Instead, you become a gentle bridge between the living and the dead—watching mortals harvest, love, and say goodbye, ready to step forward and take their hand when they are most afraid.
+## ending_if
+### Ending: The Jackal Among Mortals (What-If Line)
+<!-- ending: true, badge: Mythological What-If, historical: false -->
+After centuries of judgment, you occasionally entrust the scales to Thoth for a brief while. Cloaked in mortal linen, you take the form of a quiet black jackal walking along the Nile at dusk—and even down the street corners of modern cities.
 
-#### How He Shaped Mythology
-- The image of Anubis was inspired by the black jackals and wolves that roamed the edges of ancient Egyptian desert cemeteries, transforming them in myth into loyal protectors of the dead.
-- This alternate path brings him out of cold ritual and back onto the living earth as a quiet companion.
+Thousands of years have passed. Though people no longer craft mummies or paint your likeness upon tomb walls, you discover that humanity still searches for fairness, still longs for order, and still fears being forgotten by the unknown.
 
-#### Further Reading
-- Classical Text: *The Pyramid Texts*
+You sit quietly in the shadows beneath a streetlight, watching ordinary people keep rules and shoulder responsibility to protect those they love. Perhaps the true "Feather of Truth" does not rest upon a golden scale in the underworld after all—it lives in the very moment a mortal faces their own heart with honesty.
+
+#### How He Shaped History
+- In actual mythology, Anubis never stepped down from his duties guarding the tombs and the scales.
+- Yet this hypothetical ending reminds us why myths endure for millennia: humanity needs the strength of "fairness" and "order" to stand against the chaos and impermanence of life.

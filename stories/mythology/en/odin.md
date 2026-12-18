@@ -1,102 +1,160 @@
 ---
 id: odin
 name: Odin
-title: The Allfather Who Paid in Blood for Wisdom
-theme: mythology
-era: Age of the Gods | Norse Mythology, Asgard & Yggdrasil
+title: Allfather ・ God of Wisdom and Death
+theme: norse-mythology
+era: Pre-Viking Age ・ Norse Mythology｜Asgard
 mbti: INTJ
-secondaryMbti: [INFJ, ENTJ]
-traits: [Strategic Foresight, Self-Sacrifice, Relentless Wisdom]
-avatar: assets/images/mythology/odin.svg
-mood: dramatic
-estimatedMinutes: 7
-summary: Supreme ruler of Asgard, god of wisdom, magic, poetry, and war. Determined to foresee and confront the doomed twilight of Ragnarök, he sacrifices his right eye for wisdom and hangs nine nights upon Yggdrasil to seize the runes.
-quote: If wisdom demands blood and solitude, I will pay the price without hesitation.
+secondaryMbti: [INFJ, ENTP]
+traits: [Farsighted, Knowledge-Seeking, Relentless]
+avatar: assets/images/norse/odin.svg
+mood: mysterious
+estimatedMinutes: 8
+summary: The chief Norse god ruling Asgard. To foresee and defy the apocalyptic fate of Ragnarök, he sacrifices his right eye and hangs from the World Tree, trading immense pain for cosmic truth through sheer rationality.
+quote: Wisdom is never a free gift; you must be prepared to pay a sufficiently steep price.
 ---
 
 ## start
-### Act I: Shadows Beneath the World Tree
-Seated high upon Hliðskjálf, the towering watchtower of Asgard, your two ravens rest quietly upon your shoulders—Huginn (Thought) and Muninn (Memory), who fly daily across the nine realms to bring you every secret.
+### Act I: The Prophecy on the High Seat
+At the center of the cosmos, the immense World Tree, Yggdrasil, holds up the Nine Realms. You sit upon Hliðskjálf, the highest throne in Asgard, from where you can gaze upon every stirring across the realms.
 
-From here, you see gleaming halls, mortal hearthfires, and frost gathering quietly across Jötunheimr. Yet the more clearly you see the universe, the heavier a single dread settles in your chest: the ancient prophecy of **Ragnarök**.
+Perched on your shoulders are your two ravens—**Huginn (Thought)** and **Muninn (Memory)**. Having just returned from their daily flight, they whisper into your ear: "Allfather, the giant armies are gathering at the borders, and the distant chains seem to be loosening..."
 
-On that inevitable day, the great wolf Fenrir will break his chains, the world-serpent will poison the skies, and even you—Allfather Odin—are destined to fall.
+You have long known of the inescapable doomsday prophecy—**Ragnarök**. When it comes, the great wolf Fenrir will devour you, and the world will perish in fire and frost. Yet, you are not a god who sits idly by waiting for the end.
 
-- [Refuse to wait helplessly; cloak yourself in gray and travel to Jötunheimr to drink from Mimir's Well of Wisdom] -> mimir_well
-- [Seek the deeper code hidden within magic itself, walking straight toward the great world tree Yggdrasil] -> mimir_well
+> "If fate is already written, then I must learn to read its words—and perhaps find the crack through which to rewrite it."
+
+Before setting out, what is your first move?
+
+- [Travel to Mímir's Well in the realm of giants to seek wisdom beyond mortal bounds] -> mimir_well
+- [Venture alone deep into the World Tree to comprehend the Runes that govern cosmic law] -> world_tree
 
 ## mimir_well
-### Act II: The Price of an Eye
-Crossing frozen wastes alone, you arrive at the deep, still spring beneath the roots of Yggdrasil. Its guardian, wise Mimir, gazes quietly at you with a steady voice: "Odin, gods and giants alike crave this water—yet true wisdom is never free."
+### Act II: The Bargain at Mímir's Well
+Clad in a deep blue cloak, you disguise yourself as a solitary old wanderer, quietly crossing the Rainbow Bridge into Jötunheimr, the land of the giants. Beneath one of the massive roots of the World Tree lies a spring shimmering with silver light—**Mímir's Well**. Legend says a single sip grants knowledge of the past and future.
 
-"Name your price," you reply calmly, fingers steady around your spear Gungnir.
+The giant Mímir, guardian of the well, shows no surprise at your disguise. He looks at you calmly and says: "Odin, Allfather. This well can give you the foresight you seek, but it accepts neither gold nor power."
 
-Mimir points softly toward your face. "Leave behind one of your eyes."
+You ask what it demands. Mímir points to your face: "Leave behind one eye. Only by knowing the flaw of half-sight can you truly see the whole of the universe."
 
-There is no turning back from such a bargain. Across all the centuries to come, you will walk among gods and rivals forever half-blind.
+- [Pluck out your right eye without hesitation and cast it into the well to earn a drink] -> sacrifice_eye
+- [Attempt to bargain with treaties of Asgard and promises of peace to keep both eyes] -> negotiate_mimir
 
-- [Pluck out your right eye without flinching and drop it cleanly into the well to drink a single draft of foresight] -> rune_sacrifice
-- [Pause one brief breath, deciding that seeing the final board matters far more than remaining whole] -> rune_sacrifice
+## world_tree
+### Act II: The Ordeal of Nine Nights
+Refusing to rely on an external spring, you decide to demand answers directly from the source of the universe. You step beneath the thick boughs of the World Tree, where it is so quiet that even the wind seems to hold its breath. Ancient laws flow through the bark and soil—the legendary **Runes**, magical symbols capable of altering reality when carved.
 
-## rune_sacrifice
-### 第三幕: Nine Nights Upon Yggdrasil
-The well granted you clear sight of Ragnarök—yet seeing doom alone cannot bend fate. To grasp the hidden structure of the cosmos, you must claim the **runes**.
+Yet the Runes reveal themselves only to a soul willing to endure equal pain. You grip your spear, Gungnir, and gaze up at the towering branches.
 
-Standing alone beneath the vast branches of Yggdrasil, unseen by any god, you pierce your own chest with Gungnir and hang yourself upside down in the biting wind, suspended between life and death.
+- [Pierce yourself with your spear and hang from the tree for nine days and nine nights, offering yourself to yourself] -> sacrifice_runes
+- [Send your ravens and Valkyries to gather ancient lore across the Nine Realms before attempting to decipher them] -> gather_lore
 
-No bread. No water. Drops of blood vanish into the dark abyss below. One day, two, five... agony claws at your reason. Finally, on the **ninth long night**, as consciousness nearly dissolves, glowing symbols flicker upward out of the void.
+## sacrifice_eye
+### Act III: Awakening of the One-Eyed God
+Agony sweeps through your entire body, yet you do not utter a single groan. You drop your right eye into the well; the water ripples with faint light as it sinks forever into the abyss of wisdom.
 
-- [Plunge downward with your last ounce of strength, screaming aloud as you seize the runes and sear them into your soul] -> valhalla_plan
-- [Smile quietly through the pain, knowing the old self must break to master the laws of the universe] -> valhalla_plan
+You cup the clear spring water and drink. In that instant, countless visions flood your mind: the birth of stars, the plots of giants, the moment Fenrir breaks free, and the end where flames consume Asgard. You have lost half your vision, yet gained unprecedented insight.
 
-## valhalla_plan
-### Act IV: Valhalla and the Cold Chessboard
-Returning to Asgard scarred and one-eyed, you waste not a single breath—launching a ruthless, centuries-long strategy.
+Returning to Asgard, you begin assembling an army to defy the apocalypse. You command the construction of the magnificent **Valhalla (Hall of the Slain)** and send the Valkyries soaring down to mortal battlefields.
 
-You dispatch the Valkyries across every mortal battlefield to gather the bravest fallen warriors inside your golden hall, **Valhalla**. There they fight by day and feast by night, forged into the final army waiting for Ragnarök.
+- [Order the Valkyries to choose the bravest fallen warriors to train endlessly in Valhalla] -> build_valhalla
+- [Disguise yourself as a wanderer in Midgard to observe mortal courage and wisdom] -> wander_midgard
 
-At the same time, you move calmly against every looming threat: binding Loki's son Fenrir in magic chains and casting Jörmungandr into the deep sea. Other gods whisper that you have turned cold. You never bother explaining—on a chessboard this vast, sentiment is a fatal flaw.
+## negotiate_mimir
+### Act III: Wisdom Cannot Be Haggled
+Mímir shakes his head, his voice as heavy as stone: "Odin, truth never accepts political deals. If you are unwilling to part with a piece of yourself, you will never comprehend the weight of Ragnarök."
 
-- [Continue calculating and gathering secrets calmly, indifferent if later legends call you cunning or cruel] -> final_twilight
-- [Pause late at night listening to your ravens, quietly wondering whether every sacrifice bought even one extra breath] -> final_twilight
+You fall into a brief silence. As a calculating ruler, you understand the law of investment and return better than anyone. At last, you slowly raise your hand, remove your right eye, and cast it into the well. Drinking from the spring, you gain the power to foresee the future, along with a deeper sense of solitude than ever before.
 
-## final_twilight
-### Act V: Marching Toward the Known End
-At last, the long wheel turns home. Roosters crow across the nine realms, earth cracks open, and Fenrir lunges forward with jaws wide enough to swallow the sky.
+Back in Asgard, facing the approaching doom, what is your next move?
 
-You knew this ending centuries ago. Mimir's Well showed you; the runes confirmed it. Every cold calculation led to one stark truth: you cannot prevent your own fall, yet your stand clears the path for a new world to rise afterward.
+- [Build Valhalla and begin sowing wars in the mortal world to recruit the strongest warriors] -> build_valhalla
+- [Share parts of the prophecy with the other gods and attempt to change Asgard's defense strategy] -> wander_midgard
 
-Fastening your golden helm and gripping Gungnir tight, you look back once over Asgard and Valhalla.
+## sacrifice_runes
+### Act III: Seizing the Runes from the Abyss
+No food. No water. Your spear pierces your side, your blood dripping onto the roots of the World Tree. On the first day, your muscles tear with pain; by the fifth, your mind blurs; on the ninth night, just as you are about to fall into the void of death, you look down through the extreme agony—
 
-- [Straighten your shoulders and ride fearlessly straight toward Fenrir, fulfilling the Allfather's final duty] -> ending_myth
-- [Before charging, entrust your final rune of wisdom to the surviving young gods as a seed beyond the ash] -> ending_seed
+In the dark soil, glowing symbols emerge. With the last ounce of your strength, you reach out, scream, and seize the **Runes**! You fall from the tree, exhausted, yet now you command the magic of healing, binding, concealment, and storms.
 
-## ending_myth
-### Ending: The One-Eyed Sovereign of Foresight (Mythological Path)
-<!-- ending: true, badge: Mythological Path, historical: true -->
-You stand as the deepest, most strategic mind in Norse mythology. Unlike Thor's raw thunder or Loki's restless chaos, you gazed with a single eye across the entire arc of creation and destruction.
+However, the Runes also reveal a cruel truth: by the gods' strength alone, Ragnarök cannot be won.
 
-Amid the flames of Ragnarök, you neither fled nor begged for easy miracles. You met your foreseen end with steady calm—for to Odin, true victory was never clinging blindly to life, but walking knowingly down the road you chose.
+- [Use Rune magic to reinforce your armory and send Valkyries to gather fallen heroes] -> build_valhalla
+- [Teach the Runes to a select few mortals, trying to cultivate heroes beyond human limits] -> wander_midgard
 
-#### How He Shaped Mythology
-- **Sacrifice for Ultimate Knowledge**: Odin's eye at Mimir's Well and nine-night ordeal on Yggdrasil stand as one of world myth's greatest archetypes of paying dearly for truth.
-- **Valhalla and Long-Term Strategy**: Gathering fallen heroes into Valhalla reflects methodical crisis planning across centuries.
-- **MBTI Perspective (INTJ)**: He embodies classic INTJ traits—long-range strategic vision, cool rationality, willingness to endure extreme solitude and pain for a grand design, and calm indifference to being misunderstood.
+## gather_lore
+### Act III: Pieces of the Puzzle
+Your ravens bring back countless tales, yet those scattered legends can never piece together the ultimate law of the cosmos. You realize true wisdom cannot be gained as a bystander. You must walk to the World Tree yourself and endure the nine-night ordeal.
 
-#### Further Reading
-- Classical Text: *The Poetic Edda* (*Hávamál*)
-- Classical Text: *The Prose Edda*
+When you finally seize the Runes on the ninth night, the road was long, but your resolve is firmer than ever. You know that to safeguard the order of the world, you must become a cold, calculating strategist.
 
-## ending_seed
-### Ending: The Rune Left in the Ash (Extension Path)
-<!-- ending: true, badge: Legacy of Wisdom, historical: false -->
-Before Ragnarök's fire consumes the sky, you quietly pass the last glowing rune—won with blood and sight—into the hands of the gods and mortals destined to survive.
+- [Build Valhalla to stockpile the mightiest legion for the final war] -> build_valhalla
+- [Travel the mortal realm in disguise, searching for variables that might alter fate] -> wander_midgard
 
-Old Asgard falls to ash, yet when fresh green earth rises again from the sea, survivors lift that warm, shining rune from the grass. You fell in battle, yet the spark of reason, memory, and relentless curiosity you left behind lights the dawn of a new age.
+## build_valhalla
+### Act IV: The Feast and Cruelty of Valhalla
+You erect the grand **Valhalla**, its roof thatched with shining shields and its pillars forged of spears. Each day, the Valkyries bring warriors slain in battle to these halls. By day they fight and train relentlessly; by dusk they miraculously revive, feasting on boar and drinking mead.
 
-#### How He Shaped Mythology
-- At the close of *Völuspá*, a renewed green earth truly emerges after Ragnarök as surviving gods recover old golden game pieces in the grass.
-- This path transforms Odin's lifelong pursuit of knowledge into an enduring flame beyond the end of the world.
+Yet you know full well that to fill Valhalla with enough warriors, the mortal world must remain steeped in war. At times, you even blow the horn yourself, sparking conflicts between kings and heroes—because you need the finest souls to stand against the end of days.
 
-#### Further Reading
-- Classical Text: *The Poetic Edda* (*Völuspá*)
+In that moment, the voice of the wise giant Mímir echoes once more in your mind: "Odin, for a war you are destined to lose, you sacrifice countless lives and peace. Is it truly worth it?"
+
+- ["Even if there is only a one-in-ten-thousand chance, I must hold every single chip." Keep preparing for war] -> fifth_act_history
+- ["Perhaps I have been too obsessed with controlling every outcome..." Try reducing your interference and letting mortals decide their own fate] -> fifth_act_if
+
+## wander_midgard
+### Act IV: The Cloaked Wanderer
+Pulling a wide-brimmed hat low over your empty right eye socket, you lean on a staff and walk through mortal villages and forests. People call you "Grímnir (the Masked One)" or simply "the Wanderer." None know that this seemingly ragged old man is the Allfather ruling the Nine Realms.
+
+Among mortals, you see how they still fight for family and honor in the face of bitter cold, beasts, and death. You test them from time to time, gifting clever minds with Rune magic and the spark of poetry.
+
+Then, a horn sounds from afar in Asgard. Heimdall sends warning: the chains of Fenrir are cracking. **Ragnarök** is no longer distant.
+
+- [Return immediately to Asgard and mobilize all Einherjar warriors and Rune magic to face the end] -> fifth_act_history
+- [Place hope in mortals and the younger generation of gods, leaving behind sparks rather than obsessing over winning the war yourself] -> fifth_act_if
+
+## fifth_act_history
+### Act V: The Horn of Ragnarök
+What must come has finally arrived.
+
+The sky splits open. The fire giant Surtr swings his flaming sword, and the great wolf Fenrir opens jaws vast enough to swallow heaven and earth. You mount your eight-legged steed, **Sleipnir**, grip your unerring spear Gungnir, and lead tens of thousands of Einherjar warriors charging out through the gates of Valhalla.
+
+You have seen this scene countless times in prophecies and magic; you know clearly that you will fall here. Yet as the ultimate strategist and Allfather, you choose to meet it head-on.
+
+- [Face the great wolf Fenrir and fight the Allfather's final battle] -> ending_ragnarok
+
+## fifth_act_if
+### Act V: Dawn of Another Possibility
+Before the shadow of doom engulfs the Nine Realms, for the first time, you pause your calculations and stop gathering chips. Instead of forcing everyone onto the battlefield of Valhalla, you pass on the wisdom you bought with your eye and nine nights of agony—the Runes and the prophecies—freely to the surviving young gods and brave mortals.
+
+When the storm of the apocalypse finally breaks, you still don your armor, yet your gaze no longer holds only cold obsession; it carries a quiet serenity.
+
+- [Guard the roots of the World Tree, buying time for a new world to be reborn] -> ending_new_dawn
+
+## ending_ragnarok
+### Ending: Devoured and Reborn (Mythological Canon)
+<!-- ending: true, badge: Mythological Canon, historical: true -->
+Upon the battlefield that shakes the Nine Realms, you clash fiercely with the great wolf Fenrir. Your spear blazes with light, yet prophecy proves difficult to defy—Fenrir leaps forward and devours you whole.
+
+Still, your preparations were not in vain. Your son Víðarr immediately avenges you, tearing the great wolf's jaws apart. Fire consumes the old world and the seas swallow the land, yet amid the ashes, the World Tree still stands.
+
+Long afterward, lush green earth rises from the sea once more. Surviving gods and mortals who sheltered inside the tree trunk step out. In the grass, they find the golden game pieces the gods once played with. A new era begins.
+
+#### How He Shaped History and Culture
+- **Symbol of Wisdom and Sacrifice**: Unlike the Greek chief god Zeus, Odin in Norse mythology is more akin to a solitary scholar, poet, and sorcerer, emphasizing that true wisdom demands a heavy price.
+- **Influence on Modern Language**: The English word **Wednesday** originates from Old English *Woden's day* (Odin's Day).
+- **Archetype in Fantasy Literature**: J.R.R. Tolkien's wizard **Gandalf** in *The Lord of the Rings*—with his wide-brimmed hat, staff, and wandering old man persona—was directly inspired by Odin's appearance.
+
+#### Further Reading & References
+- Classic Norse sources: *Poetic Edda* and *Prose Edda* by Snorri Sturluson
+
+## ending_new_dawn
+### Ending: A Glimmer Beyond the Board (What-If Route)
+<!-- ending: true, badge: What-If Route, historical: false -->
+This time, you did not stake every hope on a single decisive battle and endless war. When the flames of Ragnarök ignited, you chose to become a watchful shadow, guiding survivors away from the worst of the devastation.
+
+Though old Asgard still fell, the world preserved far more seeds of life and peace than the prophecies foretold. Upon the reborn earth, people no longer sing only of your ruthlessness as a god of war; they remember the one-eyed old wanderer who gave everything for truth, and at last learned to let go and trust.
+
+#### How He Shaped History and Culture
+- In the original structure of Norse mythology, Ragnarök represents a tragic fatalism—marching proudly into battle despite knowing defeat is certain.
+- In this alternate route, Odin reveals another side of foresight: true vision lies not only in controlling every move on the board, but in knowing when to hand the future to the next generation.

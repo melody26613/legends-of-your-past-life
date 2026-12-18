@@ -1,170 +1,156 @@
 ---
 id: circe
 name: Circe
-title: The Solitary Witch of Aeaea
-theme: mythology
-era: Age of Heroes | Greek Mythology, Island of Aeaea
+title: Witch of Aeaea
+theme: greek-mythology
+era: Greek Mythology | Island of Aeaea
 mbti: ISFP
-secondaryMbti: [INFP, ISTP]
-traits: [Sensory Artistry, Fierce Boundaries, Gentle Rebellion]
+secondaryMbti: [INFJ, INFP]
+traits: [Nature Magic, Independent, Gentle yet Sharp]
 avatar: assets/images/mythology/circe.svg
-mood: reflective
+mood: mysterious
 estimatedMinutes: 7
-summary: Daughter of the sun god Helios, exiled to the lonely island of Aeaea for refusing to bow to divine politics. She builds a quiet sanctuary of herbs, tame beasts, and ocean wind—until Odysseus's ship sails through the mist.
-quote: They call me a witch simply because they fear a soul that no longer asks permission.
+summary: Daughter of the sun god Helios, a herbal sorceress exiled to a mysterious island. Known for turning mortals into beasts, she reveals wisdom and deep affection beyond her solitude upon meeting the hero Odysseus.
+quote: Mortals always believe themselves masters of all creation, forgetting that beasts are sometimes more honest than the human heart.
 ---
 
 ## start
-### Act I: The Island of Mist and Laurel
-Countless seasons have passed since your father Helios exiled you to this secluded island named Aeaea.
+### Act I: The Sound of the Loom and the Sea Breeze on Aeaea
+Deep in the Aegean Sea lies a small island forever shrouded in mist, named "Aeaea." You are the sole master of this island—Circe, daughter of the sun god Helios, and a sorceress versed in herbs and transformative magic.
 
-Here, there are no hollow Olympian banquets and no commanding voices of proud men. Outside your stone house, you tend gardens of rosemary, sage, and deadly mandrake; you brew potions that heal wounds or expose true natures; even the island's lions and wolves grow quiet and gentle at the sound of your song.
+For centuries, you have lived a quiet and free life here. Around you, there is no clamor of humanity, only lions and wolves tamed by your magic roaming through the woods. At this moment, you sit before your crimson loom, your fingers deftly weaving threads of gold, when a sudden, unfamiliar commotion breaks the silence.
 
-You assumed this peace would last forever. Yet this morning, the sea breeze carries the harsh scent of charred wood and loud boasting—a battered black ship has pierced the mist and anchored along your shore.
+Several ragged mortal sailors smelling of sea salt are rudely trampling through your carefully tended herb garden, pounding loudly on your stone doors, their voices laced with greedy calculations about the island's resources.
 
-- [Hide quietly behind the laurel trees to observe what kind of men have arrived] -> observe_sailors
-- [Prepare a warm feast of wine and herbs to test their true nature firsthand] -> prepare_feast
+- [Set aside the shuttle, smile and invite them inside, and secretly slip herbs into their wine] -> potion_trap
+- [Push open the heavy doors, release your aura, and drive away these uninvited intruders] -> direct_confrontation
 
-## observe_sailors
-### Act II: Footsteps of Greed
-Silent as a cat, you watch from behind tangled vines. Over twenty mud-stained Greek sailors march ashore, led by a wary officer named Eurylochus.
+## potion_trap
+### Act II: Honeyed Wine and the Nature of Beasts
+Hiding the irritation in your eyes behind a gentle, mysterious smile, you push open the door and invite the exhausted crew inside to rest. You serve them a meal mixed with honey, cheese, and Pramnian wine, secretly stirring pale herbs deep into the liquid—herbs that awaken the true nature of all living things.
 
-The moment they step onto your island, they carelessly snap the flowering branches you tended and laugh loudly at the stillness—their eyes shining with the restless hunger of men long accustomed to taking whatever they wish.
+Without asking a single question, the sailors gulp everything down. Their greed and vulgarity are laid bare in the wine. You lightly raise your wand and trace a graceful arc in the air: "Since your souls are so base, let your forms match them."
 
-Only Eurylochus frowns slightly, sensing the uncanny silence lingering beneath the trees.
+In an instant, gasps and howls erupt across the stone hall—the sailors' bodies rapidly shrink, sprouting bristles and tusks, transforming into a herd of swine rolling on the floor. Only one man, the deputy Eurylochus who had stayed outside to keep watch, turns pale with terror and scrambles back to the shore.
 
-- [Lure them to your table with a gentle song before they trample further, letting the wine reveal who they are] -> prepare_feast
-- [Step into their path and calmly warn them: take fresh water from the shore, but do not enter the garden] -> firm_boundary
+- [Herd the swine into the sty and return to your loom to enjoy your peace] -> odysseus_arrives
+- [Cast a spell to track the fleeing sailor and see what kind of man their captain truly is] -> watch_captain
 
-## prepare_feast
-### Act II: True Forms in the Cup
-Seated at your loom, you hum a melody soft as shifting tides. Unsuspectingly, the sailors push open your wooden door, staring greedily at the steaming cheese, barley, and fragrant Pramnian wine laid out upon the long table.
+## direct_confrontation
+### Act II: An Aloof Warning
+You push open the heavy oak doors. Instantly, the lions and wolves nearby let out low growls, forcing the rowdy sailors back. You look coldly at these panicked mortals: "Impolite guests are not welcome here. Leave my island, or do not blame my magic for showing no mercy."
 
-Smiling faintly, you pour every cup. Without a single word of thanks, they grab at the bread and gulp down the wine, their eyes growing heavier and coarser by the breath.
+However, extreme hunger and exhaustion have robbed these sailors of reason. Mistaking you for a defenseless woman living alone, they draw their rusty short swords and charge at you. With a soft sigh, you scatter a handful of faintly glowing herbal powder from your fingertips.
 
-Your fingers tighten gently around the staff hidden in your sleeve as the scent of herbs rises through the room.
+"Since you refuse to listen to human speech, go be quiet beasts instead." A flash of light sweeps across them, and the sailors in front instantly turn into pigs. Watching in sheer horror, the deputy Eurylochus spins around and sprints back to the beach to seek his captain's help.
 
-- [Raise your staff and transform these men governed by appetite into swine] -> swine_spell
-- [Pause one heartbeat before casting and ask if they will lower their weapons and respect the island] -> firm_boundary
+- [Close the door, soothe the beasts around you, and await the coming storm] -> odysseus_arrives
+- [Quietly lay a mist formation outside the stone door to observe the challenger about to arrive] -> watch_captain
 
-## swine_spell
-### Act III: Truth in the Pen
-A whisper of golden light sweeps across the table. Rough laughter twists suddenly into terrified squeals—one by one, the greedy sailors sprout snouts and tusks, tumbling clumsily across the stone floor.
+## odysseus_arrives
+### Act III: Moly and the Unyielding Gaze
+Before long, a man walks alone through the mist and arrives before your palace. He is the hero of the Trojan War—Odysseus, King of Ithaca. He looks travel-worn, yet his eyes are unusually calm and sharp.
 
-Only Eurylochus, lingering nervously outside the doorway, escapes the cup. Pale with terror, he bolts back toward the anchored ship.
+As always, you invite him into the hall and offer the very cup of enchanted wine that revealed the true forms of countless sailors. Odysseus takes the cup and drains it in one gulp. You swiftly raise your wand and tap his shoulder: "Go join your companions in the sty!"
 
-Calmly, you herd the swine into a pen and toss them handfuls of acorns. You feel no cruelty; to you, magic merely strips away mortal masks so souls wear their honest shape.
+Yet a miracle occurs. The faint glow of the curse dissipates off him without a trace, and he remains standing tall. Unknown to you, the messenger god Hermes had intercepted him along the way and given him "Moly," a divine herb with a black root and white flower, to nullify your magic.
 
-By dusk, however, steady, measured footsteps echo up the stone path. A single man walks calmly out of the mist—the ship's captain, Odysseus.
+With a crisp *clang*, Odysseus draws his bronze sword, pointing the blade straight at your heart—yet there is no intent to kill in his eyes, only the resolve to protect his companions.
 
-- [Offer him the enchanted cup as well, curious whether this famed strategist can resist his own nature] -> odysseus_trial
-- [Sit upon your threshold, look straight into his eyes, and ask whether he comes to rescue his men or conquer your home] -> quiet_dialogue
+- [Lower your wand, acknowledge his wisdom gracefully, and invite him to sit and talk as equals] -> truce_and_bond
+- [Stare calmly down the blade and point out that violence will not turn his crew back into men] -> battle_of_wits
 
-## firm_boundary
-### Act III: An Unheeded Warning
-Standing before your garden gate, you speak with quiet firmness: "Take the water you need, then return to your ship."
+## watch_captain
+### Act III: Intervention of the Messenger God and a Clash of Wits
+Through the mist, you watch Odysseus. After hearing his deputy's terrified report, he does not abandon his men and sail away; instead, he slings his bow over his shoulder and steps alone into the unknown forest. Halfway there, Hermes stops him and hands him a fragrant sprig of "Moly" as a talisman.
 
-Yet the exhausted, irritable sailors merely erupt into mocking laughter. One steps forward and reaches toward your wrist: "What right does a lone woman on an island have to order us around?"
+When Odysseus knocks at your door, you already know he is no ordinary mortal. Still, you pour him a cup of enchanted wine, eager to test just how bold this man truly is.
 
-In that single instant, the last warmth leaves your eyes. Your staff strikes the stone hard, sending a wave of rosemary-scented light across the courtyard—turning the disrespectful intruders instantly into swine.
+The wine goes down, and he stands unharmed. When you symbolically wave your wand, he immediately draws his sword against your chest, demanding that you swear a sacred oath—never to use cunning magic to harm him or his men again.
 
-At dusk, Captain Odysseus climbs the path alone, sword at his hip. Around him lingers the faint herbal scent of *moly*—the divine antidote gifted by Hermes to shield him from your magic.
+- [Lower your wand with a smile and swear an oath of peace by the River Styx] -> truce_and_bond
+- [Ask him in return: "What makes you think those rude sailors are worth risking your life for?"] -> battle_of_wits
 
-- [Offer him the cup calmly and meet his guarded will head-on] -> odysseus_trial
-- [Recognize the familiar herb scent on his cloak and smile faintly, choosing to talk first] -> quiet_dialogue
+## truce_and_bond
+### Act IV: Long Nights and Understanding on Aeaea
+You gently brush aside the tip of Odysseus's sword, a rare flicker of admiration passing through your eyes. "You must be Odysseus, the legend who broke Troy with a wooden horse. Hermes foretold your coming long ago."
 
-## odysseus_trial
-### Act IV: The Broken Spell and Drawn Sword
-Odysseus drinks deeply from the cup. You lift your staff and murmur quietly: "Go to the pen, and lie down beside your friends."
+You swear a sacred oath by the Styx, the holy river of the Underworld. Then you reopen the pigsty and sprinkle a specially prepared antidote. Amid bursts of white light, the swine transform back into humans—younger and handsomer than before. The crew embraces Odysseus in tears of gratitude, and on this island that has been lonely for centuries, you feel the warmth of being understood for the very first time.
 
-Yet the golden spark dissolves harmlessly against his chest. Rather than transforming, Odysseus draws his bronze blade and steps steadily toward you.
+For an entire year, Odysseus and his crew rest on Aeaea. Under the moonlight, you share knowledge of herbs; in the sea breeze, you speak of the fires of Troy and the meaning of freedom. Yet as the seasons turn, the crew's longing for home grows stronger, and Odysseus begins looking westward toward the horizon more and more often.
 
-Strangely, facing the steel, you feel no fear—only a quiet curiosity. In his eyes, you glimpse deep exhaustion, heavy guilt, and a fierce longing simply to bring his surviving crew home to Ithaca.
+- [Tell him openly how perilous the road home will be, and guide him with prophecy] -> guide_home
+- [Try to make him stay at the last moment, asking if he wishes to remain on this eternal island] -> ask_to_stay
 
-- [Lower your staff and ask calmly: if I restore your men, will you sheathe your sword and share honest wine?] -> mutual_trust
-- [Hold his gaze without flinching, reminding him that killing you will never show him the way home] -> reclaim_power
+## battle_of_wits
+### Act IV: Honest Beasts and a Hero's Gentleness
+Faced with your question, Odysseus does not lower his sword, yet he answers candidly: "They may be greedy, and they may be foolish, but they survived ten years of war beside me. As long as there is a shred of hope, I cannot leave them here."
 
-## quiet_dialogue
-### Act IV: Two Solitary Souls
-Neither sword nor staff is drawn. Instead, you sit side by side along the cliff edge of Aeaea, listening to waves strike the dark rocks while sharing unpoisoned wine.
+Those words softly strike the tenderest corner of your heart. You had always believed all mortals were selfish plunderers, forgetting that in their fragility and flaws, humans sometimes shine with a loyalty more precious than that of the gods.
 
-Odysseus speaks of ten brutal years of ash at Troy and his ache to see his wife again. And for the first time, you tell an outsider how you chose exile on a lonely island rather than becoming a bargaining chip in the gods' endless games.
+You lower your wand and lift the spell from his crew. In the days that follow, Odysseus and you become rare confidants in each other's lives. Until one year later, when the east wind rises once more, and he must face the destiny calling him home.
 
-Sea wind tangles your hair as dusk deepens, and you realize—to your quiet surprise—that you do not mind his company at all.
+- [Grant him the secrets of navigation and how to resist the Sirens, bidding him farewell with a smile] -> guide_home
+- [Invite him to abandon his mortal throne and strife to share this tranquility with you forever] -> ask_to_stay
 
-- [Agree to restore his crew and reveal the route through the underworld that will guide him home] -> mutual_trust
-- [Admit you still cherish your absolute solitude, yet promise to grant his ship a gentle tailwind] -> solitary_blessing
+## guide_home
+### Act V: The Prophet's Guidance and the Wind of Freedom
+"Since your heart still belongs to Ithaca, I will not use magic to keep you, just as I never force the birds of the forest to stay."
 
-## mutual_trust
-### Act V: A Year of Seasons and Parting Winds
-With a sweep of your staff, you restore the sailors to human form. Shaken and humbled, they offer quiet apologies, and an unexpected peace settles across the island.
+On the night before his departure, you walk with Odysseus down to the shore and tell him everything you have seen through your divine bloodline and natural intuition: how to reach the Underworld to seek the blind prophet Tiresias, how to seal his sailors' ears with beeswax against the deadly song of the Sirens, and how to make the agonizing choice between the six-headed monster Scylla and the great whirlpool Charybdis.
 
-A full year turns gently over Aeaea. In your herb garden, you teach Odysseus to read changing stars and tides; in return, he repairs the roof battered by winter storms.
+As dawn breaks, Odysseus's black ship raises its white sails. Standing on the cliffside, you feel the breeze brush through your hair—no resentment in your heart, only a quiet blessing.
 
-Yet you know his gaze always drifts eastward—toward his wife, his kingdom, and his destiny. At last, he packs his gear and readies the black ship to sail once more.
+- [Return to your loom and continue studying magic and herbs on Aeaea (Canonical Myth)] -> ending_myth
+- [Occasionally leave the island to aid other lost sailors or exiled souls (Extended Belief)] -> ending_guardian
 
-- [Equip his ship generously, warn him of the Sirens' song, and watch him vanish into the horizon] -> ending_myth
-- [Before he boards, ask softly: "Without duty calling you, would you stay on this quiet island?"] -> ending_love
+## ask_to_stay
+### Act V: A Choice Between Eternity and the Moment
+"Here there is no aging, no betrayal, and no sea monsters or storms waiting for you. Are you truly unwilling to stay?" Your voice sounds extraordinarily soft in the sea breeze.
 
-## reclaim_power
-### Act V: The Unconquered Witch
-Odysseus's blade halts before your throat—then slowly lowers. He understands your pride cannot be broken, and that what he truly needs is your wisdom rather than your surrender.
+Odysseus stays silent for a long while. He gently takes your hand, his eyes full of tenderness and apology: "Circe, you have given me the most peaceful year of the past decade. But if my soul abandons my family and homeland, what remains here will be nothing but an empty shell."
 
-You strike an equal pact: he binds his crew to respect your garden and your peace; you restore the sailors and chart the hidden route past the underworld and the deadly Sirens.
+In that instant, you completely understand the stubborn devotion of mortals.
 
-As the black ship pulls away from the sand, wind lifts your cloak atop the cliff. This island remains solely yours—pure, free, and untamed.
-
-- [Return to your herbs and lions, guarding the quiet artistry of your own world] -> ending_myth
-- [Wonder whether it might be time to build a small boat of your own and see the world beyond Aeaea] -> ending_voyage
-
-## solitary_blessing
-### Act V: Tailwind for the Black Ship
-In the thin morning mist, Odysseus and his crew bow deeply along the shore. You do not ask him to stay; you simply snap a dew-kissed sprig of laurel and toss it gently into the sea breeze.
-
-His sails swell full, carrying the homesick travelers swiftly toward Ithaca.
-
-Turning back to your stone house, a lion rubs lazily against your knee. Solitude is never a punishment—to you, it is the purest luxury, for only in quietness can you hear your own true voice.
-
-- [Continue living faithfully by your own rhythm amid herbs, tides, and calm skies] -> ending_myth
-- [Keep a quiet lantern lit for lost ships, while always preserving the boundary of your island] -> ending_voyage
+- [Respect his choice and prepare all the sailing supplies and prophecies he needs to stay safe] -> ending_myth
+- ["Very well, then. I shall sail with you for a stretch, and see just how captivating this ocean of yours truly is."] -> ending_voyage
 
 ## ending_myth
-### Ending: The Free Witch of Aeaea (Mythological Path)
-The silhouette of the black ship fades at last beyond the horizon. You hold no bitterness over the brief crossing of paths, nor do you surrender the life you shaped for yourself.
+### Ending: Watcher of Aeaea (Canonical Myth)
+<!-- ending: true, badge: Canonical Myth, historical: true -->
+The silhouette of Odysseus's ship gradually vanishes beyond the horizon, and Aeaea returns to its former serenity. This time, solitude is no longer a cold exile, but a freedom you have actively chosen.
 
-You remain the sole mistress of Aeaea. Among herbs, starlight, your loom, and gentle wild beasts, you live between gods and mortals entirely on your own terms—pleasing no king, fearing no exile, forever loyal to your own boundaries and senses.
+You do not become a shadow behind any hero, nor do you drown in the sorrow of being left behind. You continue gathering herbs and weaving gold threads on the island, occasionally welcoming lost travelers—if they are kind-hearted seekers, you grant them wisdom and guidance; if they are arrogant, greedy plunderers, the gate to the pigsty will always remain open for them.
 
-#### How She Shaped Mythology
-- **Archetype of Independent Power**: Circe is one of Western literature's earliest and most iconic witches—autonomous, skilled in medicine and magic, and unafraid to confront mortal arrogance.
-- **Guide to the Hero**: In the *Odyssey*, she is far more than an obstacle; she becomes the indispensable mentor who guides Odysseus toward the underworld and warns him of the Sirens.
-- **MBTI Perspective (ISFP)**: She embodies classic ISFP traits—deeply valuing personal freedom and authentic sensory experience, disliking hollow politics, generally gentle yet fiercely decisive when her boundaries are crossed.
+#### How She Shaped History and Culture
+- **The earliest archetype of the "witch" in Western literature**: In Homer's epic *The Odyssey*, Circe is one of the most famous magical female figures in Western literary history, profoundly shaping later imaginations of witches, herbalism, and potions.
+- **A symbol of female autonomy**: Unlike many female figures in Greek mythology who are persecuted or wait to be rescued, Circe possesses her own independent domain, formidable expertise (herbs and magic), and interacts with heroes on equal footing.
+- **A classic of modern reinterpretation**: The contemporary bestselling novel *Circe* reimagines her as an icon of self-awakening who defies patriarchal gods in solitude, keeping her image deeply resonant today.
 
-#### Further Reading
-- Classical Text: Homer, *The Odyssey* (Book 10)
-- Modern Retelling: Madeline Miller, *Circe*
-
-## ending_love
-### Ending: The Wind That Stayed (What-If Path)
-In this gentle alternate myth, standing beneath a quiet sunset with your calm gaze upon him, Odysseus finally admits he is exhausted by endless war and glory.
-
-The black ship stays moored along Aeaea's shallow cove as the sailors learn to tend olive trees and mend stone walls. Though poets lose a famous tale of homecoming, two weary souls discover a rare sanctuary where neither must ever wear armor again.
-
-#### How She Shaped Mythology
-- In traditional myth, Odysseus stays on Aeaea for a year before longing pulls him back toward Ithaca—inspiring centuries of later poets to imagine alternate fates and bittersweet romances.
-- This path imagines the quiet peace awaiting two souls who finally set down their duties.
-
-#### Further Reading
-- Classical Text: Homer, *The Odyssey*
+#### Further Reading & References
+- Classical Source: Homer's *Odyssey*, Books X and XII
+- Modern Adaptation: Madeline Miller, *Circe*
 
 ## ending_voyage
-### Ending: The Witch Who Left the Island (Extension Path)
-The stories Odysseus brought ashore quietly wake a long-sleeping curiosity in your chest. Now that exile belongs to the past, why should you keep yourself locked within a single island?
+### Ending: Voyage Beyond the Mist (What-If)
+<!-- ending: true, badge: Mythic What-If, historical: false -->
+"Who said a witch must be trapped on an island forever?" Smiling, you pack several pouches of your rarest herbs, throw on your crimson cloak, and step onto the deck of Odysseus's ship before the astonished eyes of the crew.
 
-One bright morning, packing your most cherished herbals and staff, you step into a slender boat carved of laurel wood and catch the seasonal wind across the Aegean. You are no longer merely a witch waiting for lost travelers—you are a free wanderer, setting out to experience the vast world with your own eyes.
+When the ship sails past the reefs of the Sirens, you neutralize their deadly temptation with your own serene, enchanting voice; when the shadows of sea monsters loom over the water, you stand at the bow beside Odysseus, carving a safe passage with magic and wit.
 
-#### How She Shaped Mythology
-- In modern literature and myth reinterpretations, Circe often symbolizes transformation—breaking free from exile and self-imposed walls.
-- This path honors the ISFP spirit of curiosity, authenticity, and open-hearted freedom.
+This journey changes your destiny and rewrites the ending of *The Odyssey*. When you finally complete this adventure and return to Aeaea, you are no longer the girl waiting passively for the world to knock on her door, but a free sorceress who has truly witnessed the vast world.
 
-#### Further Reading
-- Modern Retelling: Madeline Miller, *Circe*
+#### How She Shaped History and Culture
+- Although Circe never physically sailed with Odysseus in the original myth, she was undeniably one of the most pivotal "Mentor" figures in his entire journey home.
+- This hypothetical ending echoes the "Adventurer" spirit deep within the **ISFP**: even when she treasures peace and solitude, once she resolves to step beyond her boundaries, she experiences the whole world with remarkable adaptability.
+
+## ending_guardian
+### Ending: A Beacon in the Mist (Extended Belief)
+<!-- ending: true, badge: Extended Path, historical: false -->
+After bidding farewell to Odysseus, you decide to stop using the mist to seal Aeaea off entirely from the world. With gentle magic, you kindle a faint light beyond the island's shores—a beacon visible only to the kind-hearted.
+
+For centuries thereafter, refugees fleeing war, mortals cursed by the gods, and young apprentices eager to learn the ways of nature just like you all find a haven on Aeaea amidst the storm. You still keep your dislike of being disturbed, and occasionally turn an impolite fellow into a little pig just to give them a fright—yet the island becomes the warmest legend in the Aegean Sea.
+
+#### How She Shaped History and Culture
+- Many "monsters" and "witches" of Greek mythology (such as Circe and Medusa) are often reinterpreted through a modern lens as "outsiders guarding their own boundaries."
+- This ending highlights the "gentle yet sharp" side of Circe's character: true strength is never about harming the weak, but using one's gifts to protect what deserves to be protected.

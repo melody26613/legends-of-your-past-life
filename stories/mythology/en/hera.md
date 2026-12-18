@@ -1,138 +1,165 @@
 ---
 id: hera
 name: Hera
-title: Iron Queen of the Olympian Throne
-theme: mythology
-era: Age of Olympus | Greek Mythology, Mount Olympus
+title: Queen of Olympus and Sovereign of Order
+theme: greek-mythology
+era: Greek Mythology｜Mount Olympus
 mbti: ENTJ
 secondaryMbti: [ESTJ, INTJ]
-traits: [Commanding Majesty, Keeper of Order, Unyielding Dignity]
+traits: [Regal Command, Guardian of Order, Decisive Strategy]
 avatar: assets/images/mythology/hera.svg
-mood: dramatic
-estimatedMinutes: 7
-summary: Sovereign Queen of Olympus and supreme guardian of marriage and royal order. Facing her husband Zeus's endless betrayals, she refuses to play the silent victim—defending her crown through cool strategy, ruthless calculation, and unyielding pride.
-quote: You may love every mortal on earth, but the crown of Olympus belongs solely to me.
+mood: regal
+estimatedMinutes: 8
+summary: The Olympian Queen who governs marriage, kingship, and legitimate order. With formidable political acumen and unyielding dignity, she defends divine law amidst the chaotic desires of the gods.
+quote: Zeus commands the thunder, but I command the order that keeps Olympus from collapsing.
 ---
 
 ## start
-### Act I: Cracks Beneath the Peacock Crown
-The banquet songs inside Olympus's golden hall have just faded into silence. Seated upon the silver throne beside Zeus, you wear the glittering crown of stars while your sacred bird—the peacock with eyes gleaming across its tail—rests calmly at your feet.
+### Act I: Cracks in the Peacock Throne
+Golden dawn surges across the sea of clouds surrounding Mount Olympus. You sit upon a throne carved of gold and ivory. At your feet, two peacocks—your sacred birds—fan out their magnificent tails dotted with watchful "eyes," keeping surveillance over both the mortal realm and the heavens.
 
-The gods revere your majesty as guardian of marriage, royalty, and sacred oaths. Yet as your gaze drifts toward the empty golden throne beside you, your fingertips tighten gently. Once again, Zeus—king of the gods—has slipped away disguised as cloud or golden rain to pursue another mortal affair.
+As Queen of Olympus, you govern far more than the mortal idea of romantic "marriage." You preside over the bedrock of ancient civilization: **covenants, kingship, and legitimate succession**. Yet your husband and brother, Zeus, King of the Gods, has once again thrown this order into crisis. Ignoring his sacred vows, he has sired countless illegitimate children with mortal princesses and lesser goddesses—demigods who quietly threaten the standing of your rightful sons, Ares and Hephaestus.
 
-You have never been blind. You know that down in Thebes, a mortal princess carries Zeus's child—an open defiance of the divine order you are sworn to uphold.
+Iris, the rainbow goddess and your messenger, flies hastily into the temple and whispers: "My Queen, in the royal palace of Thebes, a child bearing Zeus’s blood has just been born. Worse still, Zeus intends to name him *Heracles*—meaning 'Glory of Hera'—using your very name to pave the boy’s path to greatness!"
 
-- [Summon the hundred-eyed giant Argus to track Zeus's moves through calm, calculated surveillance] -> cold_surveillance
-- [Descend to earth disguised as an old nurse and teach this challenger of order a lesson yourself] -> direct_reckoning
+> Tolerance only allows disorder to spread. If the Queen’s boundaries can be trampled, the laws of Olympus mean nothing.
 
-## cold_surveillance
-### Act II: The Watch of a Hundred Eyes
-You never fight a battle without preparation. Under your command, Argus—the giant whose hundred eyes never all sleep at once—keeps strict watch over the white heifer into which Zeus disguised his lover Io.
+- [Invoke your divine authority immediately—set trials and obstacles in his path so no illegitimate child claims rightful glory easily] -> heracles_trial
+- [Confront Zeus directly and reaffirm the absolute sanctity of the marriage covenant before the gods] -> confront_zeus
 
-Outmaneuvered by your precision, Zeus fumes privately yet dares not openly break the rules of your marriage. Instead, he dispatches Hermes, god of wit and music, to lull every last eye of Argus to sleep with a reed pipe before slaying your loyal servant.
+## heracles_trial
+### Act II: Shadows of Thebes and the Long Game
+You calmly trace the cuckoo emblem on your scepter. To you, this has never been merely about personal betrayal; it is about **political and structural imbalance**. If Zeus wishes to display his might through this boy, then *you* will be the one to dictate the boy’s worth.
 
-When you find Argus fallen in blood, no tears touch your cheeks—only icy fury. Gathering his hundred gleaming eyes, you set them permanently into the tail feathers of your peacock, an eternal monument to betrayal.
+First, you delay Heracles’s birth, allowing another royal heir, Eurystheus, to claim the throne of Mycenae ahead of him. Next, Iris awaits your command: "My Queen, shall we eliminate the infant here and now?"
 
-- ["If they dare shatter the rules, they shall face my full wrath." Begin reckoning with Zeus's demigod offspring across Greece] -> iron_retribution
-- [Realize punishing mortals only trims the branches—secretly rally Poseidon and Athena to launch a coup against Zeus] -> olympus_coup
+You gaze down through the clouds. Simple destruction might feel satisfying, but it would provoke Zeus directly and risk civil war among the gods. Conversely, if you forge the boy through grueling trials and strict order, his strength might ultimately serve *your* authority.
 
-## direct_reckoning
-### Act II: The Oath in Thebes
-Draped in the humble cloak of a mortal nurse, you step calmly into the chamber of Princess Semele. You need no shouting, no flashing lightning. Sitting gently beside her bed, you ask softly: "How can you be certain this lover is truly Zeus? If he loves you, why does he hide his real form?"
+- [Send two giant serpents to test his strength; if he survives, bind him to the grueling Twelve Labors] -> twelve_labors
+- [Hold back for now and secretly cultivate Eurystheus into a mortal king loyal to your will] -> political_proxy
 
-Once planted, doubt spreads like wildfire. Days later, Semele demands Zeus embrace her in his true glory as god of thunder—and vanishes instantly into ash beneath the unbearable divine fire.
+## confront_zeus
+### Act II: Power Clash in the Golden Hall
+You stride into Zeus’s council chamber with the presence of a gathering storm. Zeus reclines on his cloud-couch; seeing your expression as calm and cold as ice, a flicker of guilt crosses his eyes, though he tries to maintain his authority: "Hera, mortal affairs are beneath your anger. I merely wished to grant the divine realm another mighty guardian."
 
-Watching from the clouds, your face remains still. Mortals may call you cruel, yet you alone understand the truth of Olympian rule: order endures only when challengers pay the full price.
+"How can a King of the Gods who breaks his own sworn oaths demand obedience from gods or mortals?" Your voice rings off the marble pillars without a hint of retreat. "You lavish favor upon Apollo, Artemis, and Heracles, yet you forget who stood beside you against the Titans, and who upholds the legitimacy of your rule."
 
-- [Press your advantage and target Zeus's proudest mortal heir—Heracles] -> iron_retribution
-- [Grow weary of endless mortal chases and begin planning to seize Olympus's highest throne directly] -> olympus_coup
+Zeus falls silent. He knows that while your power lacks the raw fury of his lightning, your prestige and strategic mind among the Olympians are formidable. Tentatively, he asks: "Then what are your terms?"
 
-## iron_retribution
-### Act III: The Labors of Heracles
-Your gaze locks onto Greece's brightest demigod hero: Heracles. Even his name carries your mark ("Glory of Hera"), serving as a constant reminder of Zeus's infidelity.
+- [Demand he publicly acknowledge that the marriage covenant stands above personal desire, and place Heracles’s destiny under your jurisdiction] -> twelve_labors
+- [Demand control over the rites and governance of key mortal city-states as compensation for restoring Olympian order] -> political_proxy
 
-Under your relentless orchestration, Heracles endures trials beyond mortal imagination, forced to complete the seemingly impossible Twelve Labors.
+## twelve_labors
+### Act III: The Crucible of the Twelve Labors
+You seize firm control over Heracles’s fate. By your design, he is bound to serve the mediocre King Eurystheus and complete twelve seemingly impossible tasks—slaying the Nemean Lion, defeating the nine-headed Hydra, capturing the Ceryneian Hind...
 
-Watching his favored son bleed and battle monsters without end, Zeus finally bows his head and offers a truce. He acknowledges your authority and swears no bastard child will ever threaten your rightful place.
+Every time mortal bards sing of Heracles’s triumphs, they reinforce a single truth: **Even Zeus’s favorite son must bow and prove himself under the rules set by Queen Hera.**
 
-- [Accept Zeus's concession and remain the unshakable, commanding Queen of Olympus] -> throne_secured
-- [Find this compromise far too hollow, quietly waiting for a moment to rewrite divine law entirely] -> power_question
+Yet just as you masterfully direct this mortal epic from Olympus, an unexpected storm erupts. At the wedding of the sea goddess Thetis, Eris—the goddess of discord—furious at being uninvited, tosses a **Golden Apple** into the banquet hall. Inscribed upon it are the words: **"For the Fairest."**
 
-## olympus_coup
-### Act III: Conspiracy Against the King
-You have grown tired of merely cleaning up the wreckage of your husband's recklessness. In secret, you summon Poseidon, Apollo, and Athena, forging a bold alliance: while Zeus sleeps, you bind him tightly in golden chains and seize his thunderbolt.
+The feast falls dead silent. You, Athena (goddess of wisdom), and Aphrodite (goddess of love and beauty) lock eyes on the prize.
 
-The ambush succeeds cleanly. When Zeus jolts awake inside the chains, he sees—for the very first time—undisguised ambition and command shining in your eyes.
+- [Claim the apple! This is about the Queen’s dignity and supreme authority—no one else may challenge it] -> paris_judgment
+- [Analyze the situation calmly; it is clearly Eris’s trap, so you must maneuver with precision to protect your status] -> paris_judgment_cautious
 
-Yet just as the conspirators begin arguing over who will wield the new order, the sea nymph Thetis quietly summons the hundred-handed giant Briareus to shatter the golden bonds.
+## political_proxy
+### Act III: The Glory of Argos and Samos
+You choose the more pragmatic political path: expanding your mortal sphere of influence. Under your patronage, magnificent temples to Hera rise across Argos and the island of Samos, becoming the wealthiest religious and political centers in the Greek world. Mortal kings and queens understand that to secure their dynasties and thrones, they must offer their highest devotion to you.
 
-- [Straighten your shoulders and take full responsibility before Zeus's thunderbolt, showing unbreakable royal pride] -> throne_secured
-- [Assess the shift coolly and negotiate an ironclad boundary dividing power between throne and throne] -> power_question
+Just as your influence reaches its zenith, chaos breaks out at the wedding of the sea goddess Thetis. Eris, the goddess of discord, hurls a **Golden Apple** inscribed **"For the Fairest"** into the crowd.
 
-## throne_secured
-### Act IV: Weight of the Starry Crown
-The storms of rebellion and rivalry finally subside. Though Zeus retains his scepter, he now understands one absolute truth: Hera was never an ornament meant to smile silently beside him.
+Athena’s gaze sharpens; Aphrodite smiles with quiet certainty. This is no longer a dispute over vanity—it is a power struggle over who holds the highest recognized status on Olympus.
 
-You place the peacock crown back upon your brow and take your seat upon the silver throne. Order across Olympus holds steady; marriage, oath, and royalty remain firmly under your watch.
+- [Offer supreme "kingship and dominion" as your bargain to win over the judge, Paris] -> paris_judgment
+- [Attempt a temporary alliance with Athena to keep the rule-breaking Aphrodite in check] -> paris_judgment_cautious
 
-Yet occasionally, late at night inside the empty golden hall, your palm rests against the cold stone armrest and a quiet question surfaces: across this thousand-year war, what did you win—and what did you leave behind?
+## paris_judgment
+### Act IV: The Bargain on Mount Ida
+Refusing to offend any of you, Zeus cleverly pushes the decision onto a mortal judge: Paris, a prince of Troy.
 
-- ["I won absolute dignity and order—and that is enough."] -> ending_myth
-- [Glancing down at a quiet, devoted mortal couple below, feel a faint, unexpected pang of longing] -> ending_divorce
+On the mist-shrouded slopes of Mount Ida, the three goddesses appear before him. Standing tall with eyes sharp as a hawk, you present the offer most befitting a true sovereign:
 
-## power_question
-### Act IV: The Queen Who Rewrites the Rules
-This time, you refuse to waste energy chasing lovers or cursing demigods. Standing along the cliffs of Olympus above the vast Aegean Sea, you lay down clear terms to Zeus:
+> "Paris, beauty fades and war consumes. Give me the Golden Apple, and I shall grant you rule over the vastest lands of Asia and unmatched royal power."
 
-"Since you cannot be a faithful husband, you shall at least be a disciplined king. From this day onward, mortal marriage oaths, royal succession, and civic law belong solely under my authority—you shall not interfere."
+Athena promises him peerless wisdom and glory in battle. Aphrodite merely laughs and offers him the most beautiful mortal woman in the world—Helen, Queen of Sparta.
 
-After a long silence, Zeus slowly nods. Without burning the palace down, you have carved out an empire of absolute independence through iron will and strategic clarity.
+Blinded by desire, young Paris hands the apple to Aphrodite. Not only is this an open insult to your authority, it sets a mortal prince on a path to shatter the **sacred marriage covenant of the King of Sparta**!
 
-- [Rule behind the scenes with unassailable discipline as the true sovereign of Olympus] -> ending_queen
-- [Wonder whether setting aside the title of "Queen" altogether might finally open a sky entirely your own] -> ending_divorce
+- [Unforgivable! Throw your full support behind the Greek coalition and vow to raze Troy to the ground] -> trojan_war
+- [Though furious, prioritize the bigger picture and try to contain the conflict before it consumes everything] -> trojan_war_restraint
+
+## paris_judgment_cautious
+### Act IV: The Tipping Scale
+You hoped to sidestep Eris’s trap through reason and restraint. Yet when Paris chooses Aphrodite out of lust—and plots to abduct a married queen—you realize a harsh truth: **once you yield on core principles, nothing remains secure.**
+
+Aphrodite’s victory symbolizes *private desire triumphing over sacred covenant*. As the guardian of marriage and order, you cannot let Troy escape judgment.
+
+Beneath the clouds, a thousand Greek warships gather at Aulis. Even the Olympians have divided into opposing camps.
+
+- [Support the Greek coalition wholeheartedly to demonstrate the price of defying the Queen and breaking sacred vows] -> trojan_war
+- [At the height of the Trojan War, turn back to Olympus to negotiate a new divine order with Zeus] -> trojan_war_restraint
+
+## trojan_war
+### Act V: Dusk and Dawn on Olympus
+The Trojan War burns for ten long years. Through your unyielding backing and Athena’s strategy, the walls of Troy finally fall to the Wooden Horse. Mortals and gods alike witness the Queen’s iron will: whoever disrespects covenants and authority pays the ultimate price.
+
+After the ashes cool, peace returns to Olympus. One day, you encounter a hero who has shed his mortal body and ascended to godhood—Heracles. Once your greatest "adversary," he has emerged from countless trials as the most loyal gatekeeper of Olympus.
+
+He drops to one knee before your peacock throne, his voice calm and respectful: "My Queen, without the Twelve Labors you laid before me, I might have remained merely an arrogant demigod. Now I have proven myself, and I vow to guard the gates of Olympus forever."
+
+Standing at the end of a feud spanning ages, how will you write the final chapter of this myth?
+
+- [Accept his fealty and give your daughter Hebe (goddess of youth) to him in marriage, sealing the reconciliation with regal grace] -> ending_myth
+- [Maintain absolute distance and majesty, ensuring the gods always remember the Queen’s untouchable authority] -> ending_sovereign
+
+## trojan_war_restraint
+### Act V: A New Age of Covenant
+Rather than let anger consume your judgment, at the height of the Trojan War you summon Zeus and the gods back to the golden council hall.
+
+Coolly, you lay out the truth—that the catastrophe of Troy began because the gods themselves broke the rules: "If we continue slaughtering mortals for our own whims, humanity’s reverence for the divine will run dry."
+
+Your clarity and foresight stun the entire mountain. For the first time, Zeus does not argue. Before the assembled gods, he reaffirms the laws of Olympus, pledging never again to recklessly interfere with mortal succession or sacred marriage vows.
+
+Facing the new order you have forged, where will you lead Olympus next?
+
+- [Follow the mythic path—reconcile with the battle-tested Heracles and show the breadth of a Queen’s vision] -> ending_myth
+- [Step forward as Olympus’s Chief Lawgiver and establish a formal divine council under your leadership] -> ending_reform
 
 ## ending_myth
-### Ending: Eternal Queen of the Throne (Mythological Path)
-<!-- ending: true, badge: Mythological Path, historical: true -->
-You stand among the most commanding and formidable rulers in Greek mythology. Outsiders love reducing your legacy to a jealous wife, yet anyone who truly understands power knows your battles were never mere romance—they were wars to defend order, dignity, and legitimacy.
+### Ending: Fulfillment of Order and Glory (Main Myth Path)
+<!-- ending: true, badge: Main Myth Path, historical: true -->
+With a composed smile, you raise Heracles to his feet and personally betroth Hebe, the goddess of youth, to him. This decades-long struggle concludes in the manner most fitting of his name—"Glory of Hera" has finally become *your* glory.
 
-As you rest upon the silver throne with the hundred-eyed peacock fanning proudly beside you, all of Olympus falls silent. Perhaps you never possessed a flawless love story, yet your crown remains forever yours.
+In later centuries, people often misunderstood her harshness toward Zeus’s lovers as mere "jealousy." Yet those who truly read Greek mythology know that Hera was ancient society’s fiercest defender of order. With near-ruthless decisiveness, she kept a wildly impulsive pantheon from falling apart and preserved the dignity of the divine throne.
 
-#### How She Shaped Mythology
-- **Supreme Symbol of Marriage and Royalty**: Hera holds the highest feminine authority in Greek myth, governing not only domestic vows but civic legitimacy and sovereign rule.
-- **Defiant Will**: By leading the Olympian coup against Zeus, she stood as an unmistakable force who refused to bow quietly to patriarchal caprice.
-- **MBTI Perspective (ENTJ)**: She embodies classic ENTJ traits—goal-driven, strategically commanding, decisive, and unafraid to enforce ruthless discipline to protect her dignity and order.
+#### How She Shaped Culture and History
+- **Symbol of Marriage and Covenant**: In ancient Greece, festivals honoring Hera (the *Heraea*) were major civic institutions representing social stability, family lineage, and legal contract.
+- **Metaphor Against Double Standards**: Though myths were largely recorded by male authors, Hera remained the one deity who consistently challenged Zeus’s authority—even plotting to overthrow him—making her a vital figure in modern feminist reinterpretations of myth.
+- **The Peacock Motif**: By placing the eyes of the giant Argus onto the peacock’s tail feathers, she turned the peacock into a timeless Western symbol of omniscience, splendor, and royal majesty.
 
-#### Further Reading
-- Classical Text: Homer, *The Iliad*
-- Classical Text: Ovid, *Metamorphoses* (Io and Argus)
+#### Further Reading & References
+- Classical Sources: Homer’s *Iliad*, Hesiod’s *Theogony*
 
-## ending_queen
-### Ending: The Sovereign Who Crowned Herself (Extension Path)
-<!-- ending: true, badge: Power Redefined Path, historical: false -->
-In this ending, you transform a personal betrayal into the most decisive power realignment in Olympian history.
+## ending_sovereign
+### Ending: The Sovereign Alone (Authority Path)
+<!-- ending: true, badge: Sovereign Path, historical: false -->
+You refuse reconciliation. Instead, you look down coolly at Heracles kneeling before you: "You may guard the gate, but never forget—your strength was forged strictly under *my* rules."
 
-No longer spending your brilliance tracking Zeus's wanderings, you focus entirely on governance and law. Kings swear oaths in your name; civic order answers to your decree. When mortals speak your name, they no longer whisper "Zeus's wife"—they speak of the true ruler of Olympus.
+From that day forward, no god on Olympus dares cross the line. Zeus learns to gauge your expression before acting, and mortal kings taking their coronation oaths always offer the first sacrifice to your peacock throne.
 
-#### How She Shaped Mythology
-- In early Mycenaean and archaic Greek religion, Hera's worship held deep independent sovereignty as a commanding goddess of royalty and the earth.
-- This path showcases an ENTJ leader turning emotion into pure strategy—claiming independence without compromise.
+You trade warmth for a millennium of absolute stability. It is lonely at the summit, but to you, nothing matters more than a well-ordered kingdom free of betrayal.
 
-#### Further Reading
-- Cultural Study: Early Greek Cults of Hera and the Sanctuaries of Argos
+#### How She Shaped Culture and History
+- This ending highlights Hera’s extreme ENTJ traits—rationality, high standards, and firm boundaries—reminding us that behind the romance and tragedy of myth lies stark power politics.
 
-## ending_divorce
-### Ending: Walking Off the Silver Throne (What-If Path)
+## ending_reform
+### Ending: The Codex of the Gods (What-If Path)
 <!-- ending: true, badge: What-If Path, historical: false -->
-In this bold alternate myth, you finally lift the heavy starry crown from your brow and set it calmly upon Zeus's throne.
+Driven by your iron resolve, Olympus leaves behind the chaotic era where divine whims dictated mortal fate. Alongside Athena, you draft the *Olympian Codex*, clearly defining each deity’s jurisdiction and establishing strict penalties for broken oaths.
 
-"A marriage that cannot honor its own oath does not deserve to endure." Turning your back on the golden halls of Olympus, you stride outward with your peacock gliding faithfully beside you.
+Even Zeus, once your greatest headache, is forced to admit that governing a realm through institutions endures far longer than ruling through fear and lightning.
 
-Descending into the olive groves of Argos, you slip off your heavy royal robes for the first time and breathe in the open sea wind. You remain fierce, lucid, and sovereign—only now, no throne is needed to prove your worth.
+Thousands of years later, when humanity looks back at the sacred mountain, they no longer remember scandalous affairs—they remember the golden Queen who turned chaos into law.
 
-#### How She Shaped Mythology
-- In traditional lore, Hera once abandoned Olympus in fury, forcing Zeus to stage a mock wedding simply to lure her back—proving even the king of gods could not govern without her.
-- This alternate path pushes that defiance one step further: when an order ceases to deserve your loyalty, a true ruler possesses the courage to walk away.
-
-#### Further Reading
-- Classical Text: Pausanias, *Description of Greece*
+#### How She Shaped Culture and History
+- This alternate path explores what Greek mythology might have become had Hera’s statesmanship been fully realized: transforming from a tragicomedy of heroes and desire into an epic of institutions and the rule of law.

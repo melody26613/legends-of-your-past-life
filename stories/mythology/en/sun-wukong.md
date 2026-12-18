@@ -1,105 +1,152 @@
 ---
 id: sun-wukong
 name: Sun Wukong
-title: The Stone Monkey Who Defied Heaven
-theme: mythology
-era: Mythological Era | Chinese Mythology, *Journey to the West*
+title: Great Sage Equal to Heaven · Victorious Fighting Buddha
+theme: eastern-myths
+era: Mythological Era | Mount Huaguo · Heavenly Court · Journey to the West
 mbti: ESFP
-secondaryMbti: [ESTP, ENTP]
-traits: [Unbound Spirit, Fierce Loyalty, Joyful Rebellion]
-avatar: assets/images/mythology/sun-wukong.svg
-mood: inspiring
+secondaryMbti: [ESTP, ENFP]
+traits: [Unruly Spirit, Quick-Witted, Fiercely Loyal]
+avatar: assets/images/myths/sun-wukong.svg
+mood: heroic
 estimatedMinutes: 7
-summary: Born from a celestial stone atop Mount Huaguo, Sun Wukong masters the 72 transformations and storms Heaven as the Great Sage Equal to Heaven—until five centuries beneath Five Elements Mountain and a golden headband teach him what true freedom means.
-quote: Emperors take turns upon the throne—next year it's my turn! Yet what is the true price of freedom?
+summary: A stone monkey born from an immortal boulder who sought eternal life, defied the Heavenly Court, and ultimately transformed from a rebellious demon king into the Victorious Fighting Buddha.
+quote: Emperors take turns on the throne—next year it's my turn!
 ---
 
 ## start
-### Act I: The Magic Stone and Fearless Laughter
-Atop Mount Huaguo, nourished by centuries of sun and moon, a celestial stone splits wide open—and out leaps you.
+### Act I: The Throne of Water Curtain Cave and Endless Anxiety
+On Mount Huaguo by the Eastern Sea, an immortal stone soaked in the essence of the sun and moon cracked open, giving birth to you. With the boldness to be the first to leap behind the roaring waterfall, you discovered the sheltered Water Curtain Cave and were crowned the "Handsome Monkey King" by your troop.
 
-You have no parents and no rules. Sky is your blanket, earth your bed. Crowned king inside the Water Curtain Cave, you spend sunlit days leaping through waterfalls and feasting on sweet peaches beside your monkey troop.
+Feasting on immortal peaches and swinging from mountain vines made for the most carefree days imaginable. Yet after a banquet one day, an old monkey suddenly collapsed. The troop whispered to you: "Great King, even we cannot escape birth, aging, sickness, and death—we are all ruled by King Yama of the Underworld."
 
-Then one quiet afternoon, an old monkey collapses dead in the middle of a banquet. Laughter freezes across the cave. For the very first time, you learn that even the happiest days end—and even the Monkey King cannot outrun death.
+You have always lived in the moment and cherished your freedom. The thought that someone else could decide when your life ends sparks a fierce defiance inside you.
 
-- [Leap onto your feet: "If immortality exists anywhere, I will learn it myself!" Build a raft and sail out at once] -> learn_magic
-- [Hide your sudden chill behind a bright grin, promising the troop you will return with eternal life] -> learn_magic
+- [Build a raft and cross the oceans immediately to find a master who can grant immortality] -> seek_immortality
+- [If King Yama rules the mortal realm, head to the Dragon Palace first to find a worthy weapon] -> dragon_palace_first
 
-## learn_magic
-### Act II: Seventy-Two Transformations and the Golden Staff
-Crossing vast oceans, you train beneath Patriarch Subodhi—mastering immortality, the **72 transformations**, and the **Somersault Cloud** that leaps 108,000 *li* in a single blink.
+## seek_immortality
+### Act II: Patriarch Subhuti's Secret Sign and the Seventy-Two Transformations
+After wandering for over a decade, you finally found the reclusive sage Patriarch Subhuti on Mount Lingtai Fangcun. One day, in front of all his disciples, the Patriarch struck your head three times with a ruler and walked through the back door with his hands clasped behind his back. While the others thought you were in trouble, your eyes lit up—it was a secret signal to visit him at the third watch of the night!
 
-Returning home, you "borrow" the Dragon King's 13,500-pound sea-calming iron pillar—shrinking the gleaming golden staff neatly behind your ear. Nothing across heaven or earth feels beyond your reach.
+Under the cover of darkness, you mastered the "Seventy-Two Transformations" to evade heavenly calamities and the "Somersault Cloud," capable of leaping 108,000 *li* in a single bound. Before sending you away, the Patriarch warned sternly: "With such power, you are bound to stir up trouble. Never reveal that you were my disciple."
 
-Heaven sends an envoy to pacify you with an official title: *Protector of the Horses*. Two weeks later, laughing proudly at your new rank, you discover it is the lowest stablehand job in the entire celestial court!
+Returning to Mount Huaguo, you defeated the Demon of Havoc who had occupied your cave. Finding ordinary iron blades far too light for your strength, you dove into the Eastern Sea Dragon Palace and set your eyes on the Compliant Golden-Banded Staff—a divine iron pillar weighing 13,500 *jin*.
 
-- [Flip the stable tables in roaring fury and soar home beneath a blazing banner: "Great Sage Equal to Heaven!"] -> havoc_heaven
-- [Decide the Jade Emperor severely underestimates you—and prepare to show Heaven a real spectacle] -> havoc_heaven
+- [Taking the staff isn't enough—you also "borrow" the Dragon King's treasured armor] -> havoc_heaven
+- [Take the weapon, return to the mountain, and keep a low profile without provoking Heaven] -> heavenly_summons
+
+## dragon_palace_first
+### Act II: Commotion in the Dragon Palace and the Book of Life and Death
+You plunged straight into the Eastern Sea and turned the Dragon Palace upside down. Eager to send you away, the old Dragon King led you to a massive iron pillar left behind by Yu the Great when he tamed the floods. To everyone's astonishment, the pillar shrank at your command into a sleek staff inscribed: "Compliant Golden-Banded Staff, weight 13,500 *jin*."
+
+Not long after, two underworld spirits slipped iron chains around your soul while you slept off a drinking bout and dragged you to the Hall of Yama. Furious, you whipped out your staff, sent the Ten Kings of Hell diving under their desks, and demanded the *Book of Life and Death*. With a bold swipe of a brush, you crossed out your name and the names of every monkey on Mount Huaguo.
+
+Outraged, the Dragon King and King Yama filed formal complaints with the Heavenly Court. The Jade Emperor decided to appease you with a grand-sounding title that was secretly just a lowly stable hand—"Protector of the Horses."
+
+- [Realizing you were tricked into a rankless job, smash the stables and storm back to Mount Huaguo] -> havoc_heaven
+- [Swallow your pride for now and stay in Heaven to learn which immortals hold the strongest treasures] -> heavenly_summons
 
 ## havoc_heaven
-### Act III: Havoc in Heaven
-You devour the Queen Mother's priceless peaches of immortality, gulp down jars of royal wine, and crunch Laozi's golden elixir pills like roasted beans.
+### Act III: Great Sage Equal to Heaven and the Peach Banquet
+"Protector of the Horses? It doesn't even have a real rank!" You stormed back to Mount Huaguo, raised a towering banner, and declared yourself the "Great Sage Equal to Heaven." When the Heavenly Court sent Pagoda-Bearing Li Jing and Nezha to subdue you, they were soundly defeated. Left with no choice, the Jade Emperor grudgingly acknowledged your title and assigned you to guard the Queen Mother's Immortal Peach Garden.
 
-One hundred thousand celestial soldiers surround you; the Four Heavenly Kings, Nezha, and Erlang Shen charge in waves. Laughing fearlessly, you spin your golden staff outside the Cloud Hall, shaking the gates of Heaven: "Emperors take turns upon the throne—next year it's my turn!"
+You couldn't have asked for a better job. You devoured all the finest peaches on the trees. Then, upon learning you hadn't been invited to the Queen Mother's grand Peach Banquet, your pride flared up—you froze the fairy maidens with a spell, crashed the feast to drink the imperial wine, and even swallowed Laozi's priceless golden elixirs like jelly beans.
 
-Not even Laozi's Eight Trigrams furnace melts you; instead, its blazing smoke tempers your **fiery golden eyes** that pierce every disguise. Just as you kick over the furnace toward the Jade Emperor's throne, the Buddha steps calmly forward smiling.
+Enraged, the Heavenly Court deployed a hundred thousand celestial soldiers to surround Mount Huaguo. Even the mighty Erlang Shen stepped forward to duel you for three hundred rounds.
 
-- [Spin your staff boldly and accept Buddha's wager: one somersault straight off his open palm] -> buddha_palm
-- [Sense this calm monk is far trickier than he looks—yet Old Sun never backs down from a dare] -> buddha_palm
+- [Shapeshift through birds and beasts in a fierce duel with Erlang Shen, refusing to yield even when ambushed by Laozi] -> buddha_wager
+- [While Heaven's main forces are focused on capturing you, cover the retreat of your monkey subjects] -> buddha_wager
 
-## buddha_palm
-### Act IV: Five Hundred Years Beneath the Mountain
-One lightning somersault carries you to the very edge of the universe, where five pink pillars pierce the clouds. Grinning proudly, you scribble *"The Great Sage Equal to Heaven was here"* across the middle pillar and leave a cheeky mark at its base.
+## heavenly_summons
+### Act III: Fiery Eyes in the Eight-Trigram Furnace
+No matter how low-key you tried to be, your untamable spirit could not stay hidden forever. To both test and punish your arrogance, the Heavenly Court set an ambush, captured you, and tossed you into Laozi's Eight-Trigram Furnace to be reduced to ashes by True Samadhi Fire.
 
-Flipping back before Buddha, you burst out laughing—only to freeze in shock when those five pillars turn out to be his five fingers. Turning his palm downward calmly, Buddha seals you beneath the towering **Five Elements Mountain**.
+Forty-nine days passed, and the gods assumed the rebellious monkey was gone forever. Yet you hid in the *Xun* corner of the furnace—where there was wind but no fire—escaping the flames and emerging with a pair of "Fiery-Golden Eyes" capable of seeing through any demon's disguise!
 
-Spring turns to winter for **five hundred long years**.
+With a deafening *BOOM*, you kicked open the furnace and swung your Golden-Banded Staff all the way to the gates of the Lingxiao Hall. In sheer panic, the Jade Emperor sent for the all-powerful Tathagata Buddha from the Western Heaven.
 
-Unable to move, drinking molten copper and eating iron pellets, you watch grass wither and birds pass overhead—until a gentle mortal monk named **Xuanzang** peels off the seal and frees you at last.
+- ["Emperors take turns on the throne—next year it's my turn!" Accept the Buddha's wager immediately] -> buddha_wager
+- [Observe the situation calmly and attempt to negotiate autonomy for Mount Huaguo] -> negotiate_buddha
 
-- [Roll your eyes impatiently at this weak, lecturing mortal monk and itch to dash straight back to Mount Huaguo] -> golden_headband
-- [Remember whose hand finally reached out after five centuries, reluctantly calling him "Master"] -> golden_headband
+## buddha_wager
+### Act IV: The Palm of the Buddha and Five Hundred Years of Solitude
+The Buddha smiled gently and proposed a wager: "If you can leap out of my right palm in a single somersault, I will have the Jade Emperor hand Heaven's throne over to you."
 
-## golden_headband
-### Act V: The Golden Headband and True Freedom
-You assumed walking west for scriptures would simply be another carefree adventure. Yet after you strike down a band of bandits and Xuanzang scolds you harshly, you roar and leap straight into the clouds.
+You smirked inwardly. A single somersault covers 108,000 *li*—how could anyone fail to escape a palm? You soared forward until you spotted five towering flesh-colored pillars. Convinced you had reached the edge of the universe, you playfully wrote *"The Great Sage Equal to Heaven was here"* on the middle pillar and even left a puddle of monkey pee as proof.
 
-Returning moments later, he tricks you into slipping on a sparkling golden headband. Instantly, he whispers the **Tightening Mantra** taught by Guanyin—searing agony slices straight through your skull, sending the mighty Great Sage rolling across the dirt begging for mercy.
+Returning to the starting point, you realized the horrifying truth: those five pillars were the Buddha's fingers! You lost the bet. The Buddha flipped his hand, transforming his fingers into the crushing Five Elements Mountain, sealed it with a sacred six-syllable mantra, and pinned you beneath it.
 
-Furious, you raise your staff to strike him down—yet freeze mid-swing.
+Five hundred years of wind and rain passed. The lively crowds of Mount Huaguo were long gone, leaving you to chew on iron pellets and drink molten copper beneath the rocks—until a young monk in simple robes, Tang Sanzang, stopped right in front of you.
 
-Touching the cool golden band around your brow, a startling truth dawns: Five Elements Mountain pinned down your body, yet this headband exists to teach you *restraint* and *responsibility*.
+- [Vow to escort him to the West for the scriptures, eager to regain your freedom right away] -> west_journey
+- [Agree to protect him, while secretly planning to slip back to Mount Huaguo once you're free] -> trick_escape
 
-- [Temper your pride and escort Xuanzang westward across eighty-one trials to become the Victorious Fighting Buddha] -> ending_myth
-- [Keep the wild spark of Mount Huaguo alive inside: even wearing a headband, your soul never truly kneels] -> ending_rebel
+## negotiate_buddha
+### Act IV: The Tug-of-War Between Order and Freedom
+Setting aside some of your impatience, you spoke to the Buddha: "I never cared for that cold jade throne! I only want my troop on Mount Huaguo to live in peace, and to be free myself!"
 
-## ending_myth
-### Ending: The Victorious Fighting Buddha (Mythological Path)
-Fourteen years and eighty-one grueling trials later, your fiery eyes pierce every demon's mask and your golden staff clears every dark road—guiding Xuanzang safely to the Western Heaven.
+The Buddha nodded softly, yet offered a reminder: "Freedom without boundaries eventually hurts the innocent. You stole the peaches and tore up the Book of Life and Death; now you must learn *responsibility*." He still lowered the Five Elements Mountain, but rather than sealing your senses, he let you quietly watch the seasons turn and mortals live and die for five hundred years.
 
-The instant Buddha names you *Victorious Fighting Buddha*, the golden headband silently vanishes from your brow. Touching your bare forehead, you let out a cheerful laugh.
+When the pilgrim Tang Sanzang finally arrived five centuries later, you did not boast or roar. For the first time, you asked yourself: *When I walk out of here, who do I want to become?*
 
-True freedom, you discover, was never reckless rebellion without limits—it was seeing all the suffering in the world and still possessing the strength to stay kind and protect those walking beside you.
+- [Have him peel off the seal and devote yourself wholeheartedly to the journey West] -> west_journey
+- [Politely decline the pilgrimage after gaining freedom, and venture into unknown realms beyond the Western Heaven] -> ending_wanderer
 
-#### How He Shaped Mythology
-- **Rebellion and Growth**: Sun Wukong stands as one of world literature's most vibrant icons. His early storming of Heaven embodies fearless defiance, while the western journey reflects freedom maturing through responsibility.
-- **The Vanishing Headband**: When the golden band dissolves upon enlightenment, it reveals that true discipline comes from within rather than outside control.
-- **MBTI Perspective (ESFP)**: He radiates classic ESFP brilliance—living intensely in the moment, dramatic, bold, fiercely loyal, impatient with stiffness, yet extraordinarily courageous when guarding companions he cares for.
+## west_journey
+### Act V: The Golden Fillet and True Strength
+Tang Sanzang removed the seal to free you, yet after you struck down a band of ruthless highway bandits in a fit of temper, he tricked you into wearing a gleaming golden fillet. Whenever he chanted the tightening spell, your head throbbed with unbearable pain.
 
-#### Further Reading
-- Classic Literature: Wu Cheng'en, *Journey to the West* (Chapters 1–7, Chapter 14)
+You nearly stormed off for good, frustrated by a mortal master who seemed far too soft and blind to deception. Yet across thousands of miles—seeing through the White Bone Demon's illusions and facing the roaring flames of the Red Boy—you found yourself surrounded by companions: the greedy yet banter-loving Zhu Bajie, the quiet and steadfast Sha Wujing, and a master who refused to give up despite endless peril.
 
-## ending_rebel
-### Ending: Forever King of Mount Huaguo (Extension Path)
-You still guide your Master safely to the Western Heaven and chase away every demon blocking the path. Yet once the celebration begins inside the silent golden temple, you politely decline the solemn lotus throne.
+At last, after surviving eighty-one tribulations, you stood beneath the golden glow of Spirit Mountain. Without you even noticing, the golden fillet on your head had vanished—you no longer needed an external spell to keep yourself in check.
 
-With one loud whistle, you leap onto your Somersault Cloud—108,000 *li* in a blink—straight back to Mount Huaguo without looking back.
+- [Accept the title and become the "Victorious Fighting Buddha," guardian of the realm] -> ending_history
+- [Decline the seat in Heaven and return to Mount Huaguo with your staff and friends to live freely] -> ending_free
 
-Plucking a ripe sweet peach, you dangle your legs beside the roaring waterfall of the Water Curtain Cave. Titles and heavenly laws come and go; nothing beats being a free, laughing stone monkey!
+## trick_escape
+### Act V: A Glance Back After Freedom
+The moment you broke free, the sky felt endlessly wide, and you were tempted to leap away on your cloud immediately. Yet glancing back at Tang Sanzang's slender silhouette—and the prowling tiger closing in on him—you remembered that in five hundred years, this foolish monk was the only soul willing to stop and save you.
 
-#### How He Shaped Mythology
-- Across *Journey to the West* and countless modern retellings, readers love Sun Wukong most for the unbreakable spark of joy and authenticity that never truly bows.
-- This path honors the purest ESFP spirit: weathered by trials, yet forever loyal to freedom and laughter.
+You sighed, muttering, "Fine, fine! Old Sun hates owing anyone a favor!" You gripped your staff, doubled back to chase off the tiger, and ended up wearing that maddening golden fillet after all.
 
-#### Further Reading
-- Classic Literature: Wu Cheng'en, *Journey to the West*
+From that day forward, you were no longer just a mischievous monkey king—you learned to temper your wild edge and shoulder responsibility for the people walking behind you.
+
+- [See all eighty-one tribulations through to the end and embrace your destiny] -> ending_history
+- [Bid farewell to the Buddhist order after completing the journey and return to Mount Huaguo forever] -> ending_free
+
+## ending_history
+### Ending: The Victorious Fighting Buddha (Classic Canon)
+<!-- ending: true, badge: Classic Canon, historical: true -->
+After fourteen years of hardship and eighty-one tribulations, you successfully escorted Tang Sanzang to retrieve the sacred scriptures. Upon Spirit Mountain, the Buddha conferred upon you the title "Victorious Fighting Buddha"—honoring not only your unmatched martial prowess, but your triumph over your own arrogance and restlessness.
+
+The stone monkey who once sought to shatter every rule in existence ultimately learned to wield his power in defense of the vulnerable. You no longer needed to wreck the Heavenly Court to prove your strength, for all of heaven and earth already remembered the name *Sun Wukong*.
+
+#### How He Shaped Culture and Imagination
+- **An Eternal Symbol of Rebellion**: Sun Wukong's defiance of heavenly authority and his quest for freedom and equality made him the quintessential rebel archetype in East Asian culture.
+- **Global Cross-Generational Influence**: From Peking Opera and the classic animated film *Havoc in Heaven* to Japanese manga like *Dragon Ball* and modern video games like *Black Myth: Wukong*, his legend continues to be reinvented.
+- **An Allegory of Growth and Self-Mastery**: The golden fillet progressing from a painful external restraint to vanishing altogether symbolizes the journey from reckless youth to mature responsibility.
+
+#### Further Reading & References
+- Classic Literary Source: Wu Cheng'en, *Journey to the West* (Ming Dynasty, Chapters 1–100)
+
+## ending_free
+### Ending: The Carefree Monkey King of Mount Huaguo (Freedom What-If)
+<!-- ending: true, badge: What-If Route, historical: false -->
+Once the scriptures were delivered, you bowed with a grin to the Buddha: "I appreciate the honor, Buddha, truly—but there are far too many rules up here. Nothing beats the sweet peaches back on Mount Huaguo!"
+
+Shedding your heavy monastic robes and dragging Zhu Bajie along for occasional feasts, you somersaulted straight back to Water Curtain Cave. This time, you were no longer a reckless troublemaker, but a free-spirited guardian roaming between the mortal and divine realms. Whenever injustice arose in the world below, a familiar streak of golden light flashed across the distant clouds.
+
+#### How He Shaped Culture and Imagination
+- This ending fulfills a romantic longing shared by many readers of *Journey to the West*: perhaps Sun Wukong's truest home was never a gilded lotus throne, but the wild mountain where he first tasted freedom.
+- True to the heart of an ESFP, even after enduring endless trials, he never lost his curiosity, his love of liberty, or his fierce zest for the present moment.
+
+## ending_wanderer
+### Ending: The Wandering Great Sage Beyond the Three Realms (What-If)
+<!-- ending: true, badge: What-If Route, historical: false -->
+After leaving the Five Elements Mountain behind, you flew neither to the Western Heaven nor back to Mount Huaguo. Instead, you rode your Somersault Cloud toward uncharted horizons untouched by either the Jade Emperor or the Buddha.
+
+Along the way, you met singing whales in the Eastern Sea and ancient spirits playing chess atop snowy peaks. Occasionally, you disguised yourself as a playful young wanderer to guide lost mortals back onto safe paths. The Three Realms had one fewer Victorious Fighting Buddha—and one more legend with no ending in sight.
+
+#### How He Shaped Culture and Imagination
+- Many modern retellings portray Sun Wukong as a figure who breaks free from predetermined scripts and destinies. This ending expands on his core identity as a soul that refuses to be boxed in by any system.
