@@ -90,7 +90,7 @@ Theo brings surprising news: the Parisian critic Albert Aurier has just publishe
 
 You decide to spend time resting in Saint-Rémy anyway, stepping away from conflict to record the starry skies, olive groves, and wheatfields filling your mind. In the spring of 1890, the wheat in Auvers ripens to gold, stretching beneath a deep blue sky.
 
-- [Unable to shake the dread of poverty and the future, drift toward your historical end in solitude] -> ending_history
+- [Still unable to escape the fear of the future and poverty, you drift toward the brink of collapse in solitude] -> ending_history
 - [Accept the care of Theo and his wife, keeping your brushes ready for the day the world finally understands you] -> ending_if
 
 ## ending_history

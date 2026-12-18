@@ -88,7 +88,7 @@ You stand at the podium facing the officers' assembly, holding the speech meant 
 
 Silence sweeps the hall. Several hardened officers who were furious moments ago begin to weep. Now, the war is over, and absolute power sits in the palm of your hand. How will you decide your own fate—and that of this newborn nation?
 
-- [Resign your commission before Congress and return peacefully to your farm at Mount Vernon, Virginia (Historical Choice)] -> ending_cincinnatus
+- [Resign your commission before Congress and return peacefully to your farm at Mount Vernon, Virginia] -> ending_cincinnatus
 - [Remain in command and accept the role of Generalissimo for life, using a firm hand to impose order on the states' chaotic taxes and debts] -> ending_monarch
 - [Delay full retirement to actively help draft and champion a new federal constitution, ensuring the separation of powers takes root] -> ending_constitution
 

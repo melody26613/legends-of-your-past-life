@@ -101,7 +101,7 @@ In 1227, now advanced in age, you fall gravely ill in your military camp during 
 
 - ["Let my third son, Ögedei, succeed me, and ally with the Southern Song to destroy the Jin!" Establish a long-term strategy for expansion and governance] -> ending_history
 - ["End these endless campaigns. Protect the steppes and the Silk Road, and let merchants and scholars travel freely."] -> ending_peace
-- ["Divide the empire equally among my four sons, allowing each to develop independently and preventing future civil wars over the title of Great Khan."] -> ending_split
+- ["Divide the empire equally among my four sons, allowing each to develop independently"] -> ending_split
 
 ## jin_campaign
 ### Act V: The Choice Beyond the Great Wall

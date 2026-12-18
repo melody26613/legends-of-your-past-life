@@ -91,7 +91,7 @@ quote: 骰子已經擲下。（Alea iacta est.）
 
 > 既然死亡終究會降臨，與其整日提心吊膽地活著，不如坦然迎向它。
 
-- [揮開警告，一如既往地步入議事廳，直面屬於你的歷史命運] -> ending_martyr
+- [揮開警告，一如既往地步入議事廳] -> ending_martyr
 - [臨時取消會議，改以書信通知元老院，順勢徹查城內的密謀] -> ending_parthia
 
 ## tempered_crown

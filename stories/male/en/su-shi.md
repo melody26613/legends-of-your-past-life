@@ -101,7 +101,7 @@ In 1084, an imperial decree unexpectedly reaches Huangzhou. Power has shifted in
 
 Standing at the doorway of your Snow Hall, gazing at the fruit trees you planted and the familiar river below, you must decide your future:
 
-- [Accept the summons and return to Kaifeng—even knowing factional strife remains, you still hope to serve the people (Historical Path)] -> ending_history
+- [Accept the summons and return to Kaifeng—even knowing factional strife remains, you still hope to serve the people] -> ending_history
 - [Write a polite letter declining the post, remaining in Huangzhou forever as the free "Hermit of the Eastern Slope"] -> ending_hermit
 - [Pack your recipes and curiosity to wander the empire, becoming a travel writer documenting China's food and scenery] -> ending_traveler
 

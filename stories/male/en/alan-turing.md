@@ -105,8 +105,8 @@ In 1952, you are convicted of "gross indecency," stripped of your government sec
 
 On June 7, 1954, you are found dead at your home in Manchester, a half-eaten apple laced with cyanide resting on your bedside table. Officially ruled a suicide, you are only 41 years old. It will take half a century for your sealed wartime legacy to finally step into the light.
 
-- [Face the verdict of history and a long-overdue justice] -> ending_history
-- [What if, on that day, you had survived the prejudices of your era...] -> ending_if
+- [Endure it all in silence, until time itself finally delivers the justice you deserve] -> ending_history
+- [In your darkest final moments, try to find a glimmer of light that will keep you going] -> ending_if
 
 ## preserve_legacy
 ### Act 5: A Legacy Beyond Its Time
@@ -114,8 +114,8 @@ Sensing that postwar British society could not tolerate your differences, you ca
 
 When the judicial persecution strikes in 1952, your official research is abruptly halted, taking a heavy toll on your mind and body. Yet the papers and ideas you scattered across the world's universities have already taken root like seeds. Before you lie countless paths into the future—
 
-- [Return to the true historical timeline to witness how posterity remembers this wronged genius] -> ending_history
-- [Explore an alternate path: buoyed by academic and public solidarity, you weather the storm] -> ending_legacy
+- [Leave your hopes to time, trusting that readers of future generations will eventually understand your manuscript] -> ending_history
+- [Reach out to friends overseas and within the academic community for help, and keep the flame of your research alive] -> ending_legacy
 
 ## escape_abroad
 ### Act 5: A Choice Across Borders

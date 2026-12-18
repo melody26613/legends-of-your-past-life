@@ -98,7 +98,7 @@ With your forceful advocacy, Congress has also passed the Thirteenth Amendment, 
 On the evening of April 14, your wife suggests going to Ford's Theatre to watch a lighthearted comedy, Our American Cousin. You are feeling rather tired, but the war is finally over. Perhaps you deserve one relaxing evening—
 
 - [Go to Ford's Theatre as planned and enjoy a long-awaited evening of peace alongside the citizens] -> ending_history
-- [Heed the security warnings from your bodyguards and cabinet, stay at the White House, and strengthen security] -> ending_survived
+- [Heed the security warnings from your bodyguards and cabinet, stay at the White House] -> ending_survived
 
 ## reconstruction_plan
 ### Act V: With Malice Toward None

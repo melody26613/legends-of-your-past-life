@@ -91,7 +91,7 @@ Before you leave, your wife Calpurnia wakes from a nightmare, weeping and beggin
 
 > Since death must come eventually, better to face it calmly than live forever in fear of it.
 
-- [Brush aside the warnings and walk into the chamber as planned, facing your place in history] -> ending_martyr
+- [Brush aside the warnings and walk into the chamber as planned] -> ending_martyr
 - [Cancel the session at the last minute, notify the Senate by letter, and quietly investigate the conspiracy] -> ending_parthia
 
 ## tempered_crown
