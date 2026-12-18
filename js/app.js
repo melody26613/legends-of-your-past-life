@@ -115,8 +115,13 @@ async function copyTextToClipboard(text) {
   return ok;
 }
 
+function resolveSiteUrl(path) {
+  return new URL(path, document.baseURI).toString();
+}
+
 async function fetchJson(path) {
-  const res = await fetch(path);
+  const resolvedPath = resolveSiteUrl(path);
+  const res = await fetch(resolvedPath);
   if (!res.ok) throw new Error(`Failed to fetch ${path}: ${res.status}`);
   return res.json();
 }
@@ -125,7 +130,7 @@ async function loadStoryForLang(storyId, lang, category) {
   const tryOrder = lang === 'en' ? ['en', 'zh'] : ['zh'];
   for (const l of tryOrder) {
     try {
-      const res = await fetch(`stories/${category}/${l}/${storyId}.md`);
+      const res = await fetch(resolveSiteUrl(`stories/${category}/${l}/${storyId}.md`));
       if (res.ok) {
         const text = await res.text();
         const parsed = parseStoryMarkdown(text, storyId);
@@ -224,7 +229,7 @@ function renderPortraitHtml(story, sizeClass = 'portrait-md') {
   if (meta.avatar) {
     return `
       <div class="portrait-frame ${sizeClass}">
-        <img src="${escapeHtml(meta.avatar)}" alt="${escapeHtml(meta.name)}" loading="lazy"
+        <img src="${escapeHtml(resolveSiteUrl(meta.avatar))}" alt="${escapeHtml(meta.name)}" loading="lazy"
              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
         <div class="portrait-fallback" style="display:none;">${initial}</div>
       </div>

@@ -1,0 +1,8 @@
+pages:
+  stage: deploy
+  script:
+    - mkdir -p public
+    - cp -a index.html css js data assets stories docs public/
+  artifacts:
+    paths:
+      - public
