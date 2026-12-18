@@ -100,7 +100,7 @@ export class AmbientAudioController {
           this.customAudio = new Audio(this.customUrl);
           this.customAudio.dataset.src = this.customUrl;
           this.customAudio.loop = true;
-          this.customAudio.volume = 0.28;
+          this.customAudio.volume = 0.7;
           this.customAudio.addEventListener('error', () => {
             // Fallback cleanly to procedural Web Audio if custom file missing
             this.customAudio = null;
@@ -141,7 +141,7 @@ export class AmbientAudioController {
     const now = this.ctx.currentTime;
     this.masterGain.gain.cancelScheduledValues(now);
     this.masterGain.gain.setValueAtTime(0.0001, now);
-    this.masterGain.gain.exponentialRampToValueAtTime(0.18, now + 1.2);
+    this.masterGain.gain.exponentialRampToValueAtTime(0.7, now + 1.2);
 
     const scale = MOOD_SCALES[this.currentMood] || MOOD_SCALES.default;
 
@@ -156,7 +156,7 @@ export class AmbientAudioController {
       const gain = this.ctx.createGain();
       osc.type = 'sine';
       osc.frequency.value = freq;
-      gain.gain.value = idx === 0 ? 0.16 : 0.08;
+      gain.gain.value = idx === 0 ? 0.35 : 0.2;
       osc.connect(gain);
       gain.connect(filter);
       osc.start();
@@ -178,7 +178,7 @@ export class AmbientAudioController {
       osc.frequency.setValueAtTime(noteFreq, t);
 
       noteGain.gain.setValueAtTime(0.0001, t);
-      noteGain.gain.linearRampToValueAtTime(0.11, t + 0.06);
+      noteGain.gain.linearRampToValueAtTime(0.4, t + 0.06);
       noteGain.gain.exponentialRampToValueAtTime(0.0001, t + 2.1);
 
       osc.connect(noteGain);
