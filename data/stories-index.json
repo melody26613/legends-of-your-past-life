@@ -38,5 +38,25 @@
     "vincent-van-gogh",
     "wolfgang-amadeus-mozart",
     "xuanzang"
+  ],
+  "mythology": [
+    "amaterasu",
+    "anubis",
+    "apollo",
+    "artemis",
+    "athena",
+    "circe",
+    "gilgamesh",
+    "hera",
+    "hermes",
+    "isis",
+    "karna",
+    "loki",
+    "mazu",
+    "nuwa",
+    "odin",
+    "orpheus",
+    "prometheus",
+    "sun-wukong"
   ]
 }

@@ -29,10 +29,10 @@
       "zh": "神話人物",
       "en": "Mythological Figures"
     },
-    "comingSoonText": {
-      "zh": "敬請期待！「神話人物」篇章正在籌備中。",
-      "en": "Coming soon! The Mythological Figures collection is currently in preparation."
+    "description": {
+      "zh": "執掌天地法則、跨越凡人極限與編織宿命傳說的眾神與英雄。",
+      "en": "Gods and heroes who governed cosmic laws, transcended mortal limits, and wove timeless legends of fate."
     },
-    "enabled": false
+    "enabled": true
   }
 ]
