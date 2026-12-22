@@ -193,22 +193,35 @@ export async function renderMbtiShareCardPreview({
     ctx.textAlign = 'left';
     ctx.fillText(`${negPct}% ${neg}`, barLeft + barWidth + 18, y + 16);
 
+    const barHeight = 18;
+    const barRadius = 9;
+    const centerX = barLeft + barWidth / 2;
+    const leftW = (barWidth * posPct) / 200;
+    const rightW = (barWidth * negPct) / 200;
+    const posIsDom = posPct >= negPct;
+
     ctx.fillStyle = 'rgba(138, 115, 86, 0.22)';
     ctx.beginPath();
-    ctx.roundRect(barLeft, y, barWidth, 18, 9);
+    ctx.roundRect(barLeft, y, barWidth, barHeight, barRadius);
     ctx.fill();
 
-    ctx.fillStyle = '#6b2737';
-    if (posPct >= negPct) {
+    if (leftW > 0) {
+      ctx.fillStyle = posIsDom ? '#6b2737' : '#c29e68';
       ctx.beginPath();
-      ctx.roundRect(barLeft, y, (barWidth * posPct) / 100, 18, 9);
-      ctx.fill();
-    } else {
-      const fillW = (barWidth * negPct) / 100;
-      ctx.beginPath();
-      ctx.roundRect(barLeft + barWidth - fillW, y, fillW, 18, 9);
+      ctx.roundRect(centerX - leftW, y, leftW, barHeight, [barRadius, 0, 0, barRadius]);
       ctx.fill();
     }
+
+    if (rightW > 0) {
+      ctx.fillStyle = !posIsDom ? '#6b2737' : '#c29e68';
+      ctx.beginPath();
+      ctx.roundRect(centerX, y, rightW, barHeight, [0, barRadius, barRadius, 0]);
+      ctx.fill();
+    }
+
+    // Center divider line
+    ctx.fillStyle = '#f3ead8';
+    ctx.fillRect(centerX - 1.5, y, 3, barHeight);
   });
 
   ctx.textAlign = 'center';
