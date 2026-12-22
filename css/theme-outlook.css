@@ -403,10 +403,12 @@
   border-radius: 4px;
 }
 
-[data-skin="outlook"] .quiz-option:hover,
-[data-skin="outlook"] .choice-btn:hover {
-  background: #eff6fc;
-  border-color: #0f6cbd;
+@media (hover: hover) and (pointer: fine) {
+  [data-skin="outlook"] .quiz-option:hover,
+  [data-skin="outlook"] .choice-btn:hover {
+    background: #eff6fc;
+    border-color: #0f6cbd;
+  }
 }
 
 [data-skin="outlook"] .option-key {

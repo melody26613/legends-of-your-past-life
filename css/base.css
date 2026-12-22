@@ -522,7 +522,17 @@ a {
   text-align: left;
   padding: 1rem 1.1rem;
   border-radius: 12px;
+  -webkit-tap-highlight-color: transparent;
   transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
+}
+
+.quiz-option:focus {
+  outline: none;
+}
+
+.quiz-option:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
 }
 
 .option-key {

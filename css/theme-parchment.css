@@ -402,10 +402,12 @@
   color: #2c1e13;
 }
 
-[data-skin="parchment"] .quiz-option:hover,
-[data-skin="parchment"] .choice-btn:hover {
-  background: #f5e9cf;
-  border-color: #6b2737;
+@media (hover: hover) and (pointer: fine) {
+  [data-skin="parchment"] .quiz-option:hover,
+  [data-skin="parchment"] .choice-btn:hover {
+    background: #f5e9cf;
+    border-color: #6b2737;
+  }
 }
 
 [data-skin="parchment"] .quiz-option.is-selected {

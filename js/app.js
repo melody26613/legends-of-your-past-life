@@ -458,12 +458,12 @@ function renderQuizView() {
         <p class="quiz-context">${escapeHtml(localized.context)}</p>
         <h2 class="quiz-prompt">${escapeHtml(localized.prompt)}</h2>
 
-        <div class="quiz-options">
-          <button type="button" class="quiz-option ${selected === 'a' ? 'is-selected' : ''}" data-quiz-choice="a">
+        <div class="quiz-options" data-step="${step}">
+          <button type="button" id="quiz-q${step}-a" class="quiz-option ${selected === 'a' ? 'is-selected' : ''}" data-quiz-choice="a">
             <span class="option-key">A</span>
             <span class="option-text">${escapeHtml(localized.a)}</span>
           </button>
-          <button type="button" class="quiz-option ${selected === 'b' ? 'is-selected' : ''}" data-quiz-choice="b">
+          <button type="button" id="quiz-q${step}-b" class="quiz-option ${selected === 'b' ? 'is-selected' : ''}" data-quiz-choice="b">
             <span class="option-key">B</span>
             <span class="option-text">${escapeHtml(localized.b)}</span>
           </button>
@@ -1217,6 +1217,10 @@ function bindEvents() {
   // Quiz interactions
   root.querySelectorAll('[data-quiz-choice]').forEach((el) => {
     el.addEventListener('click', () => {
+      el.blur();
+      if (document.activeElement instanceof HTMLElement) {
+        document.activeElement.blur();
+      }
       const choice = el.getAttribute('data-quiz-choice');
       const questions = state.questionsData.questions;
       state.quiz.answers[state.quiz.step] = choice;
@@ -1241,6 +1245,9 @@ function bindEvents() {
         generateShareCardPreviewIfNeeded();
       }
       render();
+      if (document.activeElement instanceof HTMLElement && document.activeElement.closest('.quiz-options')) {
+        document.activeElement.blur();
+      }
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   });
@@ -1249,8 +1256,12 @@ function bindEvents() {
   if (prevBtn) {
     prevBtn.addEventListener('click', () => {
       if (state.quiz.step > 0) {
+        prevBtn.blur();
         state.quiz.step -= 1;
         render();
+        if (document.activeElement instanceof HTMLElement && document.activeElement.closest('.quiz-options')) {
+          document.activeElement.blur();
+        }
       }
     });
   }

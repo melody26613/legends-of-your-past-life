@@ -387,9 +387,11 @@
   border: 1px solid #dadce0;
 }
 
-[data-skin="gmail"] .quiz-option:hover {
-  background: #f6f8fc;
-  border-color: #0b57d0;
+@media (hover: hover) and (pointer: fine) {
+  [data-skin="gmail"] .quiz-option:hover {
+    background: #f6f8fc;
+    border-color: #0b57d0;
+  }
 }
 
 [data-skin="gmail"] .option-key {
