@@ -370,8 +370,16 @@
 }
 
 [data-skin="gmail"] .progress-fill,
-[data-skin="gmail"] .axis-fill {
+[data-skin="gmail"] .axis-fill.is-dom {
   background: #0b57d0;
+}
+
+[data-skin="gmail"] .axis-fill {
+  background: #a8c7fa;
+}
+
+[data-skin="gmail"] .axis-center-line {
+  background: #ffffff;
 }
 
 [data-skin="gmail"] .quiz-option {

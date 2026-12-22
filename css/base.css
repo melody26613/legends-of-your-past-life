@@ -611,7 +611,8 @@ a {
 }
 
 .axis-label {
-  opacity: 0.7;
+  opacity: 0.72;
+  font-variant-numeric: tabular-nums;
 }
 
 .axis-label.right {
@@ -624,8 +625,8 @@ a {
 }
 
 .axis-track {
-  height: 10px;
-  border-radius: 4px;
+  height: 12px;
+  border-radius: 6px;
   position: relative;
   overflow: hidden;
 }
@@ -634,11 +635,28 @@ a {
   position: absolute;
   top: 0;
   bottom: 0;
-  border-radius: 999px;
 }
 
-.axis-fill.from-left { left: 0; }
-.axis-fill.from-right { right: 0; }
+.axis-fill-left {
+  right: 50%;
+  border-radius: 999px 0 0 999px;
+}
+
+.axis-fill-right {
+  left: 50%;
+  border-radius: 0 999px 999px 0;
+}
+
+.axis-center-line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 2;
+}
 
 .share-actions {
   display: flex;

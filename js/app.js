@@ -558,7 +558,9 @@ function renderQuizResultView() {
                 <div class="axis-row">
                   <span class="axis-label ${dominant === pos ? 'is-dom' : ''}">${escapeHtml(dimLabels[pos])} ${posPct}%</span>
                   <div class="axis-track">
-                    <div class="axis-fill ${dominant === pos ? 'from-left' : 'from-right'}" style="width:${Math.max(posPct, negPct)}%"></div>
+                    <div class="axis-fill axis-fill-left ${dominant === pos ? 'is-dom' : ''}" style="width:${posPct / 2}%"></div>
+                    <div class="axis-fill axis-fill-right ${dominant === neg ? 'is-dom' : ''}" style="width:${negPct / 2}%"></div>
+                    <span class="axis-center-line" aria-hidden="true"></span>
                   </div>
                   <span class="axis-label right ${dominant === neg ? 'is-dom' : ''}">${negPct}% ${escapeHtml(dimLabels[neg])}</span>
                 </div>

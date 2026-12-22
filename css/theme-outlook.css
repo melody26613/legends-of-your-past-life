@@ -384,8 +384,16 @@
 }
 
 [data-skin="outlook"] .progress-fill,
-[data-skin="outlook"] .axis-fill {
+[data-skin="outlook"] .axis-fill.is-dom {
   background: #0f6cbd;
+}
+
+[data-skin="outlook"] .axis-fill {
+  background: #8cc2f1;
+}
+
+[data-skin="outlook"] .axis-center-line {
+  background: #ffffff;
 }
 
 [data-skin="outlook"] .quiz-option,

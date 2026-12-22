@@ -383,8 +383,16 @@
 }
 
 [data-skin="parchment"] .progress-fill,
-[data-skin="parchment"] .axis-fill {
+[data-skin="parchment"] .axis-fill.is-dom {
   background: #6b2737;
+}
+
+[data-skin="parchment"] .axis-fill {
+  background: #c29e68;
+}
+
+[data-skin="parchment"] .axis-center-line {
+  background: #fbf5e8;
 }
 
 [data-skin="parchment"] .quiz-option,
