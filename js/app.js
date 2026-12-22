@@ -586,7 +586,13 @@ function renderQuizResultView() {
       </div>
 
       <div class="matched-section">
-        <h2>${escapeHtml(t('quiz.resultMatchedTitle'))}</h2>
+        <div class="result-matched-head">
+          <h2>${escapeHtml(t('quiz.resultMatchedTitle'))}</h2>
+          <div class="result-theme-switcher">
+            <span class="result-theme-label">${escapeHtml(t('home.themePickerLabel'))}</span>
+            ${renderThemeTabsHtml()}
+          </div>
+        </div>
         <div class="matched-grid">
           ${matches
             .map(({ story, matchKind }) => {
@@ -1137,6 +1143,10 @@ function bindEvents() {
           state.stories,
           state.activeTheme
         );
+        state.quiz.sharePreviewUrl = '';
+        if (!isStealthSkin()) {
+          generateShareCardPreviewIfNeeded();
+        }
       }
       render();
     });

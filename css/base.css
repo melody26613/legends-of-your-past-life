@@ -712,9 +712,42 @@ a {
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
 }
 
-.matched-section h2 {
-  margin: 0 0 1rem;
+.result-matched-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 16px;
+  margin-bottom: 16px;
+}
+
+.result-matched-head h2 {
+  margin: 0;
   font-size: 1.3rem;
+}
+
+.result-theme-switcher {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.result-theme-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  opacity: 0.85;
+  white-space: nowrap;
+}
+
+.result-theme-switcher .theme-tabs {
+  margin-top: 0;
+  gap: 8px;
+}
+
+.result-theme-switcher .theme-tab {
+  padding: 6px 12px;
+  font-size: 0.84rem;
 }
 
 .matched-grid {
@@ -1090,6 +1123,11 @@ a {
   .quiz-card,
   .result-summary-card {
     padding: 1.15rem;
+  }
+
+  .result-matched-head {
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .axis-row {
