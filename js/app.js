@@ -334,6 +334,13 @@ function renderHomeView() {
         <p class="hero-eyebrow">${escapeHtml(t('home.eyebrow'))}</p>
         <h1 class="hero-title">${escapeHtml(t('home.heroTitle'))}</h1>
         <p class="hero-desc">${escapeHtml(t('home.heroDesc'))}</p>
+        <div class="hero-theme-picker">
+          <div class="hero-theme-row">
+            <span class="hero-theme-label">${escapeHtml(t('home.themePickerLabel'))}</span>
+            ${renderThemeTabsHtml()}
+          </div>
+          ${themeDesc ? `<p class="theme-active-desc">${escapeHtml(themeDesc)}</p>` : ''}
+        </div>
         <div class="hero-actions">
           <button type="button" class="btn btn-primary btn-lg" data-nav="#/quiz">
             <span class="btn-main-text">${escapeHtml(t('home.ctaQuiz'))}</span>
@@ -365,17 +372,6 @@ function renderHomeView() {
             </div>`
           : ''
       }
-    </section>
-
-    <section class="theme-section">
-      <div class="section-head">
-        <div>
-          <h2>${escapeHtml(t('home.themeSectionTitle'))}</h2>
-          <p class="section-sub">${escapeHtml(t('home.themeHint'))}</p>
-        </div>
-      </div>
-      ${renderThemeTabsHtml()}
-      ${themeDesc ? `<p class="theme-active-desc">${escapeHtml(themeDesc)}</p>` : ''}
     </section>
 
     <section class="featured-section">

@@ -265,9 +265,43 @@ a {
 }
 
 .hero-desc {
-  margin: 0 0 1.5rem;
+  margin: 0 0 1.25rem;
   max-width: 66ch;
   font-size: 1.02rem;
+}
+
+.hero-theme-picker {
+  margin: 0 0 24px;
+}
+
+.hero-theme-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.hero-theme-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.hero-theme-row .theme-tabs {
+  margin-top: 0;
+  gap: 8px;
+}
+
+.hero-theme-row .theme-tab {
+  padding: 8px 14px;
+  font-size: 0.875rem;
+}
+
+.hero-theme-picker .theme-active-desc {
+  margin: 8px 0 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  opacity: 0.85;
 }
 
 .hero-actions {
@@ -1030,6 +1064,22 @@ a {
   .hero-panel {
     grid-template-columns: 1fr;
     padding: 24px;
+  }
+
+  .hero-theme-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .hero-theme-row .theme-tabs {
+    width: 100%;
+    gap: 8px;
+  }
+
+  .hero-theme-row .theme-tab {
+    padding: 8px 12px;
+    font-size: 0.84rem;
   }
 
   .btn-lg {
