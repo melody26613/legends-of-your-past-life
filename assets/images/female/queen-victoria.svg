@@ -1,13 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-  <defs><radialGradient id="bgVic" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f2ead9"/><stop offset="100%" stop-color="#4d3d5c"/></radialGradient></defs>
-  <rect width="240" height="240" fill="url(#bgVic)"/>
-  <path d="M48 226 C56 176 84 160 120 160 C156 160 184 176 192 226 Z" fill="#231f28" stroke="#c8b798" stroke-width="2.5"/>
-  <path d="M94 164 L120 198 L146 164 Z" fill="#eae2d2"/>
-  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
-  <path d="M90 106 C90 78 103 65 120 65 C137 65 150 78 150 106 C150 131 137 146 120 146 C103 146 90 131 90 106 Z" fill="#f7dcc7"/>
-  <path d="M84 114 C82 76 98 58 120 58 C142 58 158 76 156 114 C148 92 136 82 120 82 C104 82 92 92 84 114 Z" fill="#5e493c"/>
-  <path d="M104 58 L108 42 L120 48 L132 42 L136 58 Z" fill="#e6e6eb" stroke="#858594" stroke-width="2"/>
-  <path d="M82 64 C70 98 68 140 76 172 M158 64 C170 98 172 140 164 172" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="5"/>
-  <path d="M103 105 Q108 103 114 105 M126 105 Q132 103 137 105" fill="none" stroke="#362a24" stroke-width="2.3" stroke-linecap="round"/>
-  <path d="M114 127 L126 127" fill="none" stroke="#8b554e" stroke-width="2.2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <g id="victoria-silhouette">
+      <rect x="114" y="24" width="28" height="22" rx="4" />
+      <circle cx="128" cy="22" r="4.5" />
+      <path d="M 60 118 C 56 64, 86 42, 128 42 C 170 42, 200 64, 196 118 C 202 142, 194 162, 178 166 L 78 166 C 62 162, 54 142, 60 118 Z" />
+      <path d="M 52 198 C 52 170, 72 154, 98 152 L 158 152 C 184 154, 204 170, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+  </defs>
+
+  <use href="#victoria-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- White trailing lace widow's cap veil back -->
+    <path d="M 58 122 C 54 66, 84 42, 128 42 C 172 42, 202 66, 198 122 L 194 162 L 62 162 Z" fill="#FAF6F0" />
+    <!-- Subtle veil pleat lines -->
+    <path d="M 68 122 L 66 156 M 188 122 L 190 156" fill="none" stroke="#DDD6CC" stroke-width="2.2" />
+
+    <!-- Soft muted deep plum-charcoal Victorian gown -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#544B56" />
+
+    <!-- Order of the Garter soft sky-blue diagonal sash -->
+    <path d="M 88 158 L 114 158 L 172 230 L 146 230 Z" fill="#6E94BD" />
+    <path d="M 94 158 L 152 230" fill="none" stroke="#96B6D8" stroke-width="2" />
+
+    <!-- Tiny star medal on chest -->
+    <g transform="translate(158 196)">
+      <path d="M 0 -9 L 2.8 -2.8 L 9 0 L 2.8 2.8 L 0 9 L -2.8 2.8 L -9 0 L -2.8 -2.8 Z" fill="#F0C65E" stroke-width="2" />
+      <circle cx="0" cy="0" r="2.6" fill="#FAF5EE" stroke-width="1.4" />
+    </g>
+
+    <!-- Delicate white Victorian lace collar & cameo brooch -->
+    <path d="M 88 158 C 94 176, 114 180, 128 172 C 142 180, 162 176, 168 158 L 154 152 L 102 152 Z" fill="#FAF6F0" />
+    <ellipse cx="128" cy="171" rx="7" ry="9" fill="#E3B4A4" stroke="#EFC862" stroke-width="2.4" />
+
+    <!-- Clean rounded torso outer border re-stroke -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" stroke="#4A2E1B" stroke-width="3.5" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FCD8BE" />
+
+    <!-- Silver-taupe smooth center-parted hair -->
+    <path d="M 74 108 C 70 68, 96 46, 128 46 C 160 46, 186 68, 182 108 C 170 86, 148 76, 128 68 C 108 76, 86 86, 74 108 Z" fill="#9E8B7A" />
+    <path d="M 98 62 Q 112 54 124 54" fill="none" stroke="#C2B2A2" stroke-width="3" stroke-linecap="round" />
+    <path d="M 158 62 Q 144 54 132 54" fill="none" stroke="#C2B2A2" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Dainty scalloped white lace widow's cap resting over her hair -->
+    <path d="M 70 88 C 72 60, 96 42, 128 42 C 160 42, 184 60, 186 88 C 176 74, 158 64, 128 54 C 98 64, 80 74, 70 88 Z" fill="#FAF6F0" />
+    <path d="M 88 64 Q 108 50 128 46 Q 148 50 168 64" fill="none" stroke="#E0DAD2" stroke-width="2" />
+
+    <!-- Iconic tiny miniature diamond-and-silver Imperial Crown! -->
+    <g transform="translate(128 42)">
+      <path d="M -14 4 L -15 -8 L -8 -5 L 0 -14 L 8 -5 L 15 -8 L 14 4 Z" fill="#DCE3EA" stroke-width="2.8" />
+      <path d="M -14 4 Q 0 8 14 4" fill="none" stroke="#4A2E1B" stroke-width="2.8" />
+      <circle cx="0" cy="-16" r="3.6" fill="#EFC862" stroke-width="2" />
+      <circle cx="0" cy="-3" r="2.2" fill="#D86F7A" stroke="none" />
+      <circle cx="-7" cy="-1" r="1.6" fill="#70A0C9" stroke="none" />
+      <circle cx="7" cy="-1" r="1.6" fill="#70A0C9" stroke="none" />
+    </g>
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F6A2A6" stroke="none" opacity="0.82" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F6A2A6" stroke="none" opacity="0.82" />
+
+    <!-- Warm composed eyes -->
+    <ellipse cx="107" cy="114" rx="5.2" ry="6.6" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.2" ry="6.6" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Regal soft eyebrows -->
+    <path d="M 98 100 Q 107 95 115 99" fill="none" stroke="#7A6A5B" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 141 99 Q 149 95 158 100" fill="none" stroke="#7A6A5B" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Poised soft smile -->
+    <path d="M 121 128 Q 128 134 135 128" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+  </g>
 </svg>

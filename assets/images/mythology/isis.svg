@@ -1,51 +1,97 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-isis-v2" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#E6C98C" />
-      <stop offset="55%" stop-color="#3F6E82" />
-      <stop offset="100%" stop-color="#1E3847" />
-    </radialGradient>
+    <g id="isis-silhouette">
+      <circle cx="128" cy="36" r="18" />
+      <path d="M 96 60 C 90 36, 98 20, 108 18 L 116 56 Z" />
+      <path d="M 160 60 C 166 36, 158 20, 148 18 L 140 56 Z" />
+      <path d="M 22 174 C 24 148, 48 144, 72 154 L 74 206 C 48 208, 28 194, 22 174 Z" />
+      <path d="M 234 174 C 232 148, 208 144, 184 154 L 182 206 C 208 208, 228 194, 234 174 Z" />
+      <path d="M 60 120 C 56 68, 86 44, 128 44 C 170 44, 200 68, 196 120 C 200 144, 192 162, 176 168 L 80 168 C 64 162, 56 144, 60 120 Z" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
   </defs>
-  
-  <rect width="256" height="256" fill="url(#bg-isis-v2)" />
 
-  
-  <circle cx="128" cy="112" r="72" fill="none" stroke="#E8C25D" stroke-width="3" stroke-dasharray="10 6" />
+  <use href="#isis-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
 
-  
-  <circle cx="128" cy="48" r="14" fill="#E84A3A" stroke="#E8C25D" stroke-width="2.5" />
-  <path d="M106 68 C98 44, 106 30, 114 35 C111 46, 114 58, 128 62 C142 58, 145 46, 142 35 C150 30, 158 44, 150 68 Z" fill="#E8C25D" />
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Protective Egyptian wing tips peeking behind both shoulders -->
+    <g>
+      <path d="M 74 158 C 52 146, 26 154, 24 172 C 30 186, 48 196, 72 198 Z" fill="#6BB0A8" />
+      <path d="M 32 170 C 44 166, 56 168, 68 172" fill="none" stroke="#F2C14E" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M 38 183 C 48 180, 58 182, 68 184" fill="none" stroke="#FAF0DC" stroke-width="3" stroke-linecap="round" />
 
-  
-  <path d="M78 116 C76 58, 180 58, 178 116 L184 188 L72 188 Z" fill="#1C1A1D" />
+      <path d="M 182 158 C 204 146, 230 154, 232 172 C 226 186, 208 196, 184 198 Z" fill="#6BB0A8" />
+      <path d="M 224 170 C 212 166, 200 168, 188 172" fill="none" stroke="#F2C14E" stroke-width="3.5" stroke-linecap="round" />
+      <path d="M 218 183 C 208 180, 198 182, 188 184" fill="none" stroke="#FAF0DC" stroke-width="3" stroke-linecap="round" />
+    </g>
 
-  
-  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#FAF6EE" stroke="#E8C25D" stroke-width="4" />
-  <path d="M78 184 Q128 228 178 184 L162 168 Q128 196 94 168 Z" fill="#E8C25D" />
-  <path d="M88 180 Q128 214 168 180" fill="none" stroke="#2D7A8A" stroke-width="5" />
+    <!-- Iconic Isis sun disc & cow horns crown -->
+    <g>
+      <path d="M 102 64 C 92 48, 94 26, 108 18 C 102 32, 108 48, 118 58 Z" fill="#C9A35F" />
+      <path d="M 154 64 C 164 48, 162 26, 148 18 C 154 32, 148 48, 138 58 Z" fill="#C9A35F" />
+      <circle cx="128" cy="37" r="16" fill="#F2C14E" />
+      <circle cx="128" cy="37" r="10.5" fill="#E8806E" stroke="none" opacity="0.85" />
+    </g>
 
-  
-  <rect x="115" y="148" width="26" height="26" rx="8" fill="#D9A882" />
+    <!-- Back braided espresso-black wig hair -->
+    <path d="M 60 118 C 56 68, 86 46, 128 46 C 170 46, 200 68, 196 118 C 200 144, 192 162, 178 168 L 78 168 C 64 162, 56 144, 60 118 Z" fill="#4A383A" />
+    <!-- Subtle braid lines & gold bead bands -->
+    <line x1="68" y1="138" x2="86" y2="138" stroke="#F2C14E" stroke-width="4" />
+    <line x1="170" y1="138" x2="188" y2="138" stroke="#F2C14E" stroke-width="4" />
+    <line x1="68" y1="152" x2="88" y2="152" stroke="#6BB0A8" stroke-width="3.5" />
+    <line x1="168" y1="152" x2="188" y2="152" stroke="#6BB0A8" stroke-width="3.5" />
 
-  
-  <ellipse cx="128" cy="118" rx="34" ry="38" fill="#E3B48D" />
+    <!-- Body: Soft ivory Egyptian linen gown -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#FAF0DC" />
+    <!-- Coral-terracotta side trim / shoulder straps -->
+    <path d="M 102 164 L 154 164 L 158 230 L 98 230 Z" fill="#E58976" />
+    <line x1="102" y1="164" x2="98" y2="230" stroke="#F2C14E" stroke-width="2.8" />
+    <line x1="154" y1="164" x2="158" y2="230" stroke="#F2C14E" stroke-width="2.8" />
+    <!-- Golden sash belt -->
+    <rect x="54" y="213" width="148" height="10" rx="3" fill="#F2C14E" />
+    <rect x="116" y="212" width="24" height="12" rx="4" fill="#6BB0A8" />
 
-  
-  <path d="M82 114 C80 62, 176 62, 174 114 L166 104 Q128 96 90 104 Z" fill="#1C1A1D" />
+    <!-- Ornate Usekh beaded collar -->
+    <path d="M 66 172 C 74 152, 182 152, 190 172 C 186 184, 158 190, 128 190 C 98 190, 70 184, 66 172 Z" fill="#F2C14E" />
+    <path d="M 76 169 C 90 182, 166 182, 180 169" fill="none" stroke="#6BB0A8" stroke-width="5" />
+    <path d="M 84 162 C 98 173, 158 173, 172 162" fill="none" stroke="#E58976" stroke-width="4" />
+    <path d="M 66 172 C 74 152, 182 152, 190 172 C 186 184, 158 190, 128 190 C 98 190, 70 184, 66 172 Z" fill="none" stroke="#4A2E1B" stroke-width="3.2" />
 
-  
-  <path d="M82 104 L98 104 L96 178 L78 178 Z" fill="#1C1A1D" />
-  <path d="M158 104 L174 104 L178 178 L160 178 Z" fill="#1C1A1D" />
-  
-  <path d="M80 140 L97 140 M80 156 L96 156" stroke="#E8C25D" stroke-width="2.5" />
-  <path d="M159 140 L176 140 M160 156 L176 156" stroke="#E8C25D" stroke-width="2.5" />
+    <!-- Golden Ankh / Tyet charm on chest -->
+    <g transform="translate(128,202) scale(0.92)">
+      <ellipse cx="0" cy="-6" rx="4" ry="5" fill="none" stroke="#F2C14E" stroke-width="3.2" />
+      <line x1="-6" y1="1" x2="6" y2="1" stroke="#F2C14E" stroke-width="3.2" stroke-linecap="round" />
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#F2C14E" stroke-width="3.2" stroke-linecap="round" />
+    </g>
 
-  
-  <path d="M84 94 Q128 84 172 94" fill="none" stroke="#E8C25D" stroke-width="5" stroke-linecap="round" />
-  <circle cx="128" cy="89" r="3.5" fill="#E84A3A" stroke="#E8C25D" stroke-width="1.5" />
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#F5C69D" />
 
-  
-  <path d="M106 116 Q114 111 122 116" fill="none" stroke="#1C1A1D" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M134 116 Q142 111 150 116" fill="none" stroke="#1C1A1D" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M120 136 Q128 142 136 136" fill="none" stroke="#9E4A3E" stroke-width="3.2" stroke-linecap="round" />
+    <!-- Hair bangs with flat Egyptian crown band -->
+    <path d="M 74 108 C 72 70, 96 48, 128 48 C 160 48, 184 70, 182 108 C 174 92, 162 82, 146 80 L 128 80 L 110 80 C 94 82, 82 92, 74 108 Z" fill="#4A383A" />
+    <!-- Golden crown headband (cobra/diadem band) -->
+    <path d="M 80 72 Q 128 60 176 72" fill="none" stroke="#F2C14E" stroke-width="7.5" stroke-linecap="round" />
+    <path d="M 80 72 Q 128 60 176 72" fill="none" stroke="#4A2E1B" stroke-width="2" />
+    <circle cx="128" cy="66" r="5" fill="#6BB0A8" stroke="#4A2E1B" stroke-width="2" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F09892" stroke="none" opacity="0.8" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F09892" stroke="none" opacity="0.8" />
+
+    <!-- Eyes with subtle cute kohl wing flick -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <path d="M 101 110 L 94 108" fill="none" stroke="#4A2E1B" stroke-width="2.5" stroke-linecap="round" />
+
+    <ellipse cx="149" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <path d="M 155 110 L 162 108" fill="none" stroke="#4A2E1B" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Serene gentle eyebrows -->
+    <path d="M 98 100 Q 106 96 114 100" fill="none" stroke="#4A383A" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 158 100 Q 150 96 142 100" fill="none" stroke="#4A383A" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Compassionate serene smile -->
+    <path d="M 121 128 Q 128 134 135 128" fill="none" stroke="#4A2E1B" stroke-width="2.6" stroke-linecap="round" />
+  </g>
 </svg>

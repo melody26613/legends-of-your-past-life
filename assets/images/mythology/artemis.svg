@@ -1,28 +1,74 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-artemis" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#8FAAB8" />
-      <stop offset="55%" stop-color="#4B6978" />
-      <stop offset="100%" stop-color="#223540" />
-    </radialGradient>
+    <g id="artemis-silhouette">
+      <path d="M 178 34 L 212 52 L 200 108 L 166 94 Z" />
+      <circle cx="96" cy="40" r="18" />
+      <path d="M 64 116 C 56 66, 86 40, 128 40 C 170 40, 200 66, 192 116 C 196 140, 190 158, 174 164 L 82 164 C 66 158, 60 140, 64 116 Z" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
   </defs>
-  <rect width="256" height="256" fill="url(#bg-artemis)" />
-  
-  <circle cx="128" cy="112" r="72" fill="none" stroke="#DCE8F0" stroke-width="3" stroke-dasharray="6 6" />
-  
-  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#2F5447" stroke="#DCE8F0" stroke-width="3" />
-  <path d="M88 176 L168 242" stroke="#C49A6C" stroke-width="10" />
-  
-  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F5D2B5" />
-  
-  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F9DCC4" />
-  
-  <path d="M89 120 C85 68, 171 68, 167 120 C160 92, 96 92, 89 120 Z" fill="#3B2B23" />
-  <circle cx="128" cy="60" r="13" fill="#3B2B23" />
-  
-  <path d="M128 70 A10 10 0 1 0 138 80 A8 8 0 1 1 128 70 Z" fill="#E6F2FA" />
-  
-  <path d="M108 112 Q115 108 122 112" fill="none" stroke="#2F231E" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M134 112 Q141 108 148 112" fill="none" stroke="#2F231E" stroke-width="3.2" stroke-linecap="round" />
-  <line x1="121" y1="135" x2="135" y2="135" stroke="#8C4F47" stroke-width="3" stroke-linecap="round" />
+
+  <use href="#artemis-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back prop: Curved hunter's bow & silver arrow -->
+    <g transform="rotate(26 178 88)">
+      <path d="M 164 40 C 196 58, 198 106, 168 136" fill="none" stroke="#4A2E1B" stroke-width="9" stroke-linecap="round" />
+      <path d="M 164 40 C 196 58, 198 106, 168 136" fill="none" stroke="#A67A56" stroke-width="4.5" stroke-linecap="round" />
+      <line x1="164" y1="42" x2="168" y2="134" stroke="#EAE2D5" stroke-width="2" />
+      <!-- Silver arrow tip -->
+      <line x1="166" y1="26" x2="176" y2="86" stroke="#4A2E1B" stroke-width="5.5" stroke-linecap="round" />
+      <line x1="166" y1="26" x2="176" y2="86" stroke="#E1E8EE" stroke-width="2.5" stroke-linecap="round" />
+      <polygon points="165,22 159,36 173,34" fill="#DCE5EC" stroke="#4A2E1B" stroke-width="2.8" />
+    </g>
+
+    <!-- Cute high ponytail peeking behind top-left -->
+    <path d="M 88 48 C 72 30, 74 52, 84 62 C 92 66, 98 54, 88 48 Z" fill="#68473B" />
+    <ellipse cx="86" cy="48" rx="14" ry="11" transform="rotate(-35 86 48)" fill="#68473B" />
+    <circle cx="94" cy="52" r="5" fill="#DCE5EC" stroke="#4A2E1B" stroke-width="2.5" />
+
+    <!-- Back hair -->
+    <path d="M 64 116 C 58 68, 86 42, 128 42 C 170 42, 198 68, 192 116 C 196 140, 188 156, 172 162 L 84 162 C 68 156, 60 140, 64 116 Z" fill="#68473B" />
+
+    <!-- Body: Soft forest-sage hunter tunic -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#6FA082" />
+    <!-- Cream inner collar trim -->
+    <path d="M 96 154 C 108 176, 148 176, 160 154 L 154 152 L 102 152 Z" fill="#F5EEE2" />
+    <!-- Warm brown leather quiver strap diagonally across chest -->
+    <path d="M 84 158 L 166 230 L 146 230 L 70 166 Z" fill="#B68058" />
+    <!-- Silver clasp buckle on strap -->
+    <circle cx="116" cy="194" r="9" fill="#E3EAF0" />
+    <path d="M 118 189 A 5 5 0 1 0 118 199 A 3.8 3.8 0 1 1 118 189 Z" fill="#6FA082" stroke="none" />
+    <!-- Soft shoulder wraps -->
+    <path d="M 54 198 C 52 170, 74 154, 98 158 C 94 176, 82 194, 54 198 Z" fill="#5D8C6F" />
+    <path d="M 202 198 C 204 170, 182 154, 158 158 C 162 176, 174 194, 202 198 Z" fill="#5D8C6F" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FCD5B5" />
+
+    <!-- Hair bangs -->
+    <path d="M 74 108 C 72 68, 96 44, 128 44 C 160 44, 184 68, 182 108 C 174 96, 160 80, 144 82 C 134 92, 118 90, 108 78 C 96 90, 84 98, 74 108 Z" fill="#68473B" />
+    <path d="M 98 62 C 110 53, 128 51, 144 55" fill="none" stroke="#9B6E5C" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Silver crescent moon tiara on forehead -->
+    <path d="M 92 78 Q 128 66 164 78" fill="none" stroke="#DCE5EC" stroke-width="3.5" />
+    <path d="M 122 50 C 116 58, 118 70, 128 73 C 138 70, 140 58, 134 50 C 135 58, 132 64, 128 65 C 124 64, 121 58, 122 50 Z" fill="#EEF3F7" stroke="#4A2E1B" stroke-width="2.6" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Focused cute hunter brows -->
+    <path d="M 99 101 L 113 103" fill="none" stroke="#53372D" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 157 101 L 143 103" fill="none" stroke="#53372D" stroke-width="2.6" stroke-linecap="round" />
+
+    <!-- Confident soft smile -->
+    <path d="M 120 128 Q 128 134 136 128" fill="none" stroke="#4A2E1B" stroke-width="2.6" stroke-linecap="round" />
+  </g>
 </svg>

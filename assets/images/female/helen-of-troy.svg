@@ -1,14 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-  <defs><radialGradient id="bgHelen" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#fff5df"/><stop offset="100%" stop-color="#3c6e8c"/></radialGradient></defs>
-  <rect width="240" height="240" fill="url(#bgHelen)"/>
-  <circle cx="120" cy="108" r="76" fill="none" stroke="#f0cd7a" stroke-width="2.5" opacity="0.8"/>
-  <path d="M52 226 C60 176 86 158 120 158 C154 158 180 176 188 226 Z" fill="#f7f1e3" stroke="#d4aa54" stroke-width="3"/>
-  <path d="M84 162 L120 206 L156 162" fill="none" stroke="#d4aa54" stroke-width="4"/>
-  <rect x="109" y="136" width="22" height="28" rx="6" fill="#f2d2b6"/>
-  <path d="M88 106 C88 76 102 64 120 64 C138 64 152 76 152 106 C152 132 138 148 120 148 C102 148 88 132 88 106 Z" fill="#f7dac0"/>
-  <path d="M82 114 C78 72 96 52 120 52 C144 52 162 72 158 114 C154 92 140 80 120 80 C100 80 86 92 82 114 Z" fill="#c98c44"/>
-  <path d="M88 74 Q120 58 152 74" fill="none" stroke="#f2cf66" stroke-width="6"/>
-  <circle cx="120" cy="64" r="5" fill="#f2cf66"/>
-  <path d="M103 105 Q108 102 114 105 M126 105 Q132 102 137 105" fill="none" stroke="#5a3c22" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M113 128 Q120 132 127 128" fill="none" stroke="#b55d52" stroke-width="2.4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <g id="helen-troy-silhouette">
+      <path d="M 56 120 C 48 64, 82 38, 128 38 C 174 38, 208 64, 200 120 C 208 148, 202 168, 186 176 L 70 176 C 54 168, 48 148, 56 120 Z" />
+      <path d="M 52 198 C 52 170, 72 154, 98 152 L 158 152 C 184 154, 204 170, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+  </defs>
+
+  <use href="#helen-troy-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Long flowing wavy honey-blonde hair -->
+    <path d="M 56 122 C 48 66, 82 40, 128 40 C 174 40, 208 66, 200 122 C 206 146, 202 168, 186 178 L 70 178 C 54 168, 50 146, 56 122 Z" fill="#E7BE6A" />
+
+    <!-- Soft cream ancient Greek chiton -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#FCF8F0" />
+
+    <!-- Soft Aegean sky-blue draped diagonal sash/mantle -->
+    <path d="M 88 158 C 96 178, 134 202, 200 198 L 200 218 C 198 225, 192 230, 186 230 L 138 230 C 98 214, 72 192, 66 164 Z" fill="#89AECB" />
+    <!-- Delicate Greek robe pleats -->
+    <path d="M 82 200 L 78 228 M 102 206 L 98 228 M 120 214 L 118 228" fill="none" stroke="#DFD7C8" stroke-width="2.2" />
+    <path d="M 106 184 Q 142 208 192 208" fill="none" stroke="#A8C5DC" stroke-width="2.5" />
+
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" stroke="#4A2E1B" stroke-width="3.5" />
+    <!-- Golden empire cord band -->
+    <path d="M 60 184 Q 128 202 196 184" fill="none" stroke="#F0C65E" stroke-width="5" />
+    <path d="M 60 184 Q 128 202 196 184" fill="none" stroke="#4A2E1B" stroke-width="1.2" />
+
+    <!-- Golden round fibula brooches on shoulders -->
+    <circle cx="88" cy="164" r="7" fill="#F0C65E" stroke-width="2.5" />
+    <circle cx="168" cy="164" r="7" fill="#F0C65E" stroke-width="2.5" />
+    <circle cx="88" cy="164" r="2.5" fill="#FAF5EE" stroke="none" />
+    <circle cx="168" cy="164" r="2.5" fill="#FAF5EE" stroke="none" />
+
+    <!-- Wavy side blonde hair tresses flowing seamlessly over front shoulders -->
+    <path d="M 61 124 C 54 144, 57 166, 68 178 C 76 168, 82 152, 79 132 Z" fill="#E7BE6A" stroke="none" />
+    <path d="M 61 124 C 54 144, 57 166, 68 178 C 76 168, 82 152, 79 132" fill="none" stroke="#4A2E1B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 195 124 C 202 144, 199 166, 188 178 C 180 168, 174 152, 177 132 Z" fill="#E7BE6A" stroke="none" />
+    <path d="M 195 124 C 202 144, 199 166, 188 178 C 180 168, 174 152, 177 132" fill="none" stroke="#4A2E1B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="47" ry="44" fill="#FCE0C8" />
+
+    <!-- Parted flowing golden curls -->
+    <path d="M 73 108 C 68 62, 94 42, 128 42 C 162 42, 188 62, 183 108 C 174 88, 158 76, 128 68 C 98 76, 82 88, 73 108 Z" fill="#E7BE6A" />
+    <path d="M 94 58 Q 112 48 128 50" fill="none" stroke="#F6DC97" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M 162 58 Q 144 48 128 50" fill="none" stroke="#F6DC97" stroke-width="3.2" stroke-linecap="round" />
+
+    <!-- Golden olive-leaf laurel crown / Greek diadem -->
+    <path d="M 76 72 Q 128 48 180 72" fill="none" stroke="#F0C65E" stroke-width="4" />
+    <g fill="#F0C65E" stroke="#4A2E1B" stroke-width="2">
+      <ellipse cx="94" cy="60" rx="7" ry="3.5" transform="rotate(-32 94 60)" />
+      <ellipse cx="110" cy="54" rx="7" ry="3.5" transform="rotate(-18 110 54)" />
+      <ellipse cx="128" cy="51" rx="7" ry="3.5" />
+      <ellipse cx="146" cy="54" rx="7" ry="3.5" transform="rotate(18 146 54)" />
+      <ellipse cx="162" cy="60" rx="7" ry="3.5" transform="rotate(32 162 60)" />
+    </g>
+
+    <!-- Sweet pastel blush-pink rose tucked beside right temple -->
+    <g transform="translate(174 84)">
+      <ellipse cx="-6" cy="5" rx="6" ry="3" fill="#7AB092" stroke-width="2" transform="rotate(-30 -6 5)" />
+      <ellipse cx="7" cy="4" rx="6" ry="3" fill="#7AB092" stroke-width="2" transform="rotate(25 7 4)" />
+      <circle cx="0" cy="0" r="8" fill="#F0A5B1" stroke-width="2.4" />
+      <path d="M -3 -1 Q 0 -4 3 -1 Q 2 3 -2 2" fill="none" stroke="#C96B7D" stroke-width="1.8" />
+    </g>
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F6A2AA" stroke="none" opacity="0.85" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F6A2AA" stroke="none" opacity="0.85" />
+
+    <!-- Eyes with sweet soft lashes -->
+    <path d="M 103 111 L 97 107" fill="none" stroke="#4A2E1B" stroke-width="2" stroke-linecap="round" />
+    <path d="M 153 111 L 159 107" fill="none" stroke="#4A2E1B" stroke-width="2" stroke-linecap="round" />
+    <ellipse cx="107" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Graceful brows -->
+    <path d="M 98 100 Q 106 95 115 99" fill="none" stroke="#B08448" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 141 99 Q 150 95 158 100" fill="none" stroke="#B08448" stroke-width="2.4" stroke-linecap="round" />
+
+    <!-- Sweet serene smile -->
+    <path d="M 121 128 Q 128 134 135 128" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+  </g>
 </svg>

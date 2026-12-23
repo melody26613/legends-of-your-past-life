@@ -1,37 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-caesar" cx="50%" cy="45%" r="65%">
-      <stop offset="0%" stop-color="#c47c6e" />
-      <stop offset="100%" stop-color="#5c1d1d" />
-    </radialGradient>
+    <g id="caesar-silhouette">
+      <path d="M 70 114 C 66 64, 92 40, 128 40 C 164 40, 190 64, 186 114 C 184 138, 176 154, 162 158 L 94 158 C 80 154, 72 138, 70 114 Z" />
+      <ellipse cx="78" cy="116" rx="8" ry="10" />
+      <ellipse cx="178" cy="116" rx="8" ry="10" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+    <clipPath id="caesar-body-clip">
+      <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" />
+    </clipPath>
   </defs>
-  
-  <rect width="256" height="256" fill="url(#bg-caesar)" />
-  
-  
-  <circle cx="128" cy="116" r="78" fill="none" stroke="#e8c264" stroke-width="2.5" stroke-dasharray="10 6" opacity="0.8" />
 
-  
-  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#f2ece1" />
-  
-  <path d="M78,180 L176,240 L198,240 L100,174 Z" fill="#8c2323" />
-  <path d="M78,180 L176,240" fill="none" stroke="#e8c264" stroke-width="3.5" />
-  
-  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
-  
-  <ellipse cx="128" cy="116" rx="32" ry="40" fill="#f4dfcc" />
-  
-  <path d="M96,112 C94,80 110,68 128,68 C146,68 162,80 160,112 C154,94 142,86 128,86 C114,86 102,94 96,112 Z" fill="#594a42" />
-  
-  <path d="M92,98 Q128,68 164,98" fill="none" stroke="#e8c264" stroke-width="5" stroke-linecap="round" />
-  <circle cx="102" cy="88" r="3.5" fill="#f2d679" />
-  <circle cx="114" cy="80" r="3.5" fill="#f2d679" />
-  <circle cx="128" cy="77" r="4" fill="#f2d679" />
-  <circle cx="142" cy="80" r="3.5" fill="#f2d679" />
-  <circle cx="154" cy="88" r="3.5" fill="#f2d679" />
-  
-  <line x1="108" y1="111" x2="120" y2="114" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
-  <line x1="148" y1="111" x2="136" y2="114" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
-  
-  <line x1="120" y1="136" x2="136" y2="136" stroke="#7d4a44" stroke-width="2.8" stroke-linecap="round" />
+  <!-- Soft white sticker border matching joan-of-arc.svg -->
+  <use href="#caesar-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Main illustration group -->
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <g clip-path="url(#caesar-body-clip)">
+      <rect x="48" y="154" width="160" height="82" fill="#F7F1E6" stroke="none" />
+      <path d="M 120 164 C 138 182, 160 194, 196 202" fill="none" stroke="#DCD0BC" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 102 182 C 122 200, 146 214, 174 226" fill="none" stroke="#DCD0BC" stroke-width="2.6" stroke-linecap="round" />
+      <path d="M 48 168 C 64 156, 86 154, 108 158 C 132 172, 168 186, 206 194 L 206 234 L 128 234 C 98 214, 72 204, 48 202 Z" fill="#A84452" />
+      <path d="M 74 166 C 98 180, 134 196, 176 208" fill="none" stroke="#85323E" stroke-width="2.5" stroke-linecap="round" />
+      <path d="M 50 202 C 72 204, 98 214, 130 232" fill="none" stroke="#E5BC54" stroke-width="3.2" />
+    </g>
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" />
+    <circle cx="94" cy="168" r="9.5" fill="#E5BC54" />
+    <circle cx="94" cy="168" r="4.5" fill="#F9E3A2" stroke="none" />
+
+    <!-- Ears -->
+    <ellipse cx="80" cy="116" rx="7.5" ry="9.5" fill="#FCD5B5" />
+    <ellipse cx="176" cy="116" rx="7.5" ry="9.5" fill="#FCD5B5" />
+    <ellipse cx="128" cy="114" rx="47" ry="43" fill="#FCD5B5" />
+    <path d="M 79 108 C 75 66, 98 44, 128 44 C 158 44, 181 66, 177 108 C 172 96, 164 84, 154 84 C 146 78, 136 86, 128 78 C 120 86, 110 78, 102 84 C 92 84, 84 96, 79 108 Z" fill="#7D563B" />
+    <path d="M 98 58 C 110 50, 128 48, 146 52" fill="none" stroke="#A67C5B" stroke-width="3.2" stroke-linecap="round" />
+
+    <g fill="#7FA66D" stroke="#4A2E1B" stroke-width="2.6">
+      <ellipse cx="86" cy="88" rx="9" ry="5" transform="rotate(-58 86 88)" />
+      <ellipse cx="94" cy="76" rx="9" ry="5" transform="rotate(-42 94 76)" />
+      <ellipse cx="105" cy="66" rx="9" ry="5" transform="rotate(-24 105 66)" />
+      <ellipse cx="118" cy="60" rx="8.5" ry="4.8" transform="rotate(-8 118 60)" />
+      <ellipse cx="170" cy="88" rx="9" ry="5" transform="rotate(58 170 88)" />
+      <ellipse cx="162" cy="76" rx="9" ry="5" transform="rotate(42 162 76)" />
+      <ellipse cx="151" cy="66" rx="9" ry="5" transform="rotate(24 151 66)" />
+      <ellipse cx="138" cy="60" rx="8.5" ry="4.8" transform="rotate(8 138 60)" />
+    </g>
+    <circle cx="128" cy="60" r="3.5" fill="#E5BC54" stroke="#4A2E1B" stroke-width="1.8" />
+    <circle cx="109" cy="69" r="2.2" fill="#E5BC54" stroke="none" />
+    <circle cx="147" cy="69" r="2.2" fill="#E5BC54" stroke="none" />
+
+    <!-- Blush -->
+    <ellipse cx="97" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <ellipse cx="159" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <path d="M 98 101 L 114 104" fill="none" stroke="#5A3A24" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 158 101 L 142 104" fill="none" stroke="#5A3A24" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 120 128 Q 128 134 136 128" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+  </g>
 </svg>

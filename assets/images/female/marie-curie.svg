@@ -1,14 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-  <defs><radialGradient id="bgCurie" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f2f6ef"/><stop offset="100%" stop-color="#2c5957"/></radialGradient></defs>
-  <rect width="240" height="240" fill="url(#bgCurie)"/>
-  <circle cx="176" cy="154" r="24" fill="#63e6be" opacity="0.28"/>
-  <path d="M50 226 C58 176 84 160 120 160 C156 160 182 176 190 226 Z" fill="#232931"/>
-  <path d="M100 162 L120 192 L140 162 Z" fill="#eceff4"/>
-  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
-  <path d="M90 105 C90 77 103 65 120 65 C137 65 150 77 150 105 C150 130 137 146 120 146 C103 146 90 130 90 105 Z" fill="#f7dcc7"/>
-  <path d="M84 112 C82 72 98 54 120 54 C142 54 158 72 156 112 C148 90 136 82 120 82 C104 82 92 90 84 112 Z" fill="#61493a"/>
-  <!-- Glowing radium flask -->
-  <path d="M172 138 L180 138 L186 162 C188 168 184 172 176 172 C168 172 164 168 166 162 Z" fill="#63e6be" stroke="#e2f8f0" stroke-width="2"/>
-  <path d="M103 105 Q108 102 114 105 M126 105 Q132 102 137 105" fill="none" stroke="#362820" stroke-width="2.3" stroke-linecap="round"/>
-  <path d="M114 127 L126 127" fill="none" stroke="#8c544b" stroke-width="2.2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <g id="curie-silhouette">
+      <circle cx="196" cy="134" r="17" />
+      <rect x="190" y="102" width="12" height="22" rx="4" />
+      <ellipse cx="128" cy="39" rx="24" ry="15" />
+      <path d="M 64 112 C 58 64, 86 42, 128 42 C 170 42, 198 64, 192 112 C 194 138, 184 156, 170 162 L 86 162 C 72 156, 62 138, 64 112 Z" />
+      <path d="M 52 198 C 52 170, 72 154, 98 152 L 158 152 C 184 154, 204 170, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+  </defs>
+
+  <use href="#curie-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Classic rounded Victorian top bun -->
+    <ellipse cx="128" cy="41" rx="24" ry="15" fill="#8D7059" />
+    <path d="M 112 34 Q 128 28 144 34" fill="none" stroke="#B4967D" stroke-width="2.8" stroke-linecap="round" />
+
+    <!-- Back hair -->
+    <path d="M 64 112 C 58 64, 86 44, 128 44 C 170 44, 198 64, 192 112 C 194 138, 184 156, 170 162 L 86 162 C 72 156, 62 138, 64 112 Z" fill="#8D7059" />
+
+    <!-- Modest dark muted charcoal-slate Victorian dress -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#5C6372" />
+
+    <!-- Crisp cream laboratory coat / collar lapels -->
+    <path d="M 98 158 L 158 158 L 128 210 Z" fill="#5C6372" />
+    <path d="M 90 156 L 106 156 L 128 206 L 104 229 L 82 229 L 76 176 Z" fill="#F6F3EC" />
+    <path d="M 166 156 L 150 156 L 128 206 L 152 229 L 174 229 L 180 176 Z" fill="#F6F3EC" />
+    <!-- Lab shirt front placket -->
+    <path d="M 104 158 L 152 158 L 128 206 Z" fill="#FAF8F4" stroke-width="2.5" />
+
+    <!-- Sweet tiny dark ribbon tie at throat -->
+    <g transform="translate(128 166)">
+      <path d="M 0 0 L -11 -5 C -13 0, -11 6, 0 2 Z" fill="#4E5666" stroke-width="2.2" />
+      <path d="M 0 0 L 11 -5 C 13 0, 11 6, 0 2 Z" fill="#4E5666" stroke-width="2.2" />
+      <circle cx="0" cy="1" r="3.4" fill="#687285" stroke-width="2" />
+    </g>
+
+    <!-- Re-stroke clean rounded torso outer border -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" stroke="#4A2E1B" stroke-width="3.5" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FCE0C8" />
+
+    <!-- Gentle parted wispy ash-brown bangs -->
+    <path d="M 74 108 C 70 64, 96 44, 128 45 C 160 44, 186 64, 182 108 C 174 88, 160 76, 134 72 C 118 76, 94 84, 74 108 Z" fill="#8D7059" />
+    <path d="M 94 64 Q 112 54 126 56" fill="none" stroke="#B4967D" stroke-width="3" stroke-linecap="round" />
+    <path d="M 162 64 Q 144 54 132 56" fill="none" stroke="#B4967D" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F6A2A6" stroke="none" opacity="0.8" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F6A2A6" stroke="none" opacity="0.8" />
+
+    <!-- Thoughtful warm eyes -->
+    <ellipse cx="107" cy="114" rx="5.2" ry="6.8" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.2" ry="6.8" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Gentle focused eyebrows -->
+    <path d="M 98 100 Q 106 96 115 99" fill="none" stroke="#6E5542" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 141 99 Q 150 96 158 100" fill="none" stroke="#6E5542" stroke-width="2.4" stroke-linecap="round" />
+
+    <!-- Kind soft smile -->
+    <path d="M 120 128 Q 128 134 136 128" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+
+    <!-- Cute glowing round-bottom radium flask (foreground right!) -->
+    <g transform="translate(196 132)">
+      <!-- Soft pastel aqua glow aura -->
+      <circle cx="0" cy="2" r="20" fill="#B8F7E3" stroke="none" opacity="0.65" />
+      <!-- Glass neck & lip -->
+      <rect x="-5" y="-26" width="10" height="16" fill="#E6F5F3" stroke-width="2.8" />
+      <rect x="-8" y="-29" width="16" height="5" rx="2.5" fill="#DCEEEC" stroke-width="2.4" />
+      <!-- Round glass bulb -->
+      <circle cx="0" cy="2" r="15" fill="#E6F5F3" stroke-width="3" />
+      <!-- Glowing pastel mint radium liquid -->
+      <path d="M -13 4 Q -6 0 0 4 Q 6 8 13 4 A 13.2 13.2 0 0 1 -13 4 Z" fill="#82E3C4" stroke="none" />
+      <!-- Tiny bubbles / highlight -->
+      <circle cx="-4" cy="9" r="2" fill="#D5FFF0" stroke="none" />
+      <circle cx="4" cy="11" r="1.4" fill="#D5FFF0" stroke="none" />
+      <path d="M -9 -2 A 10 10 0 0 1 -3 -8" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" />
+      <!-- Floating gentle radium sparkles -->
+      <circle cx="14" cy="-16" r="2.2" fill="#7CE0C0" stroke="none" />
+      <circle cx="-13" cy="-18" r="1.8" fill="#7CE0C0" stroke="none" />
+    </g>
+  </g>
 </svg>

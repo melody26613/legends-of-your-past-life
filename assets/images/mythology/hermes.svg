@@ -1,30 +1,87 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-hermes" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#A8C9B8" />
-      <stop offset="55%" stop-color="#588A7A" />
-      <stop offset="100%" stop-color="#284A40" />
-    </radialGradient>
+    <clipPath id="hermes-torso-clip">
+      <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" />
+    </clipPath>
+    <g id="hermes-silhouette">
+      <path d="M 188 106 L 236 106 L 228 164 L 182 146 Z" />
+      <path d="M 32 48 C 48 30, 74 40, 86 58 L 72 78 C 52 76, 38 64, 32 48 Z" />
+      <path d="M 224 48 C 208 30, 182 40, 170 58 L 184 78 C 204 76, 218 64, 224 48 Z" />
+      <ellipse cx="128" cy="66" rx="62" ry="20" />
+      <path d="M 74 118 C 68 68, 92 42, 128 42 C 164 42, 188 68, 182 118 C 186 142, 180 158, 168 164 L 88 164 C 76 158, 70 142, 74 118 Z" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
   </defs>
-  <rect width="256" height="256" fill="url(#bg-hermes)" />
-  
-  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#3B6E5C" stroke="#E8C56B" stroke-width="3" />
-  <path d="M98 168 L128 214 L158 168" fill="none" stroke="#FAF6EE" stroke-width="6" />
-  <circle cx="128" cy="182" r="7" fill="#E8C56B" />
-  
-  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F5D2B5" />
-  
-  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F9DCC4" />
-  
-  <path d="M89 120 C88 86, 168 86, 167 120 C160 96, 96 96, 89 120 Z" fill="#6E4427" />
-  
-  <ellipse cx="128" cy="84" rx="46" ry="12" fill="#E8C56B" stroke="#9C7A2B" stroke-width="2" />
-  <path d="M96 82 C96 58, 160 58, 160 82 Z" fill="#E8C56B" stroke="#9C7A2B" stroke-width="2" />
-  
-  <path d="M94 74 L68 58 L78 78 L94 82 Z" fill="#FFFFFF" stroke="#B8C4C2" stroke-width="1.5" />
-  <path d="M162 74 L188 58 L178 78 L162 82 Z" fill="#FFFFFF" stroke="#B8C4C2" stroke-width="1.5" />
-  
-  <path d="M108 112 Q115 107 122 112" fill="none" stroke="#36241C" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M134 112 Q141 107 148 112" fill="none" stroke="#36241C" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M120 134 Q129 141 137 132" fill="none" stroke="#9E4E42" stroke-width="3.2" stroke-linecap="round" />
+
+  <use href="#hermes-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back prop: Golden Caduceus staff clearly visible peeking right side below wing! -->
+    <g transform="rotate(42 184 148)">
+      <rect x="180" y="96" width="8" height="86" rx="4" fill="#F2C14E" />
+      <circle cx="184" cy="90" r="6" fill="#F7D774" />
+      <!-- Cute mini wings on Caduceus top -->
+      <path d="M 179 100 C 164 92, 158 100, 164 108 C 170 110, 178 106, 179 100 Z" fill="#FAF7F2" />
+      <path d="M 189 100 C 204 92, 210 100, 204 108 C 198 110, 190 106, 189 100 Z" fill="#FAF7F2" />
+      <!-- Tiny intertwined soft sage snakes -->
+      <path d="M 177 114 C 172 120, 192 126, 177 134" fill="none" stroke="#6FA082" stroke-width="3.6" stroke-linecap="round" />
+      <path d="M 191 114 C 196 120, 176 126, 191 134" fill="none" stroke="#8AC29D" stroke-width="3.6" stroke-linecap="round" />
+    </g>
+
+    <!-- Back tousled warm caramel hair -->
+    <path d="M 70 116 C 64 70, 90 48, 128 48 C 166 48, 192 70, 186 116 C 190 138, 184 156, 170 162 L 86 162 C 72 156, 66 138, 70 116 Z" fill="#A66E43" />
+
+    <!-- Body: Soft cream tunic + seamless clipped sky-blue traveler's chlamys cloak -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#FFF5E6" stroke="none" />
+    <g clip-path="url(#hermes-torso-clip)">
+      <!-- Clean outlined traveler satchel strap peeking behind cloak -->
+      <path d="M 92 184 L 116 232 L 106 232 L 82 184 Z" fill="#A67A56" stroke="#4A2E1B" stroke-width="2.6" />
+      <!-- Sky-blue cape covering shoulders completely edge-to-edge -->
+      <path d="M 52 154 L 204 154 L 204 232 L 182 232 L 168 186 C 148 198, 108 198, 88 186 L 74 232 L 52 232 Z" fill="#6D9EC4" />
+      <!-- Gold cape trim arc -->
+      <path d="M 88 186 C 108 198, 148 198, 168 186" fill="none" stroke="#F2C14E" stroke-width="4.5" />
+    </g>
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" />
+
+    <!-- Golden winged clasp button at center -->
+    <path d="M 110 182 C 110 176, 120 176, 126 184 C 120 186, 114 186, 110 182 Z" fill="#FAF6EE" stroke="#4A2E1B" stroke-width="2.2" />
+    <path d="M 146 182 C 146 176, 136 176, 130 184 C 136 186, 142 186, 146 182 Z" fill="#FAF6EE" stroke="#4A2E1B" stroke-width="2.2" />
+    <circle cx="128" cy="184" r="6" fill="#F2C14E" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FCD5B5" />
+
+    <!-- Hair bangs poking beneath hat brim -->
+    <path d="M 74 108 C 72 82, 86 68, 128 68 C 170 68, 184 82, 182 108 C 174 96, 162 84, 148 86 C 140 94, 126 92, 118 82 C 106 94, 88 94, 74 108 Z" fill="#A66E43" />
+
+    <!-- Cute puffy white wings on sides of Petasos hat -->
+    <path d="M 34 50 C 48 32, 74 44, 84 60 C 74 68, 56 70, 48 64 C 42 62, 36 56, 34 50 Z" fill="#FAF7F2" />
+    <path d="M 48 56 C 58 54, 68 56, 76 60" fill="none" stroke="#C7D4DF" stroke-width="2.5" stroke-linecap="round" />
+
+    <path d="M 222 50 C 208 32, 182 44, 172 60 C 182 68, 200 70, 208 64 C 214 62, 220 56, 222 50 Z" fill="#FAF7F2" />
+    <path d="M 208 56 C 198 54, 188 56, 180 60" fill="none" stroke="#C7D4DF" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Wide-brimmed traveler's Petasos hat -->
+    <ellipse cx="128" cy="70" rx="60" ry="15" fill="#C99862" />
+    <path d="M 88 68 C 88 38, 168 38, 168 68 C 154 74, 102 74, 88 68 Z" fill="#DFB27D" />
+    <path d="M 89 65 Q 128 73 167 65" fill="none" stroke="#6D9EC4" stroke-width="5.5" />
+    <path d="M 104 49 C 116 44, 134 44, 146 48" fill="none" stroke="#F4D8B0" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Playful cheeky eyebrows -->
+    <path d="M 98 102 Q 106 96 114 100" fill="none" stroke="#7A4E32" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 157 98 Q 149 95 142 100" fill="none" stroke="#7A4E32" stroke-width="2.6" stroke-linecap="round" />
+
+    <!-- Energetic cheeky grin -->
+    <path d="M 119 128 Q 128 136 138 126" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+  </g>
 </svg>

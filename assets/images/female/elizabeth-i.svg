@@ -1,16 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-  <defs><radialGradient id="bgEliz" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f7e8cc"/><stop offset="100%" stop-color="#7c2838"/></radialGradient></defs>
-  <rect width="240" height="240" fill="url(#bgEliz)"/>
-  <path d="M46 226 C56 176 82 160 120 160 C158 160 184 176 194 226 Z" fill="#2c1720" stroke="#e4bf6b" stroke-width="3"/>
-  <path d="M72 162 Q120 198 168 162 Q152 144 120 148 Q88 144 72 162 Z" fill="#fdf8ee" stroke="#d9c6a3" stroke-width="2.5"/>
-  <circle cx="120" cy="196" r="10" fill="#e4bf6b"/>
-  <rect x="109" y="132" width="22" height="24" rx="6" fill="#f9e4d4"/>
-  <path d="M90 102 C90 74 103 62 120 62 C137 62 150 74 150 102 C150 128 137 142 120 142 C103 142 90 128 90 102 Z" fill="#fbe8da"/>
-  <path d="M80 112 C74 74 92 50 120 50 C148 50 166 74 160 112 C154 88 138 78 120 78 C102 78 86 88 80 112 Z" fill="#a84324"/>
-  <path d="M94 56 L104 38 L120 50 L136 38 L146 56 Z" fill="#e6be5a" stroke="#7d5814" stroke-width="2"/>
-  <circle cx="104" cy="38" r="3.5" fill="#fff"/>
-  <circle cx="120" cy="34" r="4" fill="#fff"/>
-  <circle cx="136" cy="38" r="3.5" fill="#fff"/>
-  <path d="M102 102 Q108 99 114 102 M126 102 Q132 99 138 102" fill="none" stroke="#422a22" stroke-width="2.3" stroke-linecap="round"/>
-  <path d="M114 124 Q120 127 126 124" fill="none" stroke="#9e3e44" stroke-width="2.4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <g id="elizabeth-silhouette">
+      <path d="M 106 46 L 106 32 L 118 36 L 128 24 L 138 36 L 150 32 L 150 46 Z" />
+      <circle cx="128" cy="24" r="5" />
+      <path d="M 60 112 C 56 64, 86 42, 128 42 C 170 42, 200 64, 196 112 Z" />
+      <ellipse cx="128" cy="148" rx="76" ry="38" />
+      <path d="M 48 198 C 48 168, 70 152, 98 150 L 158 150 C 186 152, 208 168, 208 198 L 208 218 C 208 226, 200 232, 192 232 L 64 232 C 56 232, 48 226, 48 218 Z" />
+    </g>
+  </defs>
+
+  <use href="#elizabeth-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Grand standing Elizabethan lace ruff collar (back fan) -->
+    <path d="M 52 152 C 44 128, 56 106, 76 112 C 74 96, 90 92, 102 100 L 154 100 C 166 92, 182 96, 180 112 C 200 106, 212 128, 204 152 C 200 174, 168 186, 128 186 C 88 186, 56 174, 52 152 Z" fill="#FAF7F2" />
+    <!-- Scalloped lace lines -->
+    <path d="M 60 132 L 86 138 M 58 152 L 86 150 M 72 170 L 96 160 M 196 132 L 170 138 M 198 152 L 170 150 M 184 170 L 160 160" fill="none" stroke="#DAD3C8" stroke-width="2.2" />
+
+    <!-- Velvet Tudor royal burgundy gown -->
+    <path d="M 74 162 L 182 162 C 198 162, 206 176, 206 198 L 206 216 C 206 224, 199 230, 191 230 L 65 230 C 57 230, 50 224, 50 216 L 50 198 C 50 176, 58 162, 74 162 Z" fill="#A84B5B" />
+
+    <!-- Puffy Tudor shoulder sleeves -->
+    <path d="M 50 198 C 48 166, 68 154, 94 160 C 90 180, 82 198, 50 198 Z" fill="#B85667" />
+    <path d="M 206 198 C 208 166, 188 154, 162 160 C 166 180, 174 198, 206 198 Z" fill="#B85667" />
+    <path d="M 60 174 L 82 184 M 196 174 L 174 184" fill="none" stroke="#EFC862" stroke-width="3" />
+
+    <!-- Gold-trimmed Tudor V stomacher -->
+    <path d="M 96 164 L 160 164 L 146 230 L 110 230 Z" fill="#8C3B49" />
+    <line x1="96" y1="164" x2="110" y2="230" stroke="#EFC862" stroke-width="3" />
+    <line x1="160" y1="164" x2="146" y2="230" stroke="#EFC862" stroke-width="3" />
+
+    <path d="M 74 162 L 182 162 C 198 162, 206 176, 206 198 L 206 216 C 206 224, 199 230, 191 230 L 65 230 C 57 230, 50 224, 50 216 L 50 198 C 50 176, 58 162, 74 162 Z" fill="none" stroke="#4A2E1B" stroke-width="3.5" />
+    <!-- Front ruff scallops hugging chin -->
+    <path d="M 78 150 C 78 162, 88 168, 96 162 C 102 172, 114 174, 120 166 C 124 174, 132 174, 136 166 C 142 174, 154 172, 160 162 C 168 168, 178 162, 178 150 L 168 140 L 88 140 Z" fill="#FAF7F2" stroke-width="3" />
+
+    <!-- Draped pearls & ruby teardrop pendant -->
+    <path d="M 98 168 Q 128 212 158 168" fill="none" stroke="#FAF5EE" stroke-width="4.5" stroke-dasharray="1 7" stroke-linecap="round" />
+    <path d="M 106 168 Q 128 196 150 168" fill="none" stroke="#FAF5EE" stroke-width="4.5" stroke-dasharray="1 7" stroke-linecap="round" />
+    <path d="M 128 192 C 122 200, 123 208, 128 210 C 133 208, 134 200, 128 192 Z" fill="#C94E61" stroke="#EFC862" stroke-width="2" />
+
+    <!-- Auburn curled Tudor hair back -->
+    <path d="M 62 114 C 58 64, 86 42, 128 42 C 170 42, 198 64, 194 114 C 190 128, 182 134, 174 134 L 82 134 C 74 134, 66 128, 62 114 Z" fill="#C96C4A" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="46" ry="42" fill="#FDE5D6" />
+
+    <!-- Heart-shaped auburn front updo curls -->
+    <path d="M 74 112 C 66 72, 92 44, 128 52 C 164 44, 190 72, 182 112 C 174 96, 166 78, 146 72 C 136 74, 132 82, 128 84 C 124 82, 120 74, 110 72 C 90 78, 82 96, 74 112 Z" fill="#C96C4A" />
+    <path d="M 88 64 Q 104 54 118 60" fill="none" stroke="#E59373" stroke-width="3" stroke-linecap="round" />
+    <path d="M 168 64 Q 152 54 138 60" fill="none" stroke="#E59373" stroke-width="3" stroke-linecap="round" />
+    <!-- Iconic pearl studs dotted across her hair -->
+    <circle cx="88" cy="70" r="3" fill="#FAF5EE" stroke-width="1.5" />
+    <circle cx="102" cy="56" r="3" fill="#FAF5EE" stroke-width="1.5" />
+    <circle cx="154" cy="56" r="3" fill="#FAF5EE" stroke-width="1.5" />
+    <circle cx="168" cy="70" r="3" fill="#FAF5EE" stroke-width="1.5" />
+    <circle cx="76" cy="92" r="2.8" fill="#FAF5EE" stroke-width="1.5" />
+    <circle cx="180" cy="92" r="2.8" fill="#FAF5EE" stroke-width="1.5" />
+
+    <!-- Small Tudor gold crown -->
+    <path d="M 106 48 L 104 34 L 116 39 L 128 28 L 140 39 L 152 34 L 150 48 Z" fill="#F0C65E" />
+    <circle cx="128" cy="26" r="3.8" fill="#C94E61" stroke-width="2" />
+    <circle cx="116" cy="43" r="2.2" fill="#6DA88E" stroke="none" />
+    <circle cx="128" cy="42" r="2.4" fill="#C94E61" stroke="none" />
+    <circle cx="140" cy="43" r="2.2" fill="#6DA88E" stroke="none" />
+
+    <!-- Cheeks -->
+    <ellipse cx="97" cy="126" rx="8" ry="5" fill="#F6A4AC" stroke="none" opacity="0.85" />
+    <ellipse cx="159" cy="126" rx="8" ry="5" fill="#F6A4AC" stroke="none" opacity="0.85" />
+
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.2" ry="6.8" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.2" ry="6.8" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Fine Tudor auburn brows -->
+    <path d="M 99 101 Q 107 96 115 100" fill="none" stroke="#9B5136" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 141 100 Q 149 96 157 101" fill="none" stroke="#9B5136" stroke-width="2.4" stroke-linecap="round" />
+
+    <!-- Regal gentle smile -->
+    <path d="M 122 128 Q 128 133 134 128" fill="none" stroke="#4A2E1B" stroke-width="2.6" stroke-linecap="round" />
+  </g>
 </svg>

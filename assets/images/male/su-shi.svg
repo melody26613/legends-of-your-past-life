@@ -1,53 +1,69 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-sushi" cx="50%" cy="45%" r="65%">
-      <stop offset="0%" stop-color="#a8c2b7" />
-      <stop offset="100%" stop-color="#364f47" />
-    </radialGradient>
+    <g id="sushi-silhouette">
+      <path d="M 164 88 L 194 34 L 208 42 L 178 96 Z" />
+      <path d="M 80 76 L 86 28 C 88 22, 168 22, 170 28 L 176 76 Z" />
+      <ellipse cx="128" cy="116" rx="50" ry="44" />
+      <ellipse cx="78" cy="118" rx="8" ry="10" />
+      <ellipse cx="178" cy="118" rx="8" ry="10" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+    <clipPath id="sushi-body-clip">
+      <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" />
+    </clipPath>
   </defs>
-  
-  <rect width="256" height="256" fill="url(#bg-sushi)" />
 
-  
-  <circle cx="192" cy="76" r="24" fill="#f7f0dc" opacity="0.8" />
+  <!-- Soft white sticker border matching joan-of-arc.svg -->
+  <use href="#sushi-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
 
-  
-  <g stroke="#29423a" stroke-width="2.5" stroke-linecap="round" opacity="0.55">
-    <path d="M46,120 Q56,88 52,52" fill="none" />
-    <path d="M52,82 L34,76" fill="none" />
-    <path d="M52,82 L38,90" fill="none" />
-    <path d="M53,66 L70,60" fill="none" />
+  <!-- Main illustration group -->
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(32 184 74)">
+      <rect x="179" y="52" width="10" height="72" rx="4" fill="#C9A46E" />
+      <line x1="179" y1="68" x2="189" y2="68" stroke="#967346" stroke-width="2" />
+      <line x1="179" y1="90" x2="189" y2="90" stroke="#967346" stroke-width="2" />
+      <rect x="178" y="45" width="12" height="9" rx="2" fill="#EDE4D5" />
+      <path d="M 178 45 C 175 34, 180 28, 184 22 C 188 28, 193 34, 190 45 Z" fill="#FAF4E9" />
+      <path d="M 179 37 C 180 30, 182 26, 184 22 C 186 26, 188 30, 189 37 Q 184 40 179 37 Z" fill="#4A3F3B" stroke="none" />
+    </g>
+
+    <g clip-path="url(#sushi-body-clip)">
+      <rect x="48" y="154" width="160" height="82" fill="#7BA3B5" stroke="none" />
+      <path d="M 102 156 L 154 156 L 128 198 Z" fill="#FAF3E8" />
+      <path d="M 88 158 L 106 158 L 146 218 L 126 232 L 82 178 Z" fill="#638A9C" />
+      <path d="M 106 158 L 138 206" fill="none" stroke="#FAF3E8" stroke-width="5" />
+      <path d="M 168 158 L 150 158 L 104 230 L 128 232 L 174 176 Z" fill="#7BA3B5" />
+      <path d="M 150 158 L 104 230" fill="none" stroke="#4E6C7D" stroke-width="8" />
+      <path d="M 150 158 L 104 230" fill="none" stroke="#FAF3E8" stroke-width="3" />
+      <rect x="48" y="214" width="160" height="18" fill="#4E6C7D" />
+    </g>
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" />
+
+    <!-- Ears -->
+    <ellipse cx="80" cy="118" rx="7.5" ry="9.5" fill="#F5C5A3" />
+    <ellipse cx="176" cy="118" rx="7.5" ry="9.5" fill="#F5C5A3" />
+    <ellipse cx="128" cy="116" rx="46" ry="42" fill="#F5C5A3" />
+    <path d="M 79 108 C 76 74, 98 62, 128 62 C 158 62, 180 74, 177 108 C 170 94, 152 84, 128 84 C 104 84, 86 94, 79 108 Z" fill="#573E30" />
+
+    <path d="M 82 76 L 78 100 C 80 104, 86 104, 88 98 L 90 78 Z" fill="#46403F" />
+    <path d="M 174 76 L 178 100 C 176 104, 170 104, 168 98 L 166 78 Z" fill="#46403F" />
+    <path d="M 84 78 L 88 30 C 90 22, 166 22, 168 30 L 172 78 Z" fill="#524B4A" />
+    <path d="M 102 28 L 100 76 M 118 25 L 116 74 M 138 25 L 140 74 M 154 28 L 156 76" fill="none" stroke="#3B3534" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 78 76 Q 128 66 178 76 L 178 86 Q 128 76 78 86 Z" fill="#403938" />
+    <path d="M 98 34 Q 128 28 158 34" fill="none" stroke="#756C6A" stroke-width="3.2" stroke-linecap="round" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="129" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.75" />
+    <ellipse cx="160" cy="129" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.75" />
+    <!-- Eyes -->
+    <ellipse cx="107" cy="116" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="113.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="116" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="113.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <path d="M 97 104 Q 107 97 115 102" fill="none" stroke="#4F372A" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 141 102 Q 149 97 159 104" fill="none" stroke="#4F372A" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 128 128 C 118 126, 108 131, 106 138 C 114 136, 122 134, 128 134 C 134 134, 142 136, 150 138 C 148 131, 138 126, 128 128 Z" fill="#573E30" stroke="#4A2E1B" stroke-width="1.9" />
+    <path d="M 120 146 C 120 165, 136 165, 136 146 Z" fill="#573E30" />
+    <path d="M 121 138 Q 128 144 135 138" fill="none" stroke="#4A2E1B" stroke-width="2.6" stroke-linecap="round" />
   </g>
-
-  
-  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#e8e2d5" stroke="#4a635b" stroke-width="3.5" />
-  
-  <path d="M98,174 L152,240" fill="none" stroke="#4a635b" stroke-width="8" />
-  <path d="M158,174 L112,232" fill="none" stroke="#648278" stroke-width="8" />
-  
-  <path d="M106,174 L134,208" fill="none" stroke="#f7f4ed" stroke-width="3" />
-
-  
-  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
-  
-  <ellipse cx="128" cy="118" rx="31" ry="38" fill="#f4dfcc" />
-
-  
-  
-  <path d="M101,88 L104,48 Q128,42 152,48 L155,88 Z" fill="#2b2e2d" />
-  
-  <path d="M97,90 L101,62 Q128,55 155,62 L159,90 Z" fill="#3a3e3d" stroke="#222423" stroke-width="1.5" stroke-linejoin="round" />
-  
-  <line x1="128" y1="58" x2="128" y2="88" stroke="#222423" stroke-width="1.5" />
-  
-  <path d="M94,90 Q128,80 162,90 L160,97 Q128,88 96,97 Z" fill="#1e201f" />
-
-  
-  <path d="M108,114 Q115,108 121,114" fill="none" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
-  <path d="M135,114 Q142,108 148,114" fill="none" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
-
-  
-  <path d="M116,133 Q128,129 140,133" fill="none" stroke="#38302c" stroke-width="2.6" stroke-linecap="round" />
-  <path d="M119,137 Q128,144 137,137" fill="none" stroke="#7d4a44" stroke-width="2.5" stroke-linecap="round" />
-  <path d="M124,148 Q128,168 132,148 Z" fill="#38302c" />
 </svg>

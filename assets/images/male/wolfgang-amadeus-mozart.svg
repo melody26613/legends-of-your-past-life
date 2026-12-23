@@ -1,36 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-mozart" cx="50%" cy="45%" r="65%">
-      <stop offset="0%" stop-color="#e3c0b3" />
-      <stop offset="100%" stop-color="#78353b" />
-    </radialGradient>
+    <g id="mozart-silhouette">
+      <path d="M 194 34 L 194 82 M 194 34 L 216 42 L 216 54 L 194 46 Z" />
+      <circle cx="196" cy="78" r="12" />
+      <path d="M 64 114 C 58 64, 88 40, 128 40 C 168 40, 198 64, 192 114 C 198 136, 190 154, 174 160 L 82 160 C 66 154, 58 136, 64 114 Z" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+    <clipPath id="mozart-body-clip">
+      <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" />
+    </clipPath>
   </defs>
-  
-  <rect width="256" height="256" fill="url(#bg-mozart)" />
 
-  
-  <g fill="#f7e4b5" transform="translate(182,78)">
-    <ellipse cx="6" cy="24" rx="6" ry="4.5" transform="rotate(-20 6 24)" />
-    <rect x="10" y="2" width="2.8" height="22" />
-    <path d="M10,2 Q22,6 20,16" fill="none" stroke="#f7e4b5" stroke-width="3" stroke-linecap="round" />
+  <!-- Soft white sticker border matching joan-of-arc.svg -->
+  <use href="#mozart-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Main illustration group -->
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Clearly visible golden eighth music note (♪) beside right side of wig! -->
+    <g transform="translate(5, -2) rotate(14 198 58)">
+      <path d="M 200 76 L 200 32 L 220 40 L 220 50 L 200 42 Z" fill="#F2CD72" stroke="#4A2E1B" stroke-width="3" />
+      <ellipse cx="192" cy="78" rx="10" ry="7.5" transform="rotate(-18 192 78)" fill="#F2CD72" stroke="#4A2E1B" stroke-width="3" />
+    </g>
+
+    <g clip-path="url(#mozart-body-clip)">
+      <rect x="48" y="154" width="160" height="82" fill="#C95B63" stroke="none" />
+      <path d="M 102 158 L 96 232 M 154 158 L 160 232" fill="none" stroke="#E8C25C" stroke-width="3.5" />
+      <path d="M 102 158 L 154 158 L 158 232 L 98 232 Z" fill="#FAF6EE" />
+      <circle cx="106" cy="204" r="2.6" fill="#E8C25C" stroke="#4A2E1B" stroke-width="1.2" />
+      <circle cx="150" cy="204" r="2.6" fill="#E8C25C" stroke="#4A2E1B" stroke-width="1.2" />
+      <circle cx="105" cy="220" r="2.6" fill="#E8C25C" stroke="#4A2E1B" stroke-width="1.2" />
+      <circle cx="151" cy="220" r="2.6" fill="#E8C25C" stroke="#4A2E1B" stroke-width="1.2" />
+      <path d="M 108 156 L 148 156 C 146 178, 138 196, 128 202 C 118 196, 110 178, 108 156 Z" fill="#FFFFFF" />
+      <path d="M 114 166 Q 128 174 142 166 M 117 178 Q 128 186 139 178 M 120 190 Q 128 196 136 190" fill="none" stroke="#D1C7BA" stroke-width="2" />
+      <path d="M 60 192 C 72 182, 82 174, 92 168 M 196 192 C 184 182, 174 174, 164 168" fill="none" stroke="#E8C25C" stroke-width="2.6" stroke-linecap="round" />
+    </g>
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" />
+
+    <path d="M 74 108 C 66 64, 92 42, 128 42 C 164 42, 190 64, 182 108 L 180 152 C 160 160, 96 160, 76 152 Z" fill="#F0EAE0" />
+    <!-- Soft rounded velvet bow peeking cleanly -->
+    <path d="M 96 150 Q 82 156 84 164 Q 94 164 102 156 Z" fill="#6E4448" />
+    <path d="M 160 150 Q 174 156 172 164 Q 162 164 154 156 Z" fill="#6E4448" />
+    <ellipse cx="72" cy="118" rx="13" ry="11" fill="#F0EAE0" />
+    <ellipse cx="74" cy="138" rx="14" ry="11" fill="#E3DBD0" />
+    <ellipse cx="184" cy="118" rx="13" ry="11" fill="#F0EAE0" />
+    <ellipse cx="182" cy="138" rx="14" ry="11" fill="#E3DBD0" />
+
+    <ellipse cx="128" cy="114" rx="46" ry="42" fill="#FCD5B5" />
+    <path d="M 77 104 C 72 64, 96 42, 128 42 C 160 42, 184 64, 179 104 C 170 86, 152 72, 128 70 C 104 72, 86 86, 77 104 Z" fill="#F0EAE0" />
+    <path d="M 98 58 C 110 48, 130 48, 146 52" fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <path d="M 98 100 Q 107 95 115 100" fill="none" stroke="#9C9288" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 141 100 Q 149 95 158 100" fill="none" stroke="#9C9288" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 119 128 Q 128 136 137 128" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
   </g>
-
-  
-  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#a82c38" />
-  <polygon points="104,174 152,174 128,220" fill="#f7f4f0" />
-  <path d="M100,174 L128,224 L156,174" fill="none" stroke="#e8c264" stroke-width="3.5" />
-  
-  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
-  
-  <ellipse cx="94" cy="118" rx="13" ry="20" fill="#ebe9e6" />
-  <ellipse cx="162" cy="118" rx="13" ry="20" fill="#ebe9e6" />
-  
-  <ellipse cx="128" cy="116" rx="31" ry="39" fill="#f4dfcc" />
-  
-  <path d="M93,110 C90,72 108,62 128,62 C148,62 166,72 163,110 C156,90 144,82 128,82 C112,82 100,90 93,110 Z" fill="#f5f3f0" />
-  
-  <path d="M108,112 Q115,106 121,112" fill="none" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
-  <path d="M135,112 Q142,106 148,112" fill="none" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
-  
-  <path d="M119,134 Q128,141 137,134" fill="none" stroke="#8a3d46" stroke-width="2.6" stroke-linecap="round" />
 </svg>

@@ -1,15 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-  <defs><radialGradient id="bgFlo" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#fbf3dc"/><stop offset="100%" stop-color="#35586c"/></radialGradient></defs>
-  <rect width="240" height="240" fill="url(#bgFlo)"/>
-  <circle cx="176" cy="148" r="32" fill="#f7d16b" opacity="0.35"/>
-  <path d="M50 226 C58 176 84 160 120 160 C156 160 182 176 190 226 Z" fill="#2c3e50"/>
-  <path d="M86 162 L120 202 L154 162 Z" fill="#f5f3ee"/>
-  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
-  <path d="M90 105 C90 77 103 65 120 65 C137 65 150 77 150 105 C150 130 137 146 120 146 C103 146 90 130 90 105 Z" fill="#f7dcc7"/>
-  <path d="M86 112 C84 74 100 58 120 58 C140 58 156 74 154 112 C146 92 135 82 120 82 C105 82 94 92 86 112 Z" fill="#543c2c"/>
-  <path d="M90 68 Q120 46 150 68 L142 54 Q120 42 98 54 Z" fill="#f8f6f0"/>
-  <rect x="166" y="140" width="20" height="26" rx="4" fill="#d9a441" stroke="#6b4b16" stroke-width="2"/>
-  <circle cx="176" cy="153" r="6" fill="#fff2b3"/>
-  <path d="M103 105 Q108 102 114 105 M126 105 Q132 102 137 105" fill="none" stroke="#3c2a1e" stroke-width="2.3" stroke-linecap="round"/>
-  <path d="M113 126 Q120 130 127 126" fill="none" stroke="#995b52" stroke-width="2.2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <g id="florence-silhouette">
+      <circle cx="196" cy="126" r="18" />
+      <rect x="184" y="138" width="24" height="18" rx="6" />
+      <path d="M 64 110 C 58 60, 88 34, 128 34 C 168 34, 198 60, 192 110 C 194 138, 186 156, 174 162 L 82 162 C 70 156, 62 138, 64 110 Z" />
+      <path d="M 52 198 C 52 170, 72 154, 98 152 L 158 152 C 184 154, 204 170, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+  </defs>
+
+  <use href="#florence-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back Victorian nurse cap lace & chestnut hair -->
+    <path d="M 66 112 C 60 64, 88 40, 128 40 C 168 40, 196 64, 190 112 C 192 138, 184 156, 170 162 L 86 162 C 72 156, 64 138, 66 112 Z" fill="#825B40" />
+
+    <!-- Victorian dark slate-navy wool dress -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#536B84" />
+
+    <!-- Soft cream Victorian apron -->
+    <path d="M 96 172 L 160 172 L 164 230 L 92 230 Z" fill="#F6F2EB" />
+    <path d="M 98 158 L 104 172 M 158 158 L 152 172" stroke="#F6F2EB" stroke-width="6" />
+    <path d="M 96 172 L 160 172 L 164 230 L 92 230 Z" fill="none" stroke="#4A2E1B" stroke-width="3" />
+
+    <!-- Crisp white rounded collar -->
+    <path d="M 96 154 C 102 168, 118 172, 128 164 C 138 172, 154 168, 160 154 L 154 148 L 102 148 Z" fill="#FAF8F4" />
+
+    <!-- Soft rose-red cross brooch -->
+    <circle cx="128" cy="176" r="10" fill="#FAF8F4" stroke-width="2.2" />
+    <rect x="125.5" y="170" width="5" height="12" rx="1" fill="#CE6A6B" stroke="none" />
+    <rect x="122" y="173.5" width="12" height="5" rx="1" fill="#CE6A6B" stroke="none" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FCD7BA" />
+
+    <!-- Center-parted soft chestnut hair -->
+    <path d="M 74 106 C 72 68, 96 46, 128 46 C 160 46, 184 68, 182 106 C 170 86, 148 76, 128 70 C 108 76, 86 86, 74 106 Z" fill="#825B40" />
+    <path d="M 98 64 Q 112 56 122 56" fill="none" stroke="#A77C5C" stroke-width="3" stroke-linecap="round" />
+    <path d="M 158 64 Q 144 56 134 56" fill="none" stroke="#A77C5C" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Iconic ruffled white Victorian nurse cap -->
+    <path d="M 68 88 C 68 58, 90 36, 128 36 C 166 36, 188 58, 188 88 C 176 74, 160 66, 128 66 C 96 66, 80 74, 68 88 Z" fill="#FAF8F4" />
+    <!-- Scalloped soft ruffle folds -->
+    <path d="M 88 56 C 94 46, 108 42, 118 46 M 138 46 C 148 42, 162 46, 168 56" fill="none" stroke="#D8E0E6" stroke-width="2.5" />
+    <!-- Soft slate-blue cap ribbon band -->
+    <path d="M 74 78 Q 128 58 182 78 L 184 68 Q 128 48 72 68 Z" fill="#86A6BD" stroke-width="2.8" />
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F69EA2" stroke="none" opacity="0.85" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F69EA2" stroke="none" opacity="0.85" />
+
+    <!-- Gentle warm eyes -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Kind soft eyebrows -->
+    <path d="M 98 100 Q 107 96 114 100" fill="none" stroke="#6E4C34" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 142 100 Q 149 96 158 100" fill="none" stroke="#6E4C34" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Compassionate smile -->
+    <path d="M 120 128 Q 128 135 136 128" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+
+    <!-- Iconic glowing antique oil lamp (foreground right) -->
+    <g transform="translate(196 130)">
+      <circle cx="0" cy="-4" r="19" fill="#FFF3C2" stroke="none" opacity="0.72" />
+      <!-- Lamp handle -->
+      <path d="M -8 10 C -14 2, -12 -14, 0 -16 C 12 -14, 14 2, 8 10" fill="none" stroke="#4A2E1B" stroke-width="3" />
+      <!-- Glass dome glow -->
+      <path d="M -9 8 C -10 -4, -5 -11, 0 -11 C 5 -11, 10 -4, 9 8 Z" fill="#FFFDF0" stroke-width="2.8" />
+      <!-- Warm flame -->
+      <path d="M 0 -7 C -4 -2, -4 3, 0 5 C 4 3, 4 -2, 0 -7 Z" fill="#F5BE4F" stroke="none" />
+      <!-- Brass base -->
+      <path d="M -12 8 L 12 8 L 10 22 L -10 22 Z" fill="#DFB459" stroke-width="3" />
+      <rect x="-14" y="20" width="28" height="5" rx="2.5" fill="#C9993E" stroke-width="2.5" />
+    </g>
+  </g>
 </svg>

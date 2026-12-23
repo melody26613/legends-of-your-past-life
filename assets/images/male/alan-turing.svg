@@ -1,36 +1,70 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-turing" cx="50%" cy="45%" r="65%">
-      <stop offset="0%" stop-color="#8ba6b5" />
-      <stop offset="100%" stop-color="#354f5c" />
-    </radialGradient>
+    <g id="turing-silhouette">
+      <path d="M 162 84 L 194 42 L 214 57 L 182 99 Z" />
+      <path d="M 73 114 C 67 64, 92 42, 128 42 C 164 42, 189 64, 183 114 C 181 136, 174 150, 162 156 L 94 156 C 82 150, 75 136, 73 114 Z" />
+      <ellipse cx="78" cy="116" rx="8" ry="10" />
+      <ellipse cx="178" cy="116" rx="8" ry="10" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+    <clipPath id="turing-body-clip">
+      <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" />
+    </clipPath>
   </defs>
-  
-  <rect width="256" height="256" fill="url(#bg-turing)" />
-  
-  
-  <circle cx="190" cy="158" r="24" fill="#6b939c" opacity="0.55" />
-  <rect x="176" y="148" width="28" height="20" rx="2" fill="none" stroke="#e8f1f2" stroke-width="2" />
-  <line x1="176" y1="158" x2="204" y2="158" stroke="#e8f1f2" stroke-width="1.5" />
-  <circle cx="183" cy="153" r="1.8" fill="#e8f1f2" />
-  <circle cx="197" cy="153" r="1.8" fill="#e8f1f2" />
-  <circle cx="190" cy="163" r="1.8" fill="#a8e6cf" />
 
-  
-  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#2c353d" />
-  
-  <polygon points="104,174 152,174 128,216" fill="#f0f2f2" />
-  
-  <polygon points="124,182 132,182 134,204 128,214 122,204" fill="#467285" />
-  
-  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
-  
-  <ellipse cx="128" cy="116" rx="32" ry="40" fill="#f4dfcc" />
-  
-  <path d="M95,118 C92,82 110,66 130,66 C152,66 164,84 161,118 C156,96 144,86 128,86 C110,86 99,98 95,118 Z" fill="#40322a" />
-  
-  <path d="M108,112 Q115,107 121,112" fill="none" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
-  <path d="M135,112 Q142,107 148,112" fill="none" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
-  
-  <path d="M119,134 Q128,140 137,134" fill="none" stroke="#7d4a44" stroke-width="2.8" stroke-linecap="round" />
+  <!-- Soft white sticker border matching joan-of-arc.svg -->
+  <use href="#turing-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Main illustration group -->
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Vintage punched paper tape peeking behind right shoulder -->
+    <g transform="rotate(32 184 74)">
+      <rect x="172" y="34" width="24" height="66" rx="3" fill="#F7EBD5" />
+      <circle cx="180" cy="46" r="2.2" fill="#4A2E1B" stroke="none" />
+      <circle cx="189" cy="46" r="2.2" fill="#4A2E1B" stroke="none" />
+      <circle cx="180" cy="56" r="1.4" fill="#A89B86" stroke="none" />
+      <circle cx="189" cy="56" r="2.2" fill="#4A2E1B" stroke="none" />
+      <circle cx="180" cy="66" r="2.2" fill="#4A2E1B" stroke="none" />
+      <circle cx="189" cy="66" r="1.4" fill="#A89B86" stroke="none" />
+      <circle cx="180" cy="76" r="2.2" fill="#4A2E1B" stroke="none" />
+      <circle cx="189" cy="76" r="2.2" fill="#4A2E1B" stroke="none" />
+    </g>
+
+    <!-- Soft tweed jacket -->
+    <g clip-path="url(#turing-body-clip)">
+      <rect x="48" y="154" width="160" height="82" fill="#8C7E6A" stroke="none" />
+      <path d="M 68 188 L 76 188 M 74 206 L 82 206 M 180 186 L 188 186 M 176 208 L 184 208" stroke="#6E6251" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M 98 158 L 158 158 L 150 232 L 106 232 Z" fill="#C4D4DE" />
+      <path d="M 106 158 L 150 158 L 128 192 Z" fill="#FAF6EE" />
+      <path d="M 122 170 L 134 170 L 136 178 L 128 184 L 120 178 Z" fill="#B86B5E" />
+      <path d="M 123 180 L 133 180 L 138 222 L 128 230 L 118 222 Z" fill="#B86B5E" />
+      <path d="M 94 158 L 108 158 L 120 232 L 92 232 L 94 200 L 104 190 L 90 176 Z" fill="#786B58" />
+      <path d="M 162 158 L 148 158 L 136 232 L 164 232 L 162 200 L 152 190 L 166 176 Z" fill="#786B58" />
+      <path d="M 106 158 L 124 172 L 114 178 Z" fill="#FFFFFF" />
+      <path d="M 150 158 L 132 172 L 142 178 Z" fill="#FFFFFF" />
+      <path d="M 166 196 L 182 196 L 182 202 L 166 202 Z" fill="#FAF6EE" stroke-width="2.5" />
+    </g>
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" />
+
+    <!-- Ears -->
+    <ellipse cx="80" cy="116" rx="7.5" ry="9.5" fill="#FCD5B5" />
+    <ellipse cx="176" cy="116" rx="7.5" ry="9.5" fill="#FCD5B5" />
+    <path d="M 76 116 C 72 68, 96 44, 128 44 C 160 44, 184 68, 180 116 L 170 116 C 170 86, 154 68, 128 68 C 102 68, 86 86, 86 116 Z" fill="#6E4B35" />
+    <ellipse cx="128" cy="112" rx="47" ry="43" fill="#FCD5B5" />
+    <path d="M 77 108 C 75 68, 96 42, 130 42 C 162 42, 182 64, 179 108 C 176 92, 168 78, 154 74 C 138 78, 124 72, 114 66 C 108 78, 92 88, 83 96 Z" fill="#6E4B35" />
+    <path d="M 114 66 C 109 56, 106 49, 106 46" fill="none" stroke="#4A2E1B" stroke-width="2.5" />
+    <path d="M 122 54 C 136 50, 152 52, 164 62" fill="none" stroke="#9A7154" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <path d="M 98 102 Q 107 98 115 101" fill="none" stroke="#5A3D2B" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 141 101 Q 149 98 158 102" fill="none" stroke="#5A3D2B" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 120 128 Q 128 135 136 128" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+  </g>
 </svg>

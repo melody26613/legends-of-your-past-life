@@ -1,14 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-  <defs><radialGradient id="bgCory" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#fff8dc"/><stop offset="100%" stop-color="#d4a024"/></radialGradient></defs>
-  <rect width="240" height="240" fill="url(#bgCory)"/>
-  <path d="M50 226 C58 176 84 160 120 160 C156 160 182 176 190 226 Z" fill="#f2c438" stroke="#b58316" stroke-width="2.5"/>
-  <path d="M98 162 L120 198 L142 162 Z" fill="#fff8e3"/>
-  <rect x="109" y="136" width="22" height="26" rx="6" fill="#dfb08a"/>
-  <path d="M90 105 C90 77 103 65 120 65 C137 65 150 77 150 105 C150 130 137 146 120 146 C103 146 90 130 90 105 Z" fill="#e6b892"/>
-  <path d="M84 114 C80 72 96 54 120 54 C144 54 160 72 156 114 C148 92 135 82 120 82 C105 82 92 92 84 114 Z" fill="#2c2420"/>
-  <!-- Signature glasses -->
-  <circle cx="107" cy="106" r="11" fill="none" stroke="#3c302a" stroke-width="2.6"/>
-  <circle cx="133" cy="106" r="11" fill="none" stroke="#3c302a" stroke-width="2.6"/>
-  <line x1="118" y1="106" x2="122" y2="106" stroke="#3c302a" stroke-width="2.6"/>
-  <path d="M112 127 Q120 132 128 127" fill="none" stroke="#8c443c" stroke-width="2.4" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <g id="corazon-silhouette">
+      <path d="M 62 114 C 54 64, 86 40, 128 40 C 170 40, 202 64, 194 114 C 202 134, 194 156, 178 162 L 78 162 C 62 156, 54 134, 62 114 Z" />
+      <path d="M 52 198 C 52 170, 72 154, 98 152 L 158 152 C 184 154, 204 170, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+  </defs>
+
+  <use href="#corazon-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back feathered dark-brown bob hair -->
+    <path d="M 62 116 C 54 64, 86 42, 128 42 C 170 42, 202 64, 194 116 C 202 136, 194 156, 178 162 L 78 162 C 62 156, 54 136, 62 116 Z" fill="#49342C" />
+
+    <!-- Iconic soft sunshine yellow Filipiniana blouse -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#F8DE7C" />
+
+    <!-- Soft blouse shadow folds at sleeves -->
+    <path d="M 86 178 Q 84 206 86 229" fill="none" stroke="#E2BF4E" stroke-width="2.5" />
+    <path d="M 170 178 Q 172 206 170 229" fill="none" stroke="#E2BF4E" stroke-width="2.5" />
+
+    <!-- Button placket -->
+    <line x1="128" y1="186" x2="128" y2="229" stroke="#D9B13D" stroke-width="2.5" />
+    <circle cx="128" cy="196" r="3" fill="#FAF6F0" stroke-width="1.6" />
+    <circle cx="128" cy="212" r="3" fill="#FAF6F0" stroke-width="1.6" />
+
+    <!-- Soft crisp yellow collared neckline -->
+    <path d="M 96 158 L 128 188 L 160 158 L 146 154 L 128 172 L 110 154 Z" fill="#FBE9A4" />
+    <path d="M 110 154 L 128 172 L 146 154" fill="#F5C79E" stroke-width="2.5" />
+
+    <!-- Dainty pearl necklace inside collar -->
+    <circle cx="115" cy="160" r="2.8" fill="#FAF6F0" stroke-width="1.5" />
+    <circle cx="121.5" cy="165" r="2.8" fill="#FAF6F0" stroke-width="1.5" />
+    <circle cx="128" cy="167" r="2.8" fill="#FAF6F0" stroke-width="1.5" />
+    <circle cx="134.5" cy="165" r="2.8" fill="#FAF6F0" stroke-width="1.5" />
+    <circle cx="141" cy="160" r="2.8" fill="#FAF6F0" stroke-width="1.5" />
+
+    <!-- Signature yellow/amber ribbon pin -->
+    <g transform="translate(154 202)">
+      <path d="M -6 10 L -1 -4 C 2 -11, 8 -8, 4 -1 L -1 10" fill="none" stroke="#DE9B22" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M 6 10 L 1 -4 C -2 -11, -8 -8, -4 -1 L 1 10" fill="none" stroke="#DE9B22" stroke-width="4.5" stroke-linecap="round" />
+      <path d="M -6 10 L -1 -4 C 2 -11, 8 -8, 4 -1" fill="none" stroke="#4A2E1B" stroke-width="1.4" stroke-linecap="round" />
+      <path d="M 6 10 L 1 -4 C -2 -11, -8 -8, -4 -1" fill="none" stroke="#4A2E1B" stroke-width="1.4" stroke-linecap="round" />
+    </g>
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#F5C79E" />
+
+    <!-- Side-parted voluminous short feathered bob -->
+    <path d="M 70 108 C 66 64, 92 42, 128 42 C 166 42, 190 66, 186 108 C 176 92, 162 80, 140 76 C 122 86, 98 92, 70 108 Z" fill="#49342C" />
+    <path d="M 94 60 C 110 50, 134 48, 152 54" fill="none" stroke="#75584C" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 110 74 C 124 64, 142 62, 160 66" fill="none" stroke="#75584C" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="95" cy="127" rx="8" ry="5" fill="#F29B98" stroke="none" opacity="0.82" />
+    <ellipse cx="161" cy="127" rx="8" ry="5" fill="#F29B98" stroke="none" opacity="0.82" />
+
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.2" ry="6.5" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="112" r="2.1" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.2" ry="6.5" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="112" r="2.1" fill="#FFFFFF" stroke="none" />
+
+    <!-- Soft signature rounded glasses -->
+    <rect x="90" y="103" width="33" height="22" rx="7" fill="#FFFFFF" fill-opacity="0.2" stroke="#6E4E3B" stroke-width="2.5" />
+    <rect x="133" y="103" width="33" height="22" rx="7" fill="#FFFFFF" fill-opacity="0.2" stroke="#6E4E3B" stroke-width="2.5" />
+    <path d="M 123 111 Q 128 108 133 111" fill="none" stroke="#6E4E3B" stroke-width="2.4" />
+    <line x1="90" y1="111" x2="81" y2="108" stroke="#6E4E3B" stroke-width="2.2" />
+    <line x1="166" y1="111" x2="175" y2="108" stroke="#6E4E3B" stroke-width="2.2" />
+
+    <!-- Kind soft eyebrows -->
+    <path d="M 98 98 Q 106 94 114 97" fill="none" stroke="#5A4236" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 142 97 Q 150 94 158 98" fill="none" stroke="#5A4236" stroke-width="2.4" stroke-linecap="round" />
+
+    <!-- Gentle hopeful smile -->
+    <path d="M 119 130 Q 128 137 137 130" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+  </g>
 </svg>

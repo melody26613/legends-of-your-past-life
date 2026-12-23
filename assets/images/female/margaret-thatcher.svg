@@ -1,16 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-  <defs><radialGradient id="bgThatcher" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f2f4f8"/><stop offset="100%" stop-color="#224b8f"/></radialGradient></defs>
-  <rect width="240" height="240" fill="url(#bgThatcher)"/>
-  <path d="M48 226 C56 176 84 160 120 160 C156 160 184 176 192 226 Z" fill="#1b4385"/>
-  <path d="M96 162 L120 212 L144 162 Z" fill="#f7f9fc"/>
-  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
-  <path d="M90 105 C90 77 103 65 120 65 C137 65 150 77 150 105 C150 130 137 146 120 146 C103 146 90 130 90 105 Z" fill="#f7dcc7"/>
-  <path d="M78 108 C74 64 94 46 120 46 C146 46 166 64 162 108 C154 84 138 74 120 74 C102 74 86 84 78 108 Z" fill="#d9b468"/>
-  <circle cx="102" cy="158" r="4" fill="#fff"/>
-  <circle cx="111" cy="162" r="4" fill="#fff"/>
-  <circle cx="120" cy="163" r="4" fill="#fff"/>
-  <circle cx="129" cy="162" r="4" fill="#fff"/>
-  <circle cx="138" cy="158" r="4" fill="#fff"/>
-  <path d="M102 104 Q108 102 114 104 M126 104 Q132 102 138 104" fill="none" stroke="#362a24" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M113 127 L127 127" fill="none" stroke="#96494c" stroke-width="2.3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <g id="thatcher-silhouette">
+      <path d="M 60 112 C 48 64, 80 36, 128 36 C 176 36, 208 64, 196 112 C 202 136, 192 156, 176 162 L 80 162 C 64 156, 54 136, 60 112 Z" />
+      <path d="M 52 198 C 52 170, 72 154, 98 152 L 158 152 C 184 154, 204 170, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+  </defs>
+
+  <use href="#thatcher-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Iconic voluminous sculpted golden-beige bouffant hair back -->
+    <path d="M 60 112 C 48 64, 80 38, 128 38 C 176 38, 208 64, 196 112 C 202 136, 192 154, 176 160 L 80 160 C 64 154, 54 136, 60 112 Z" fill="#DEC283" />
+
+    <!-- Royal cornflower-cobalt tailored blazer -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#4E74A6" />
+
+    <!-- Crisp white silky blouse insert -->
+    <path d="M 100 156 L 156 156 L 128 214 Z" fill="#FAF8F4" />
+
+    <!-- Signature structured blazer lapels -->
+    <path d="M 86 158 L 106 158 L 128 218 L 96 196 L 104 182 Z" fill="#6389BA" />
+    <path d="M 170 158 L 150 158 L 128 218 L 160 196 L 152 182 Z" fill="#6389BA" />
+
+    <!-- Gold blazer button -->
+    <circle cx="128" cy="222" r="3.8" fill="#EFC862" stroke-width="2" />
+
+    <!-- Crisp white pussy-bow blouse knot -->
+    <g transform="translate(128 178)">
+      <path d="M 0 0 L -14 -8 C -17 0, -14 8, -2 2 Z" fill="#FAF8F4" stroke-width="2.4" />
+      <path d="M 0 0 L 14 -8 C 17 0, 14 8, 2 2 Z" fill="#FAF8F4" stroke-width="2.4" />
+      <path d="M -2 2 L -8 18 L -1 16 L 0 4 Z" fill="#ECE9E2" stroke-width="2" />
+      <path d="M 2 2 L 8 18 L 1 16 L 0 4 Z" fill="#ECE9E2" stroke-width="2" />
+      <circle cx="0" cy="0" r="4.2" fill="#FAF8F4" stroke-width="2.2" />
+    </g>
+
+    <!-- Iconic double-strand pearl necklace -->
+    <g fill="#FAF6F0" stroke="#4A2E1B" stroke-width="1.6">
+      <circle cx="109" cy="158" r="2.8" /><circle cx="116" cy="163" r="2.8" /><circle cx="124" cy="165" r="2.8" /><circle cx="132" cy="165" r="2.8" /><circle cx="140" cy="163" r="2.8" /><circle cx="147" cy="158" r="2.8" />
+    </g>
+
+    <!-- Pearl stud earrings -->
+    <circle cx="77" cy="126" r="4.2" fill="#FAF6F0" stroke-width="2" />
+    <circle cx="179" cy="126" r="4.2" fill="#FAF6F0" stroke-width="2" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FBD8BE" />
+
+    <!-- Sculpted swept golden-blonde bouffant waves -->
+    <path d="M 70 106 C 64 60, 90 38, 128 38 C 166 38, 192 60, 186 106 C 178 88, 166 72, 146 66 C 128 74, 100 80, 70 106 Z" fill="#DEC283" />
+    <path d="M 92 54 Q 116 44 146 48" fill="none" stroke="#F1DFA9" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 80 76 Q 108 60 138 58" fill="none" stroke="#BFA060" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 154 56 Q 170 62 178 78" fill="none" stroke="#BFA060" stroke-width="2.4" stroke-linecap="round" />
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F69EA2" stroke="none" opacity="0.82" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F69EA2" stroke="none" opacity="0.82" />
+
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.2" ry="6.6" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.1" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.2" ry="6.6" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.1" fill="#FFFFFF" stroke="none" />
+
+    <!-- Poised confident eyebrows -->
+    <path d="M 97 99 Q 107 94 115 99" fill="none" stroke="#9C7F4D" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 141 99 Q 149 94 159 99" fill="none" stroke="#9C7F4D" stroke-width="2.6" stroke-linecap="round" />
+
+    <!-- Calm poised smile -->
+    <path d="M 121 128 Q 128 134 135 128" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+  </g>
 </svg>

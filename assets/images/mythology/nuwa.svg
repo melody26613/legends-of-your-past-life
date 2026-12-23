@@ -1,50 +1,89 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-nuwa-v2" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#C4D9CC" />
-      <stop offset="55%" stop-color="#6B9488" />
-      <stop offset="100%" stop-color="#35524C" />
-    </radialGradient>
+    <clipPath id="nuwa-torso-clip">
+      <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" />
+    </clipPath>
+    <g id="nuwa-silhouette">
+      <circle cx="128" cy="18" r="10" />
+      <circle cx="128" cy="36" r="22" />
+      <circle cx="62" cy="54" r="10" />
+      <circle cx="194" cy="54" r="10" />
+      <circle cx="44" cy="96" r="10" />
+      <circle cx="212" cy="96" r="10" />
+      <path d="M 192 178 C 228 164, 232 208, 198 228 Z" />
+      <path d="M 60 118 C 54 68, 86 42, 128 42 C 170 42, 202 68, 196 118 C 200 144, 192 160, 176 166 L 80 166 C 64 160, 56 144, 60 118 Z" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
   </defs>
-  
-  <rect width="256" height="256" fill="url(#bg-nuwa-v2)" />
 
-  
-  <circle cx="128" cy="112" r="72" fill="none" stroke="#F0E4C8" stroke-width="2.5" opacity="0.7" />
-  <circle cx="68" cy="76" r="6" fill="#E86A58" />
-  <circle cx="188" cy="76" r="6" fill="#F2C85B" />
-  <circle cx="56" cy="118" r="6" fill="#5CA88F" />
-  <circle cx="200" cy="118" r="6" fill="#6B9AC4" />
+  <use href="#nuwa-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
 
-  
-  <circle cx="128" cy="48" r="18" fill="#211D1D" />
-  <line x1="94" y1="48" x2="162" y2="48" stroke="#E6C36A" stroke-width="5" stroke-linecap="round" />
-  <circle cx="162" cy="48" r="5.5" fill="#E86A58" />
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Cute floating Five-Color Stones (五色補天石) arc behind her head -->
+    <g stroke="#4A2E1B" stroke-width="2.6">
+      <ellipse cx="44" cy="96" rx="8.5" ry="7" transform="rotate(-18 44 96)" fill="#88C2A2" />
+      <ellipse cx="62" cy="54" rx="8.5" ry="7" transform="rotate(-35 62 54)" fill="#F0988A" />
+      <ellipse cx="194" cy="54" rx="8.5" ry="7" transform="rotate(35 194 54)" fill="#8EB2D6" />
+      <ellipse cx="212" cy="96" rx="8.5" ry="7" transform="rotate(18 212 96)" fill="#F7D57E" />
+      <ellipse cx="128" cy="18" rx="8" ry="6" fill="#C4A6DC" />
+    </g>
 
-  
-  <path d="M78 118 C76 58, 180 58, 178 118 C182 158, 176 184, 166 196 L90 196 C80 184, 74 158, 78 118 Z" fill="#211D1D" />
+    <!-- Cute subtle curled jade serpent tail peeking behind right side -->
+    <g>
+      <path d="M 188 186 C 216 168, 230 182, 224 202 C 218 218, 204 226, 188 224 Z" fill="#6BB09B" />
+      <path d="M 196 196 C 208 190, 214 196, 212 206" fill="none" stroke="#A6D9C7" stroke-width="3" stroke-linecap="round" />
+    </g>
 
-  
-  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#467A72" stroke="#F0E4C8" stroke-width="4" />
-  <path d="M96 168 L128 218 L160 168" fill="none" stroke="#F0E4C8" stroke-width="7" stroke-linejoin="round" />
+    <!-- Back classical Chinese updo bun + flowing hairpin -->
+    <line x1="94" y1="36" x2="168" y2="28" stroke="#F2C14E" stroke-width="5" stroke-linecap="round" />
+    <circle cx="170" cy="28" r="5" fill="#88C8AE" stroke="#4A2E1B" stroke-width="2" />
+    <ellipse cx="128" cy="40" rx="22" ry="18" fill="#4B383B" />
 
-  
-  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F5D2B5" />
+    <!-- Back hair -->
+    <path d="M 60 118 C 56 68, 86 46, 128 46 C 170 46, 200 68, 196 118 C 200 144, 192 162, 176 166 L 80 166 C 64 162, 56 144, 60 118 Z" fill="#4B383B" />
 
-  
-  <ellipse cx="128" cy="118" rx="34" ry="38" fill="#F9DCC4" />
+    <!-- Body: Soft celadon-jade & warm cream Hanfu robe -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#FFF5E6" stroke="none" />
+    <g clip-path="url(#nuwa-torso-clip)">
+      <path d="M 52 156 L 94 156 L 96 232 L 52 232 Z" fill="#7AB3A0" />
+      <path d="M 204 156 L 162 156 L 160 232 L 204 232 Z" fill="#7AB3A0" />
+    </g>
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" />
+    <!-- Soft peach celestial ribbon (披帛) draped across shoulders -->
+    <path d="M 54 186 Q 128 214 202 186" fill="none" stroke="#EFA69D" stroke-width="9" />
+    <path d="M 54 186 Q 128 214 202 186" fill="none" stroke="#4A2E1B" stroke-width="2.5" />
+    <!-- Crossed Hanfu collar (交領右衽) -->
+    <path d="M 94 156 L 128 188 L 162 156" fill="#FFF5E6" stroke="#7AB3A0" stroke-width="6" />
+    <path d="M 94 156 L 128 188 L 162 156" fill="none" stroke="#4A2E1B" stroke-width="2.8" />
+    <!-- Jade pendant waist medallion -->
+    <circle cx="128" cy="212" r="9" fill="#88C8AE" stroke="#4A2E1B" stroke-width="2.4" />
+    <circle cx="128" cy="212" r="3.5" fill="#FFF5E6" stroke="#4A2E1B" stroke-width="1.6" />
 
-  
-  <path d="M84 118 C82 62, 174 62, 172 118 C164 96, 142 86, 128 92 C114 86, 92 96, 84 118 Z" fill="#211D1D" />
-  
-  <path d="M85 106 C81 128, 86 148, 98 156 L96 118 Z" fill="#211D1D" />
-  <path d="M171 106 C175 128, 170 148, 158 156 L160 118 Z" fill="#211D1D" />
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FCD5B5" />
 
-  
-  <circle cx="128" cy="80" r="4.5" fill="#E6C36A" />
+    <!-- Hair bangs -->
+    <path d="M 74 110 C 72 70, 96 46, 128 46 C 160 46, 184 70, 182 110 C 172 96, 158 84, 144 82 C 134 79, 130 76, 128 73 C 126 76, 122 79, 112 82 C 98 84, 84 96, 74 110 Z" fill="#4B383B" />
+    <path d="M 98 66 C 110 56, 126 54, 142 57" fill="none" stroke="#7B5E62" stroke-width="3.5" stroke-linecap="round" />
 
-  
-  <path d="M108 114 Q115 109 122 114" fill="none" stroke="#362824" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M134 114 Q141 109 148 114" fill="none" stroke="#362824" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M120 135 Q128 141 136 135" fill="none" stroke="#A65E54" stroke-width="3.2" stroke-linecap="round" />
+    <!-- Delicate golden lotus forehead ornament -->
+    <path d="M 122 60 C 124 52, 132 52, 134 60 L 128 65 Z" fill="#F2C14E" stroke="#4A2E1B" stroke-width="1.8" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Wise gentle eyebrows -->
+    <path d="M 98 100 Q 106 96 114 100" fill="none" stroke="#4B383B" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 158 100 Q 150 96 142 100" fill="none" stroke="#4B383B" stroke-width="2.4" stroke-linecap="round" />
+
+    <!-- Gentle serene smile -->
+    <path d="M 121 128 Q 128 134 135 128" fill="none" stroke="#4A2E1B" stroke-width="2.6" stroke-linecap="round" />
+  </g>
 </svg>

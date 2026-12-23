@@ -1,28 +1,85 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-hera" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#7B9AB8" />
-      <stop offset="55%" stop-color="#3E5C7A" />
-      <stop offset="100%" stop-color="#1E3042" />
-    </radialGradient>
+    <g id="hera-silhouette">
+      <circle cx="192" cy="48" r="14" />
+      <rect x="174" y="52" width="8" height="72" rx="4" transform="rotate(26 178 88)" />
+      <path d="M 88 64 L 94 28 L 128 24 L 162 28 L 168 64 Z" />
+      <path d="M 56 124 C 50 70, 82 40, 128 40 C 174 40, 206 70, 200 124 C 204 150, 196 168, 180 172 L 76 172 C 60 168, 52 150, 56 124 Z" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
   </defs>
-  <rect width="256" height="256" fill="url(#bg-hera)" />
-  
-  <circle cx="128" cy="112" r="74" fill="none" stroke="#E6C36A" stroke-width="3" />
-  <circle cx="64" cy="148" r="8" fill="#2A8A7D" stroke="#E6C36A" stroke-width="2" />
-  <circle cx="192" cy="148" r="8" fill="#2A8A7D" stroke="#E6C36A" stroke-width="2" />
-  
-  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#FAF6EE" stroke="#E6C36A" stroke-width="4" />
-  <polygon points="104,172 152,172 128,220" fill="#2A587D" />
-  
-  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F5D2B5" />
-  
-  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F9DCC4" />
-  
-  <path d="M89 120 C85 70, 171 70, 167 120 C160 92, 96 92, 89 120 Z" fill="#4A2E20" />
-  <path d="M96 86 L104 60 L118 76 L128 54 L138 76 L152 60 L160 86 Z" fill="#E6C36A" stroke="#9E7B28" stroke-width="2" stroke-linejoin="round" />
-  
-  <path d="M108 112 Q115 108 122 112" fill="none" stroke="#36241C" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M134 112 Q141 108 148 112" fill="none" stroke="#36241C" stroke-width="3.2" stroke-linecap="round" />
-  <line x1="120" y1="135" x2="136" y2="135" stroke="#9E4248" stroke-width="3" stroke-linecap="round" />
+
+  <use href="#hera-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back prop: Royal lotus/peacock scepter -->
+    <g transform="rotate(26 178 90)">
+      <rect x="174" y="54" width="7.5" height="86" rx="3.5" fill="#F2C14E" />
+      <ellipse cx="177.5" cy="42" rx="10" ry="13" fill="#68A8A5" />
+      <ellipse cx="177.5" cy="42" rx="5.5" ry="7.5" fill="#4B6FA3" stroke="none" />
+      <circle cx="177.5" cy="41" r="3" fill="#F2C14E" stroke="none" />
+    </g>
+
+    <!-- Soft royal veil flowing behind head & shoulders -->
+    <path d="M 56 124 C 50 70, 82 44, 128 44 C 174 44, 206 70, 200 124 C 204 152, 196 172, 178 176 L 78 176 C 60 172, 52 152, 56 124 Z" fill="#F7ECE3" />
+    <path d="M 56 124 C 50 70, 82 44, 128 44 C 174 44, 206 70, 200 124 C 204 152, 196 172, 178 176 L 78 176 C 60 172, 52 152, 56 124 Z" fill="none" stroke="#F2C14E" stroke-width="4.5" /><path d="M 56 124 C 50 70, 82 44, 128 44 C 174 44, 206 70, 200 124 C 204 152, 196 172, 178 176 L 78 176 C 60 172, 52 152, 56 124 Z" fill="none" stroke="#4A2E1B" stroke-width="3.5" />
+
+    <!-- Back dark brown updo hair -->
+    <path d="M 66 118 C 62 72, 88 46, 128 46 C 168 46, 194 72, 190 118 C 194 142, 186 158, 172 164 L 84 164 C 70 158, 62 142, 66 118 Z" fill="#5D3D34" />
+
+    <!-- Body: Regal mulberry-rose & peacock-teal gown -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#AA6F8E" />
+    <!-- Peacock teal central panel -->
+    <path d="M 102 162 L 154 162 L 158 230 L 98 230 Z" fill="#5FA09E" />
+    <line x1="102" y1="162" x2="98" y2="230" stroke="#F2C14E" stroke-width="2.8" />
+    <line x1="154" y1="162" x2="158" y2="230" stroke="#F2C14E" stroke-width="2.8" />
+    <!-- Gold draped shoulders -->
+    <path d="M 52 198 C 52 170, 74 154, 98 158 C 94 176, 84 196, 52 198 Z" fill="#C48BA8" />
+    <path d="M 204 198 C 204 170, 182 154, 158 158 C 162 176, 172 196, 204 198 Z" fill="#C48BA8" />
+    <!-- Pearl & gold royal collar -->
+    <path d="M 92 156 Q 128 178 164 156" fill="none" stroke="#F2C14E" stroke-width="6" />
+    <circle cx="110" cy="164" r="3" fill="#FFF8EE" stroke="#4A2E1B" stroke-width="1.5" />
+    <circle cx="128" cy="167" r="3.6" fill="#FFF8EE" stroke="#4A2E1B" stroke-width="1.5" />
+    <circle cx="146" cy="164" r="3" fill="#FFF8EE" stroke="#4A2E1B" stroke-width="1.5" />
+
+    <!-- Peacock feather eye emblem on chest -->
+    <g transform="translate(128,197)">
+      <ellipse cx="0" cy="0" rx="10.5" ry="13.5" fill="#F2C14E" stroke="#4A2E1B" stroke-width="2.2" />
+      <ellipse cx="0" cy="0" rx="7" ry="9.5" fill="#77B8B2" stroke="none" />
+      <ellipse cx="0" cy="2" rx="4.2" ry="5.5" fill="#4B6FA3" stroke="none" />
+      <circle cx="-1" cy="0" r="1.6" fill="#FFF8EE" stroke="none" />
+    </g>
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FCD5B5" />
+
+    <!-- Hair bangs -->
+    <path d="M 74 110 C 72 70, 96 46, 128 46 C 160 46, 184 70, 182 110 C 172 96, 158 84, 144 82 C 134 79, 130 76, 128 73 C 126 76, 122 79, 112 82 C 98 84, 84 96, 74 110 Z" fill="#5D3D34" />
+    <path d="M 98 65 C 110 56, 126 54, 142 57" fill="none" stroke="#8C6255" stroke-width="3.2" stroke-linecap="round" />
+
+    <!-- Tall golden royal diadem (polos crown) -->
+    <path d="M 86 68 L 94 34 L 114 40 L 128 24 L 142 40 L 162 34 L 170 68 C 154 62, 102 62, 86 68 Z" fill="#F2C14E" />
+    <circle cx="128" cy="46" r="5" fill="#68A8A5" stroke="#4A2E1B" stroke-width="2" />
+    <circle cx="106" cy="52" r="3.2" fill="#FFF6EC" stroke="#4A2E1B" stroke-width="1.6" />
+    <circle cx="150" cy="52" r="3.2" fill="#FFF6EC" stroke="#4A2E1B" stroke-width="1.6" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <path d="M 101 109 L 97 107" fill="none" stroke="#4A2E1B" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 155 109 L 159 107" fill="none" stroke="#4A2E1B" stroke-width="2.2" stroke-linecap="round" />
+
+    <!-- Regal serene eyebrows -->
+    <path d="M 98 100 Q 106 96 113 100" fill="none" stroke="#53372D" stroke-width="2.5" stroke-linecap="round" />
+    <path d="M 158 100 Q 150 96 143 100" fill="none" stroke="#53372D" stroke-width="2.5" stroke-linecap="round" />
+
+    <!-- Graceful regal smile -->
+    <path d="M 121 128 Q 128 134 135 128" fill="none" stroke="#4A2E1B" stroke-width="2.6" stroke-linecap="round" />
+  </g>
 </svg>

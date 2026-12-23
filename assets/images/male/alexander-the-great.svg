@@ -1,32 +1,71 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-alex" cx="50%" cy="45%" r="65%">
-      <stop offset="0%" stop-color="#c99e67" />
-      <stop offset="100%" stop-color="#613d22" />
-    </radialGradient>
+    <g id="alexander-silhouette">
+      <path d="M 96 42 C 110 14, 158 16, 180 42 C 194 60, 198 84, 192 104 L 166 96 C 166 70, 148 48, 128 46 Z" />
+      <path d="M 70 118 C 66 64, 92 42, 128 42 C 164 42, 190 64, 186 118 C 186 136, 178 152, 168 158 L 88 158 C 78 152, 70 136, 70 118 Z" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+    <clipPath id="alexander-body-clip">
+      <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" />
+    </clipPath>
   </defs>
-  
-  <rect width="256" height="256" fill="url(#bg-alex)" />
-  
-  
-  <circle cx="128" cy="116" r="78" fill="none" stroke="#e8c264" stroke-width="3" opacity="0.85" />
 
-  
-  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#7d2525" stroke="#e8c264" stroke-width="4" />
-  
-  <path d="M90,178 L128,220 L166,178" fill="none" stroke="#e8c264" stroke-width="5" stroke-linejoin="round" />
-  
-  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
-  
-  <ellipse cx="128" cy="116" rx="32" ry="40" fill="#f4dfcc" />
-  
-  <path d="M92,122 C88,80 108,62 128,62 C148,62 168,80 164,122 C158,98 145,86 128,86 C111,86 98,98 92,122 Z" fill="#a87038" />
-  
-  <path d="M96,86 Q128,74 160,86" fill="none" stroke="#f0d065" stroke-width="5" stroke-linecap="round" />
-  <circle cx="128" cy="79" r="4.5" fill="#f0d065" />
-  
-  <line x1="108" y1="110" x2="120" y2="113" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
-  <line x1="148" y1="110" x2="136" y2="113" stroke="#3d2c24" stroke-width="3" stroke-linecap="round" />
-  
-  <path d="M120,136 L136,136" fill="none" stroke="#7d4a44" stroke-width="2.8" stroke-linecap="round" />
+  <!-- Soft white sticker border matching joan-of-arc.svg -->
+  <use href="#alexander-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Main illustration group -->
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M 152 46 C 178 52, 198 76, 190 108 C 180 102, 170 98, 164 92 C 166 72, 158 58, 146 50 Z" fill="#C4504A" />
+
+    <!-- Greek armor torso (cleanly clipped!) -->
+    <g clip-path="url(#alexander-body-clip)">
+      <rect x="48" y="154" width="160" height="82" fill="#E3BC62" stroke="none" />
+      <path d="M 76 160 L 100 160 L 104 202 L 80 198 Z" fill="#F0CF7F" />
+      <path d="M 180 160 L 156 160 L 152 202 L 176 198 Z" fill="#F0CF7F" />
+      <!-- Royal crimson chlamys cloak -->
+      <path d="M 48 168 C 64 156, 86 154, 108 158 C 132 166, 168 176, 206 192 L 206 234 L 122 234 C 96 212, 72 198, 48 198 Z" fill="#D4625A" />
+      <path d="M 60 192 C 88 196, 114 210, 134 232" fill="none" stroke="#F0CF7F" stroke-width="3.2" />
+      <path d="M 106 174 C 134 186, 162 202, 188 220" fill="none" stroke="#B54A43" stroke-width="2.6" stroke-linecap="round" />
+    </g>
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" />
+
+    <!-- Golden shoulder clasp fibula & soft steel neck armor -->
+    <circle cx="96" cy="172" r="9" fill="#F2CD72" />
+    <circle cx="96" cy="172" r="4" fill="#D9A441" stroke="none" />
+    <path d="M 94 152 C 94 146, 162 146, 162 152 L 164 166 C 164 172, 92 172, 92 166 Z" fill="#CFD8E3" />
+
+    <!-- Golden-brown curls peeking gently beside helmet -->
+    <path d="M 74 114 C 68 128, 72 144, 84 152 C 86 144, 88 136, 86 124 Z" fill="#9E6A3A" />
+    <path d="M 182 114 C 188 128, 184 144, 172 152 C 170 144, 168 136, 170 124 Z" fill="#9E6A3A" />
+
+    <ellipse cx="128" cy="116" rx="46" ry="42" fill="#FAD0AC" />
+
+    <!-- Sweeping Crest Plume -->
+    <path d="M 94 46 C 102 18, 152 16, 174 42 C 162 42, 146 42, 128 48 C 114 48, 102 48, 94 46 Z" fill="#D4625A" />
+    <path d="M 110 34 C 126 26, 146 26, 160 36" fill="none" stroke="#EA8B84" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M 114 44 L 142 44 L 140 53 L 116 53 Z" fill="#E3BC62" />
+
+    <!-- Small curls peeking cleanly right beneath the helmet edge -->
+    <path d="M 88 84 C 94 94, 106 94, 114 87 L 114 82 L 88 82 Z" fill="#9E6A3A" />
+    <path d="M 168 84 C 162 94, 150 94, 142 87 L 142 82 L 168 82 Z" fill="#9E6A3A" />
+
+    <!-- Classical Bronze/Golden Helmet Dome -->
+    <path d="M 74 114 C 72 68, 96 46, 128 46 C 160 46, 184 68, 182 114 L 174 116 C 174 96, 166 86, 150 84 C 140 84, 132 90, 128 96 C 124 90, 116 84, 106 84 C 90 86, 82 96, 82 116 Z" fill="#E8C468" />
+    <path d="M 74 106 C 72 122, 76 138, 92 146 C 92 134, 88 122, 84 108 Z" fill="#DFB552" />
+    <path d="M 182 106 C 184 122, 180 138, 164 146 C 164 134, 168 122, 172 108 Z" fill="#DFB552" />
+    <path d="M 80 88 C 94 76, 114 78, 128 88 C 142 78, 162 76, 176 88" fill="none" stroke="#B88B35" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 96 66 C 106 56, 124 54, 138 56" fill="none" stroke="#F9E3A2" stroke-width="3.8" stroke-linecap="round" />
+
+    <!-- Blush -->
+    <ellipse cx="98" cy="129" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <ellipse cx="158" cy="129" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <!-- Eyes -->
+    <ellipse cx="108" cy="117" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="106" cy="114.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="148" cy="117" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="146" cy="114.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <path d="M 99 104 L 114 107" fill="none" stroke="#6E4926" stroke-width="2.8" stroke-linecap="round" />
+    <path d="M 157 104 L 142 107" fill="none" stroke="#6E4926" stroke-width="2.8" stroke-linecap="round" />
+    <path d="M 120 131 Q 128 138 136 131" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+  </g>
 </svg>

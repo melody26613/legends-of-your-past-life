@@ -1,12 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-  <defs><radialGradient id="bgTeresa" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f7f4ec"/><stop offset="100%" stop-color="#5d8aa8"/></radialGradient></defs>
-  <rect width="240" height="240" fill="url(#bgTeresa)"/>
-  <path d="M52 226 C58 176 84 158 120 158 C156 158 182 176 188 226 Z" fill="#f7f6f2" stroke="#1e5aa8" stroke-width="5"/>
-  <path d="M74 176 L166 176" stroke="#1e5aa8" stroke-width="6"/>
-  <path d="M78 116 C78 68 96 52 120 52 C144 52 162 68 162 116 L166 170 L74 170 Z" fill="#f8f7f3"/>
-  <path d="M84 68 Q120 54 156 68" fill="none" stroke="#1e5aa8" stroke-width="6"/>
-  <path d="M84 78 Q120 64 156 78" fill="none" stroke="#1e5aa8" stroke-width="2.5"/>
-  <path d="M92 108 C92 84 104 74 120 74 C136 74 148 84 148 108 C148 132 136 146 120 146 C104 146 92 132 92 108 Z" fill="#e6be9a"/>
-  <path d="M104 108 Q109 105 114 108 M126 108 Q131 105 136 108" fill="none" stroke="#3c2c22" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M113 128 Q120 133 127 128" fill="none" stroke="#7d4e42" stroke-width="2.3" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <g id="teresa-silhouette">
+      <path d="M 58 118 C 56 62, 86 38, 128 38 C 170 38, 200 62, 198 118 C 202 146, 198 166, 192 178 L 64 178 C 58 166, 54 146, 58 118 Z" />
+      <path d="M 52 198 C 52 170, 72 154, 98 152 L 158 152 C 184 154, 204 170, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+  </defs>
+
+  <use href="#teresa-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Iconic white cotton sari veil back -->
+    <path d="M 58 122 C 56 64, 86 40, 128 40 C 170 40, 200 64, 198 122 L 202 184 L 54 184 Z" fill="#FAF8F4" />
+
+    <!-- Draped matching white cotton sari torso -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#FAF8F4" />
+
+    <!-- Gentle soft sari folds -->
+    <path d="M 60 198 Q 118 220 198 192" fill="none" stroke="#E0DCD4" stroke-width="2.6" />
+    <path d="M 58 178 Q 124 206 196 174" fill="none" stroke="#E0DCD4" stroke-width="2.4" />
+
+    <!-- Signature THREE soft cobalt-blue border stripes sweeping across chest sari -->
+    <path d="M 86 159 C 108 186, 146 211, 200 204" fill="none" stroke="#5E88BE" stroke-width="5.5" stroke-linecap="butt" />
+    <path d="M 75 162 C 98 193, 140 221, 199 214" fill="none" stroke="#5E88BE" stroke-width="2.4" stroke-linecap="butt" />
+    <path d="M 67 169 C 90 201, 134 227, 193 223" fill="none" stroke="#5E88BE" stroke-width="2.4" stroke-linecap="butt" />
+
+    <!-- Clean rounded torso outer border re-stroke -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" stroke="#4A2E1B" stroke-width="3.5" />
+
+    <!-- Humble tiny silver cross pinned on left shoulder -->
+    <g transform="translate(86 184)">
+      <line x1="0" y1="-7" x2="0" y2="7" stroke="#8F9BA6" stroke-width="3" />
+      <line x1="-5" y1="-2" x2="5" y2="-2" stroke="#8F9BA6" stroke-width="3" />
+    </g>
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="46" ry="44" fill="#E6B894" />
+
+    <!-- Draped white sari veil framing her face (front rim) -->
+    <path d="M 66 116 C 64 68, 92 42, 128 42 C 164 42, 192 68, 190 116 L 182 118 C 178 86, 158 70, 128 70 C 98 70, 78 86, 74 118 Z" fill="#FAF8F4" stroke="none" />
+    <!-- Iconic THREE blue stripes curving cleanly inside the forehead veil edge! -->
+    <path d="M 69 112 C 72 70, 96 50, 128 50 C 160 50, 184 70, 187 112" fill="none" stroke="#5E88BE" stroke-width="5" stroke-linecap="butt" />
+    <path d="M 74 114 C 78 76, 100 58, 128 58 C 156 58, 178 76, 182 114" fill="none" stroke="#5E88BE" stroke-width="2.2" stroke-linecap="butt" />
+    <path d="M 78 116 C 82 82, 102 64, 128 64 C 154 64, 174 82, 178 116" fill="none" stroke="#5E88BE" stroke-width="2.2" stroke-linecap="butt" />
+    <!-- Crisp inner & outer veil brown outlines -->
+    <path d="M 58 122 C 56 64, 86 40, 128 40 C 170 40, 200 64, 198 122" fill="none" stroke="#4A2E1B" stroke-width="3.5" />
+    <path d="M 80 118 C 80 86, 100 70, 128 70 C 156 70, 176 86, 176 118" fill="none" stroke="#4A2E1B" stroke-width="3.5" />
+
+    <!-- Warm gentle rosy cheeks -->
+    <ellipse cx="97" cy="126" rx="8" ry="5" fill="#E6978D" stroke="none" opacity="0.78" />
+    <ellipse cx="159" cy="126" rx="8" ry="5" fill="#E6978D" stroke="none" opacity="0.78" />
+
+    <!-- Sweet gentle elder laugh lines -->
+    <path d="M 105 128 Q 108 134 114 132" fill="none" stroke="#C59370" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M 151 128 Q 148 134 142 132" fill="none" stroke="#C59370" stroke-width="1.8" stroke-linecap="round" />
+
+    <!-- Compassionate loving eyes -->
+    <ellipse cx="107" cy="114" rx="5.2" ry="6.6" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.2" ry="6.6" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Kindly gently sloping eyebrows -->
+    <path d="M 98 102 Q 106 98 114 100" fill="none" stroke="#6E5B4D" stroke-width="2.4" stroke-linecap="round" />
+    <path d="M 142 100 Q 150 98 158 102" fill="none" stroke="#6E5B4D" stroke-width="2.4" stroke-linecap="round" />
+
+    <!-- Loving serene smile -->
+    <path d="M 119 128 Q 128 136 137 128" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+  </g>
 </svg>

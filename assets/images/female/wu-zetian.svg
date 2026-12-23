@@ -1,32 +1,228 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bgWu" cx="50%" cy="40%" r="65%">
-      <stop offset="0%" stop-color="#f7e6c9"/>
-      <stop offset="100%" stop-color="#9e3939"/>
-    </radialGradient>
+    <!-- 帝袍裁切範圍（讓內部中幅色塊與金邊不壓過深咖啡色外框） -->
+    <clipPath id="robe-clip">
+      <path d="M 78 164 L 178 164 C 192 164, 202 178, 202 200 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 200 C 54 178, 64 164, 78 164 Z" />
+    </clipPath>
+
+    <!-- 白色貼紙外框剪影 -->
+    <g id="wu-silhouette">
+      <!-- 左右古典花釵步搖 -->
+      <circle cx="71" cy="40" r="10.5" />
+      <circle cx="185" cy="40" r="10.5" />
+      <path d="M 68 38 L 106 58 L 101 66 L 63 46 Z" />
+      <path d="M 188 38 L 150 58 L 155 66 L 193 46 Z" />
+      <!-- 唐代高雲髻 -->
+      <path d="M 90 66 C 86 46, 98 34, 113 36 C 118 25, 138 25, 143 36 C 158 34, 170 46, 166 66 Z" />
+      <!-- 頭頂金鳳祥雲冠頂 -->
+      <path d="M 93 58 C 91 42, 107 40, 118 46 C 122 29, 134 29, 138 46 C 149 40, 165 42, 163 58 Z" />
+      <!-- 抱面雲鬢髮型 -->
+      <path d="M 62 128 C 54 84, 80 54, 128 54 C 176 54, 202 84, 194 128 C 198 150, 190 164, 176 170 L 80 170 C 66 164, 58 150, 62 128 Z" />
+      <!-- 珍珠步搖流蘇輪廓 -->
+      <path d="M 74 82 L 88 82 L 87 120 L 75 120 Z" />
+      <path d="M 168 82 L 182 82 L 181 120 L 169 120 Z" />
+      <!-- 肩部披帛與半身帝袍 -->
+      <path d="M 50 202 C 50 176, 72 162, 98 160 L 158 160 C 184 162, 206 176, 206 202 L 206 216 C 206 226, 198 232, 188 232 L 68 232 C 58 232, 50 226, 50 216 Z" />
+    </g>
   </defs>
-  <rect width="240" height="240" fill="url(#bgWu)"/>
-  <!-- Imperial seal ring -->
-  <circle cx="120" cy="112" r="76" fill="none" stroke="#e6c16b" stroke-width="3" opacity="0.85"/>
-  <!-- Tang Dynasty imperial robe -->
-  <path d="M46 226 C54 176 82 158 120 158 C158 158 186 176 194 226 Z" fill="#8b1d28" stroke="#e2ba5f" stroke-width="3"/>
-  <path d="M90 162 L120 212 L150 162" fill="none" stroke="#e2ba5f" stroke-width="5"/>
-  <path d="M102 164 L120 194 L138 164" fill="#d9a848" opacity="0.85"/>
-  <!-- Neck & Face -->
-  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
-  <path d="M90 106 C90 78 103 65 120 65 C137 65 150 78 150 106 C150 131 137 146 120 146 C103 146 90 131 90 106 Z" fill="#f7dcc7"/>
-  <!-- Tang high chignon & phoenix crown -->
-  <path d="M84 114 C82 78 96 56 120 56 C144 56 158 78 156 114 C150 96 138 86 120 86 C102 86 90 96 84 114 Z" fill="#1d181a"/>
-  <ellipse cx="120" cy="52" rx="22" ry="18" fill="#1d181a"/>
-  <!-- Gold phoenix hairpins -->
-  <path d="M96 58 L144 58" stroke="#eab94b" stroke-width="5" stroke-linecap="round"/>
-  <circle cx="120" cy="48" r="7" fill="#eab94b"/>
-  <path d="M82 70 L66 64 M158 70 L174 64" stroke="#eab94b" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="65" cy="64" r="3" fill="#c92e3a"/>
-  <circle cx="175" cy="64" r="3" fill="#c92e3a"/>
-  <!-- Huadian forehead ornament & calm sovereign gaze -->
-  <path d="M120 84 L123 89 L120 93 L117 89 Z" fill="#b9232c"/>
-  <path d="M102 105 Q108 102 114 105" fill="none" stroke="#241b1c" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M126 105 Q132 102 138 105" fill="none" stroke="#241b1c" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M114 126 Q120 129 126 126" fill="none" stroke="#b3313b" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- 白色貼紙描邊（延續參考圖可愛貼紙感） -->
+  <use href="#wu-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- 主要角色圖層：統一溫暖深咖啡色 #4A2E1B、stroke-width 3.5 -->
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+
+    <!-- 1. 左右對稱金步搖花釵（位於高髻後方） -->
+    <g id="hairpins">
+      <!-- 左簪柄 -->
+      <line x1="106" y1="60" x2="75" y2="42" stroke="#4A2E1B" stroke-width="7.5" stroke-linecap="round" />
+      <line x1="106" y1="60" x2="75" y2="42" stroke="#ECC565" stroke-width="3" stroke-linecap="round" />
+      <!-- 右簪柄 -->
+      <line x1="150" y1="60" x2="181" y2="42" stroke="#4A2E1B" stroke-width="7.5" stroke-linecap="round" />
+      <line x1="150" y1="60" x2="181" y2="42" stroke="#ECC565" stroke-width="3" stroke-linecap="round" />
+
+      <!-- 左牡丹花釵 -->
+      <g transform="translate(71, 40)">
+        <circle cx="0" cy="-4.8" r="4.2" fill="#E89085" />
+        <circle cx="4.6" cy="-1.5" r="4.2" fill="#E89085" />
+        <circle cx="2.9" cy="3.9" r="4.2" fill="#E89085" />
+        <circle cx="-2.9" cy="3.9" r="4.2" fill="#E89085" />
+        <circle cx="-4.6" cy="-1.5" r="4.2" fill="#E89085" />
+        <circle cx="0" cy="-4.8" r="3.4" fill="#E89085" stroke="none" />
+        <circle cx="4.6" cy="-1.5" r="3.4" fill="#E89085" stroke="none" />
+        <circle cx="2.9" cy="3.9" r="3.4" fill="#E89085" stroke="none" />
+        <circle cx="-2.9" cy="3.9" r="3.4" fill="#E89085" stroke="none" />
+        <circle cx="-4.6" cy="-1.5" r="3.4" fill="#E89085" stroke="none" />
+        <circle cx="0" cy="0" r="3.2" fill="#F5D680" stroke="#4A2E1B" stroke-width="2" />
+      </g>
+
+      <!-- 右牡丹花釵 -->
+      <g transform="translate(185, 40)">
+        <circle cx="0" cy="-4.8" r="4.2" fill="#E89085" />
+        <circle cx="4.6" cy="-1.5" r="4.2" fill="#E89085" />
+        <circle cx="2.9" cy="3.9" r="4.2" fill="#E89085" />
+        <circle cx="-2.9" cy="3.9" r="4.2" fill="#E89085" />
+        <circle cx="-4.6" cy="-1.5" r="4.2" fill="#E89085" />
+        <circle cx="0" cy="-4.8" r="3.4" fill="#E89085" stroke="none" />
+        <circle cx="4.6" cy="-1.5" r="3.4" fill="#E89085" stroke="none" />
+        <circle cx="2.9" cy="3.9" r="3.4" fill="#E89085" stroke="none" />
+        <circle cx="-2.9" cy="3.9" r="3.4" fill="#E89085" stroke="none" />
+        <circle cx="-4.6" cy="-1.5" r="3.4" fill="#E89085" stroke="none" />
+        <circle cx="0" cy="0" r="3.2" fill="#F5D680" stroke="#4A2E1B" stroke-width="2" />
+      </g>
+    </g>
+
+    <!-- 2. 唐代高雲髻與抱面雲鬢 -->
+    <g id="hair-back">
+      <!-- 高雲髻（圓潤柔和三朵雲型高髻） -->
+      <path d="M 91 68 C 87 48, 99 34, 114 37 C 119 26, 137 26, 142 37 C 157 34, 169 48, 165 68 Z" fill="#664D43" />
+      <!-- 高髻柔光 -->
+      <path d="M 102 45 Q 109 40 116 43" fill="none" stroke="#8F7265" stroke-width="2.6" />
+      <path d="M 140 43 Q 147 40 154 45" fill="none" stroke="#8F7265" stroke-width="2.6" />
+      <!-- 抱面雲鬢 -->
+      <path d="M 63 128 C 56 84, 82 56, 128 56 C 174 56, 200 84, 193 128 C 197 149, 190 164, 175 169 L 81 169 C 66 164, 59 149, 63 128 Z" fill="#664D43" />
+    </g>
+
+    <!-- 3. 唐代大袖鳳袍主體（柔和朱砂珊瑚紅） -->
+    <g id="robe-body">
+      <!-- 帝袍內部填色與中幅細節（使用 clipPath 確保底邊與圓角外框整潔無缺口） -->
+      <g clip-path="url(#robe-clip)">
+        <rect x="48" y="160" width="160" height="74" fill="#CF6E5E" stroke="none" />
+        <!-- 帝袍中幅柔暗層次 -->
+        <path d="M 97 170 L 159 170 L 166 232 L 90 232 Z" fill="#C25E4E" stroke="none" />
+        <!-- 帝袍金色豎向滾邊（呼應參考圖前襟金邊） -->
+        <line x1="97" y1="180" x2="91" y2="231" stroke="#ECC565" stroke-width="2.6" />
+        <line x1="159" y1="180" x2="165" y2="231" stroke="#ECC565" stroke-width="2.6" />
+      </g>
+      <!-- 統一乾淨的帝袍外框 -->
+      <path d="M 78 164 L 178 164 C 192 164, 202 178, 202 200 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 200 C 54 178, 64 164, 78 164 Z" fill="none" />
+
+      <!-- 內層柔白交領中衣 -->
+      <path d="M 99 160 L 157 160 L 134 189 Q 128 194 122 189 Z" fill="#FCF4E4" />
+
+      <!-- 漢唐傳統右衽交領（左襟壓右襟，正面呈 y 字） -->
+      <!-- 右襟（下方） -->
+      <path d="M 155 159 L 164 167 L 132 191 L 123 185 Z" fill="#ECC565" />
+      <!-- 左襟（上方壓過右襟，收口圓潤柔和） -->
+      <path d="M 101 159 L 92 167 L 131 196 C 134 198, 138 197, 139 194 L 141 191 Z" fill="#ECC565" />
+      <!-- 領襟內部柔和絲綢高光 -->
+      <path d="M 98 164 L 135 192" fill="none" stroke="#F8E4A8" stroke-width="1.6" />
+
+      <!-- 胸前中央：柔和帝王牡丹團花徽飾（象徵洛陽牡丹與祥雲） -->
+      <g transform="translate(128, 210)">
+        <!-- 左右纖細柔和祥雲尾飾 -->
+        <path d="M -15 2 C -19 2, -21 -1, -24 0 C -27 1, -27 5, -23 5 C -19 5, -17 4, -15 2 Z" fill="#F2CF78" stroke="#C89B3D" stroke-width="1.3" />
+        <path d="M 15 2 C 19 2, 21 -1, 24 0 C 27 1, 27 5, 23 5 C 19 5, 17 4, 15 2 Z" fill="#F2CF78" stroke="#C89B3D" stroke-width="1.3" />
+        <!-- 金色五瓣圓潤牡丹 -->
+        <circle cx="0" cy="-6.2" r="5" fill="#F2CF78" stroke="#C89B3D" stroke-width="1.4" />
+        <circle cx="5.9" cy="-1.9" r="5" fill="#F2CF78" stroke="#C89B3D" stroke-width="1.4" />
+        <circle cx="3.6" cy="5.0" r="5" fill="#F2CF78" stroke="#C89B3D" stroke-width="1.4" />
+        <circle cx="-3.6" cy="5.0" r="5" fill="#F2CF78" stroke="#C89B3D" stroke-width="1.4" />
+        <circle cx="-5.9" cy="-1.9" r="5" fill="#F2CF78" stroke="#C89B3D" stroke-width="1.4" />
+        <circle cx="0" cy="0" r="5.5" fill="#F2CF78" stroke="none" />
+        <!-- 中央翠玉花蕊 -->
+        <circle cx="0" cy="0" r="3.9" fill="#91BCA6" stroke="#4A2E1B" stroke-width="1.6" />
+        <circle cx="-1.1" cy="-1.1" r="1.2" fill="#C4DFD0" stroke="none" />
+      </g>
+
+      <!-- 雙肩柔和香檳金披帛（呼應參考圖圓潤護肩輪廓） -->
+      <path d="M 52 202 C 50 174, 72 158, 99 162 C 97 180, 86 198, 52 202 Z" fill="#F5DEAA" />
+      <path d="M 57 186 C 72 182, 86 176, 95 168" fill="none" stroke="#D8B364" stroke-width="2.4" />
+
+      <path d="M 204 202 C 206 174, 184 158, 157 162 C 159 180, 170 198, 204 202 Z" fill="#F5DEAA" />
+      <path d="M 199 186 C 184 182, 170 176, 161 168" fill="none" stroke="#D8B364" stroke-width="2.4" />
+    </g>
+
+    <!-- 4. 臉部輪廓與溫柔五官 -->
+    <g id="face">
+      <ellipse cx="128" cy="124" rx="46" ry="40" fill="#FCE0C8" />
+
+      <!-- 柔和中分雲鬢瀏海（露出額心花鈿） -->
+      <path d="M 128 72 C 118 89, 100 96, 80 112 C 77 92, 88 70, 128 68 Z" fill="#664D43" />
+      <path d="M 128 72 C 138 89, 156 96, 176 112 C 179 92, 168 70, 128 68 Z" fill="#664D43" />
+      <!-- 瀏海柔光弧線 -->
+      <path d="M 96 86 Q 108 79 118 76" fill="none" stroke="#8F7265" stroke-width="2.4" />
+      <path d="M 160 86 Q 148 79 138 76" fill="none" stroke="#8F7265" stroke-width="2.4" />
+
+      <!-- 唐代額心三瓣蓮花花鈿（武則天經典特徵） -->
+      <g transform="translate(128, 97) scale(1.08)" stroke="none">
+        <path d="M 0 -5.5 C -2.6 -2.2, -2.6 1.5, 0 3.2 C 2.6 1.5, 2.6 -2.2, 0 -5.5 Z" fill="#DE7062" />
+        <path d="M 0 2.5 C -3.8 1.2, -5.8 -1.4, -4.6 -3.3 C -2.8 -3.5, -1.3 -0.5, 0 2.5 Z" fill="#DE7062" />
+        <path d="M 0 2.5 C 3.8 1.2, 5.8 -1.4, 4.6 -3.3 C 2.8 -3.5, 1.3 -0.5, 0 2.5 Z" fill="#DE7062" />
+        <circle cx="0" cy="0.2" r="1.45" fill="#F6D884" />
+      </g>
+
+      <!-- 溫柔柳葉眉 -->
+      <path d="M 98 114 Q 107 107 116 111" fill="none" stroke="#5C3B28" stroke-width="2.4" />
+      <path d="M 158 114 Q 149 107 140 111" fill="none" stroke="#5C3B28" stroke-width="2.4" />
+
+      <!-- 柔和腮紅 -->
+      <ellipse cx="95" cy="137" rx="8" ry="4.6" fill="#F3A29E" stroke="none" opacity="0.72" />
+      <ellipse cx="161" cy="137" rx="8" ry="4.6" fill="#F3A29E" stroke="none" opacity="0.72" />
+
+      <!-- 圓潤可愛雙眼 -->
+      <ellipse cx="108" cy="126" rx="5.4" ry="6.7" fill="#4A2E1B" stroke="none" />
+      <circle cx="106" cy="123.5" r="2.2" fill="#FFFFFF" stroke="none" />
+      <circle cx="110" cy="129" r="0.9" fill="#FFFFFF" stroke="none" />
+
+      <ellipse cx="148" cy="126" rx="5.4" ry="6.7" fill="#4A2E1B" stroke="none" />
+      <circle cx="146" cy="123.5" r="2.2" fill="#FFFFFF" stroke="none" />
+      <circle cx="150" cy="129" r="0.9" fill="#FFFFFF" stroke="none" />
+
+      <!-- 點絳唇微韻與柔和微笑 -->
+      <ellipse cx="128" cy="143.5" rx="3.8" ry="1.6" fill="#DF7E74" stroke="none" opacity="0.48" />
+      <path d="M 121 139 Q 128 145 135 139" fill="none" stroke="#4A2E1B" stroke-width="2.5" />
+    </g>
+
+    <!-- 5. 古典中國風金鳳祥雲冠（非西式鋸齒王冠） -->
+    <g id="chinese-crown">
+      <!-- 對稱垂墜珍珠翠玉步搖流蘇（緊密銜接額冠兩端） -->
+      <g id="buyao-tassels">
+        <!-- 左流蘇 -->
+        <line x1="84" y1="78" x2="80.5" y2="112" stroke="#4A2E1B" stroke-width="2.4" />
+        <circle cx="82.5" cy="89" r="4.1" fill="#FFF8EB" stroke-width="2.6" />
+        <ellipse cx="81.2" cy="100.5" rx="4.3" ry="5.1" fill="#91BCA6" stroke-width="2.6" />
+        <circle cx="80.5" cy="111.5" r="3.4" fill="#E89085" stroke-width="2.4" />
+
+        <!-- 右流蘇 -->
+        <line x1="172" y1="78" x2="175.5" y2="112" stroke="#4A2E1B" stroke-width="2.4" />
+        <circle cx="173.5" cy="89" r="4.1" fill="#FFF8EB" stroke-width="2.6" />
+        <ellipse cx="174.8" cy="100.5" rx="4.3" ry="5.1" fill="#91BCA6" stroke-width="2.6" />
+        <circle cx="175.5" cy="111.5" r="3.4" fill="#E89085" stroke-width="2.4" />
+      </g>
+
+      <!-- 金鳳展開的柔和捲雲雙翼（優雅上捲鳳羽弧線） -->
+      <!-- 左翼 -->
+      <path d="M 123 62 C 107 62, 95 57, 94 47 C 93 40, 102 38, 107 44 C 110 48, 114 50, 122 50 Z" fill="#F2CF78" />
+      <path d="M 100 45 C 104 49, 111 52, 119 52" fill="none" stroke="#FAE4A2" stroke-width="1.6" />
+      <ellipse cx="105" cy="51.5" rx="4.2" ry="2.7" transform="rotate(18 105 51.5)" fill="#91BCA6" stroke="#4A2E1B" stroke-width="1.9" />
+      <!-- 右翼 -->
+      <path d="M 133 62 C 149 62, 161 57, 162 47 C 163 40, 154 38, 149 44 C 146 48, 142 50, 134 50 Z" fill="#F2CF78" />
+      <path d="M 156 45 C 152 49, 145 52, 137 52" fill="none" stroke="#FAE4A2" stroke-width="1.6" />
+      <ellipse cx="151" cy="51.5" rx="4.2" ry="2.7" transform="rotate(-18 151 51.5)" fill="#91BCA6" stroke="#4A2E1B" stroke-width="1.9" />
+
+      <!-- 祥雲弧形金額冠（包覆額際髮際線） -->
+      <path d="M 81 74 C 81 66, 90 61, 102 64 C 110 56, 146 56, 154 64 C 166 61, 175 66, 175 74 C 175 81, 165 82, 157 77 C 146 72, 138 77, 128 79 C 118 77, 110 72, 99 77 C 91 82, 81 81, 81 74 Z" fill="#F0CA6E" />
+      <!-- 額冠高光柔和弧線 -->
+      <path d="M 96 68 Q 128 60 160 68" fill="none" stroke="#FAE4A2" stroke-width="2" />
+
+      <!-- 鳳冠中央：古典如意蓮雲金飾（優雅對稱金羽紋理與朱紅頂珠） -->
+      <path d="M 121 62 C 119 54, 117 48, 122 42 C 125 38, 126.5 36, 128 36 C 129.5 36, 131 38, 134 42 C 139 48, 137 54, 135 62 Z" fill="#F2CF78" />
+      <!-- 古典對稱鳳羽刻紋 -->
+      <path d="M 128 41 L 128 58" fill="none" stroke="#C89B3D" stroke-width="1.8" />
+      <path d="M 123 48 C 124.5 51, 126 53, 128 54" fill="none" stroke="#C89B3D" stroke-width="1.6" />
+      <path d="M 133 48 C 131.5 51, 130 53, 128 54" fill="none" stroke="#C89B3D" stroke-width="1.6" />
+      <!-- 頂端圓潤朱紅珊瑚寶珠 -->
+      <circle cx="128" cy="34.5" r="4.1" fill="#E89085" />
+      <circle cx="126.6" cy="33.2" r="1.2" fill="#FAD1CC" stroke="none" />
+
+      <!-- 額冠鑲嵌寶石：溫潤中珠與兩側翠玉 -->
+      <ellipse cx="105" cy="70" rx="4.6" ry="3.6" fill="#91BCA6" stroke-width="2.4" />
+      <ellipse cx="151" cy="70" rx="4.6" ry="3.6" fill="#91BCA6" stroke-width="2.4" />
+      <circle cx="128" cy="69" r="5.2" fill="#FFF8EB" stroke-width="2.6" />
+      <!-- 額心小垂珠 -->
+      <circle cx="128" cy="80.5" r="3.4" fill="#FFF8EB" stroke-width="2.4" />
+    </g>
+
+  </g>
 </svg>

@@ -1,36 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-davinci" cx="50%" cy="45%" r="65%">
-      <stop offset="0%" stop-color="#d4be98" />
-      <stop offset="100%" stop-color="#6e5638" />
-    </radialGradient>
+    <g id="davinci-silhouette">
+      <path d="M 164 84 L 194 34 L 208 42 L 178 92 Z" />
+      <path d="M 60 116 C 54 64, 86 38, 128 38 C 170 38, 200 64, 194 116 C 202 138, 196 158, 178 164 L 78 164 C 60 158, 54 138, 60 116 Z" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+    <clipPath id="davinci-body-clip">
+      <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" />
+    </clipPath>
   </defs>
-  
-  <rect width="256" height="256" fill="url(#bg-davinci)" />
 
-  
-  <circle cx="128" cy="118" r="76" fill="none" stroke="#f0e4cd" stroke-width="1.8" opacity="0.55" />
-  <rect x="64" y="54" width="128" height="128" fill="none" stroke="#f0e4cd" stroke-width="1.4" opacity="0.4" />
+  <!-- Soft white sticker border matching joan-of-arc.svg -->
+  <use href="#davinci-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
 
-  
-  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#4f3730" />
-  <path d="M104,174 L128,214 L152,174" fill="none" stroke="#c9a55b" stroke-width="3.5" stroke-linejoin="round" />
-  
-  <rect x="116" y="150" width="24" height="28" rx="8" fill="#ebd2bd" />
-  
-  <path d="M88,118 C82,155 86,188 94,198 L162,198 C170,188 174,155 168,118 Z" fill="#e6e2dc" />
-  
-  <ellipse cx="128" cy="116" rx="31" ry="39" fill="#f4dfcc" />
-  
-  <path d="M97,118 C96,158 110,186 128,194 C146,186 160,158 159,118 C153,138 140,144 128,144 C116,144 103,138 97,118 Z" fill="#f0ede8" />
-  
-  <path d="M114,132 Q128,127 142,132" fill="none" stroke="#d9d5ce" stroke-width="4" stroke-linecap="round" />
-  
-  <path d="M92,88 Q128,60 164,88 L158,98 Q128,78 98,98 Z" fill="#732e2e" />
-  <path d="M96,86 C100,66 156,66 160,86 Z" fill="#8c3b3b" />
-  
-  <path d="M108,111 Q115,107 121,111" fill="none" stroke="#3d2c24" stroke-width="2.8" stroke-linecap="round" />
-  <path d="M135,111 Q142,107 148,111" fill="none" stroke="#3d2c24" stroke-width="2.8" stroke-linecap="round" />
-  
-  <path d="M121,134 Q128,138 135,134" fill="none" stroke="#8a5a52" stroke-width="2.2" stroke-linecap="round" />
+  <!-- Main illustration group -->
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <g transform="rotate(32 184 76)">
+      <rect x="179" y="54" width="10" height="72" rx="4" fill="#9E6E47" />
+      <rect x="178" y="46" width="12" height="12" rx="2" fill="#CFD8E3" />
+      <path d="M 178 46 C 176 34, 180 28, 184 22 C 188 28, 192 34, 190 46 Z" fill="#F2E4C6" />
+      <path d="M 179 38 C 180 30, 182 26, 184 22 C 186 26, 188 30, 189 38 Q 184 42 179 38 Z" fill="#6BAAD4" stroke="none" />
+    </g>
+
+    <g clip-path="url(#davinci-body-clip)">
+      <rect x="48" y="154" width="160" height="82" fill="#B5584B" stroke="none" />
+      <path d="M 102 158 L 154 158 L 140 232 L 116 232 Z" fill="#FAF0DC" />
+      <path d="M 78 160 L 106 160 L 124 232 L 92 232 Z" fill="#8C4136" />
+      <path d="M 178 160 L 150 160 L 132 232 L 164 232 Z" fill="#8C4136" />
+      <path d="M 104 160 L 120 228 M 152 160 L 136 228" fill="none" stroke="#E6C27A" stroke-width="2.6" />
+    </g>
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" />
+
+    <path d="M 64 114 C 54 78, 86 46, 128 46 C 170 46, 202 78, 192 114 C 202 138, 194 160, 174 166 L 82 166 C 62 160, 54 138, 64 114 Z" fill="#E8E3DC" />
+    <path d="M 72 118 C 66 130, 68 144, 76 154 M 184 118 C 190 130, 188 144, 180 154" fill="none" stroke="#C7C0B6" stroke-width="2.5" stroke-linecap="round" />
+
+    <ellipse cx="128" cy="112" rx="46" ry="42" fill="#FCD5B5" />
+    <path d="M 80 112 C 74 138, 86 162, 108 168 C 118 176, 138 176, 148 168 C 170 162, 182 138, 176 112 C 172 124, 166 134, 152 134 C 142 126, 134 128, 128 128 C 122 128, 114 126, 104 134 C 90 134, 84 124, 80 112 Z" fill="#F2EFEA" />
+    <path d="M 102 152 C 112 160, 122 162, 128 158 C 134 162, 144 160, 154 152" fill="none" stroke="#CEC7BC" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 128 124 C 116 122, 106 128, 104 136 C 114 134, 122 132, 128 130 C 134 132, 142 134, 152 136 C 150 128, 140 122, 128 124 Z" fill="#E8E3DC" />
+    <path d="M 74 96 C 72 80, 94 64, 128 64 C 162 64, 184 80, 182 96 C 170 88, 154 80, 128 78 C 102 80, 86 88, 74 96 Z" fill="#E8E3DC" />
+
+    <path d="M 68 78 C 60 54, 92 38, 130 38 C 168 38, 198 52, 188 74 C 174 80, 146 76, 128 72 C 108 76, 82 82, 68 78 Z" fill="#685A6E" />
+    <path d="M 76 74 C 98 62, 152 60, 180 72" fill="none" stroke="#4F4254" stroke-width="2.5" />
+    <path d="M 96 52 C 112 46, 132 45, 148 48" fill="none" stroke="#8F7E96" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="122" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.7" />
+    <ellipse cx="160" cy="122" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.7" />
+    <!-- Eyes -->
+    <ellipse cx="107" cy="110" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="107.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="110" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="107.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <path d="M 96 98 Q 107 93 116 98" fill="none" stroke="#E0DBD3" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M 96 98 Q 107 93 116 98" fill="none" stroke="#4A2E1B" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M 140 98 Q 149 93 160 98" fill="none" stroke="#E0DBD3" stroke-width="4.5" stroke-linecap="round" />
+    <path d="M 140 98 Q 149 93 160 98" fill="none" stroke="#4A2E1B" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M 122 137 Q 128 142 134 137" fill="none" stroke="#4A2E1B" stroke-width="2.6" stroke-linecap="round" />
+  </g>
 </svg>

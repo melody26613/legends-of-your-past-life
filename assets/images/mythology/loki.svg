@@ -1,27 +1,73 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-loki" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#5C8A75" />
-      <stop offset="55%" stop-color="#2B4D3E" />
-      <stop offset="100%" stop-color="#11241C" />
-    </radialGradient>
+    <g id="loki-silhouette">
+      <path d="M 92 78 C 70 50, 74 22, 96 16 C 98 34, 100 54, 112 68 Z" />
+      <path d="M 164 78 C 186 50, 182 22, 160 16 C 158 34, 156 54, 144 68 Z" />
+      <circle cx="206" cy="126" r="14" />
+      <path d="M 62 118 C 56 66, 86 40, 128 40 C 170 40, 200 66, 194 118 C 198 142, 192 158, 178 164 L 78 164 C 64 158, 58 142, 62 118 Z" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
   </defs>
-  <rect width="256" height="256" fill="url(#bg-loki)" />
-  
-  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#1E4032" stroke="#D9B352" stroke-width="4" />
-  <path d="M98 168 L128 214 L158 168" fill="none" stroke="#D9B352" stroke-width="6" />
-  
-  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F0CEB4" />
-  
-  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F5D6BE" />
-  
-  <path d="M88 124 C84 74, 172 74, 168 124 C162 96, 94 96, 88 124 Z" fill="#1A1C1A" />
-  
-  <path d="M92 92 Q128 80 164 92" fill="none" stroke="#D9B352" stroke-width="6" stroke-linecap="round" />
-  <path d="M108 86 C94 64, 86 40, 102 34 C98 50, 106 68, 120 82 Z" fill="#D9B352" stroke="#856822" stroke-width="2" />
-  <path d="M148 86 C162 64, 170 40, 154 34 C158 50, 150 68, 136 82 Z" fill="#D9B352" stroke="#856822" stroke-width="2" />
-  
-  <path d="M108 112 Q115 107 122 112" fill="none" stroke="#242926" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M134 112 Q141 107 148 112" fill="none" stroke="#242926" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M118 135 Q130 142 138 131" fill="none" stroke="#8C433B" stroke-width="3.2" stroke-linecap="round" />
+
+  <use href="#loki-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Cute little playful magic flame floating on right -->
+    <g transform="translate(206, 128)">
+      <path d="M 0 -16 C 8 -8, 12 -2, 10 6 C 8 12, 4 14, 0 14 C -6 14, -10 10, -10 4 C -10 -4, -4 -8, 0 -16 Z" fill="#F29559" />
+      <path d="M 0 -7 C 4 -2, 6 2, 4 7 C 2 10, -2 10, -4 7 C -6 3, -3 -2, 0 -7 Z" fill="#FCE28B" stroke="none" />
+    </g>
+
+    <!-- Back warm copper-ginger hair -->
+    <path d="M 62 118 C 56 68, 86 42, 128 42 C 170 42, 200 68, 194 118 C 198 142, 190 158, 174 164 L 82 164 C 66 158, 58 142, 62 118 Z" fill="#BE6040" />
+
+    <!-- Body: Soft forest-emerald & sage Norse tunic -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#5F8E75" />
+    <!-- Dark leather/bronze central vest trim -->
+    <path d="M 102 160 L 154 160 L 158 230 L 98 230 Z" fill="#466B58" />
+    <line x1="102" y1="160" x2="98" y2="230" stroke="#F2C14E" stroke-width="2.8" />
+    <line x1="154" y1="160" x2="158" y2="230" stroke="#F2C14E" stroke-width="2.8" />
+    <!-- Draped cloak shoulders -->
+    <path d="M 54 198 C 54 170, 74 156, 98 158 C 94 176, 84 196, 54 198 Z" fill="#82AE94" />
+    <path d="M 202 198 C 202 170, 182 156, 158 158 C 162 176, 172 196, 202 198 Z" fill="#82AE94" />
+    <!-- Golden Norse clasp collar -->
+    <path d="M 92 156 L 128 172 L 164 156" fill="none" stroke="#F2C14E" stroke-width="5.5" />
+    <!-- Subtle Norse diamond/flame emblem -->
+    <path d="M 128 186 L 138 200 L 128 214 L 118 200 Z" fill="#F2C14E" stroke="#4A2E1B" stroke-width="2.2" />
+    <circle cx="128" cy="200" r="3.8" fill="#5F8E75" stroke="none" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FCD5B5" />
+
+    <!-- Hair bangs -->
+    <path d="M 74 110 C 72 70, 96 46, 128 46 C 160 46, 184 70, 182 110 C 172 96, 160 82, 146 82 C 138 92, 124 90, 114 78 C 102 90, 88 98, 74 110 Z" fill="#BE6040" />
+    <path d="M 96 66 C 108 56, 126 54, 142 58" fill="none" stroke="#E08B6C" stroke-width="3.5" stroke-linecap="round" />
+
+    <!-- Iconic gracefully sweeping golden horned circlet -->
+    <path d="M 78 82 Q 128 66 178 82" fill="none" stroke="#F2C14E" stroke-width="6.5" stroke-linecap="round" />
+    <path d="M 78 82 Q 128 66 178 82" fill="none" stroke="#4A2E1B" stroke-width="2" />
+    <!-- Left sweeping horn -->
+    <path d="M 92 78 C 72 56, 72 28, 96 16 C 92 34, 96 54, 110 70 Z" fill="#F2C14E" />
+    <!-- Right sweeping horn -->
+    <path d="M 164 78 C 184 56, 184 28, 160 16 C 164 34, 160 54, 146 70 Z" fill="#F2C14E" />
+    <!-- Emerald gem center -->
+    <path d="M 128 66 L 133 74 L 128 82 L 123 74 Z" fill="#68A88D" stroke="#4A2E1B" stroke-width="2" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+
+    <!-- Eyes (playful spark!) -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Mischievous asymmetric eyebrows! -->
+    <path d="M 98 103 L 114 105" fill="none" stroke="#8C4128" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 142 103 Q 150 94 159 98" fill="none" stroke="#8C4128" stroke-width="2.6" stroke-linecap="round" />
+
+    <!-- Playful lopsided smirk -->
+    <path d="M 119 128 Q 130 135 139 125" fill="none" stroke="#4A2E1B" stroke-width="2.8" stroke-linecap="round" />
+  </g>
 </svg>

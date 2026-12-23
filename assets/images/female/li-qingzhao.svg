@@ -1,14 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
-  <defs><radialGradient id="bgQing" cx="50%" cy="40%" r="65%"><stop offset="0%" stop-color="#f7f3e8"/><stop offset="100%" stop-color="#5b7f76"/></radialGradient></defs>
-  <rect width="240" height="240" fill="url(#bgQing)"/>
-  <circle cx="174" cy="70" r="22" fill="none" stroke="#9e3d47" stroke-width="1.5" opacity="0.45"/>
-  <path d="M52 226 C60 178 86 160 120 160 C154 160 180 178 188 226 Z" fill="#9fbdb5" stroke="#eef4f0" stroke-width="3"/>
-  <path d="M90 164 L120 208 L150 164" fill="none" stroke="#fdfbf6" stroke-width="5"/>
-  <rect x="109" y="136" width="22" height="26" rx="6" fill="#f3d4bd"/>
-  <path d="M90 106 C90 78 103 65 120 65 C137 65 150 78 150 106 C150 131 137 146 120 146 C103 146 90 131 90 106 Z" fill="#f7dcc7"/>
-  <path d="M84 112 C82 74 98 56 120 56 C142 56 158 74 156 112 C148 90 136 82 120 82 C104 82 92 90 84 112 Z" fill="#1e1b1c"/>
-  <ellipse cx="120" cy="54" rx="18" ry="13" fill="#1e1b1c"/>
-  <circle cx="136" cy="58" r="5" fill="#c94b5b"/>
-  <path d="M103 105 Q108 102 114 105 M126 105 Q132 102 137 105" fill="none" stroke="#2f2523" stroke-width="2.2" stroke-linecap="round"/>
-  <path d="M114 127 Q120 130 126 127" fill="none" stroke="#a64b51" stroke-width="2.2" stroke-linecap="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <g id="li-qingzhao-silhouette">
+      <rect x="174" y="42" width="16" height="58" rx="6" transform="rotate(28 182 71)" />
+      <circle cx="128" cy="36" r="18" />
+      <circle cx="104" cy="48" r="13" />
+      <circle cx="152" cy="48" r="13" />
+      <circle cx="164" cy="60" r="10" />
+      <path d="M 62 114 C 56 66, 86 44, 128 44 C 170 44, 200 66, 194 114 C 194 140, 184 156, 170 162 L 86 162 C 72 156, 62 140, 62 114 Z" />
+      <path d="M 52 198 C 52 170, 72 154, 98 152 L 158 152 C 184 154, 204 170, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+  </defs>
+
+  <use href="#li-qingzhao-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Rolled bamboo-backed poetry scroll peeking behind right shoulder -->
+    <g transform="rotate(28 182 72)">
+      <rect x="174" y="44" width="16" height="68" rx="4" fill="#F6ECD5" />
+      <rect x="171" y="42" width="22" height="7" rx="3" fill="#B98A62" stroke-width="2.5" />
+      <line x1="180" y1="56" x2="180" y2="86" stroke="#8C7E70" stroke-width="1.8" stroke-dasharray="4 3" />
+      <line x1="185" y1="58" x2="185" y2="82" stroke="#8C7E70" stroke-width="1.8" stroke-dasharray="3 3" />
+    </g>
+
+    <!-- Song-dynasty looped imperial/scholarly bun updo -->
+    <circle cx="104" cy="48" r="13" fill="#42302B" />
+    <circle cx="152" cy="48" r="13" fill="#42302B" />
+    <ellipse cx="128" cy="36" rx="19" ry="15" fill="#42302B" />
+    <path d="M 116 30 Q 128 24 140 30" fill="none" stroke="#6B5048" stroke-width="2.8" stroke-linecap="round" />
+
+    <!-- Back hair -->
+    <path d="M 64 116 C 58 66, 86 44, 128 44 C 170 44, 198 66, 192 116 C 194 140, 184 156, 170 162 L 86 162 C 72 156, 62 140, 64 116 Z" fill="#42302B" />
+
+    <!-- Song-dynasty soft pastel celadon-green Beizi outer jacket -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#8BB5A8" />
+
+    <!-- Crisp ivory inner Ruqun cross-collar & bodice -->
+    <path d="M 102 158 L 154 158 L 146 229 L 110 229 Z" fill="#FAF6EE" />
+    <!-- Subtle inner celadon sleeve fold lines -->
+    <path d="M 80 184 Q 76 208 78 228" fill="none" stroke="#6F9A8D" stroke-width="2.4" />
+    <path d="M 176 184 Q 180 208 178 228" fill="none" stroke="#6F9A8D" stroke-width="2.4" />
+
+    <!-- Soft pale blush-peach lapel border along Beizi -->
+    <line x1="104" y1="158" x2="110" y2="229" stroke="#F0D0C6" stroke-width="6" />
+    <line x1="152" y1="158" x2="146" y2="229" stroke="#F0D0C6" stroke-width="6" />
+    <line x1="104" y1="158" x2="110" y2="229" stroke="#4A2E1B" stroke-width="2.4" />
+    <line x1="152" y1="158" x2="146" y2="229" stroke="#4A2E1B" stroke-width="2.4" />
+
+    <!-- Delicate dusty-peach silk sash tied at chest -->
+    <path d="M 110 198 Q 128 194 146 198 L 146 206 Q 128 202 110 206 Z" fill="#E8A89E" stroke-width="2.2" />
+    <path d="M 124 202 L 118 224 L 125 224 L 128 206 Z" fill="#E8A89E" stroke-width="2" />
+    <path d="M 132 202 L 138 224 L 131 224 L 128 206 Z" fill="#E8A89E" stroke-width="2" />
+    <circle cx="128" cy="202" r="4.5" fill="#F2BCB3" stroke-width="2" />
+
+    <!-- Re-stroke clean rounded torso outer border -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" stroke="#4A2E1B" stroke-width="3.5" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FDE2CC" />
+
+    <!-- Soft curved Song bangs framing forehead -->
+    <path d="M 74 108 C 70 64, 96 44, 128 48 C 160 44, 186 64, 182 108 C 174 88, 160 76, 134 72 C 118 76, 94 84, 74 108 Z" fill="#42302B" />
+    <path d="M 96 62 Q 112 54 126 56" fill="none" stroke="#6B5048" stroke-width="3" stroke-linecap="round" />
+
+    <!-- Jade hairpin + pink plum blossom + pearl dangle -->
+    <line x1="112" y1="36" x2="162" y2="54" stroke="#78B29A" stroke-width="4.5" />
+    <circle cx="110" cy="35" r="3.2" fill="#78B29A" stroke-width="1.8" />
+    <g transform="translate(160 58)">
+      <circle cx="-4" cy="-3" r="4" fill="#F0A8B4" stroke-width="1.8" />
+      <circle cx="4" cy="-3" r="4" fill="#F0A8B4" stroke-width="1.8" />
+      <circle cx="0" cy="4" r="4" fill="#F0A8B4" stroke-width="1.8" />
+      <circle cx="0" cy="-1" r="2.5" fill="#F7DC7E" stroke="none" />
+      <!-- Tiny dangling pearl -->
+      <line x1="2" y1="8" x2="4" y2="18" stroke="#E9C265" stroke-width="1.6" />
+      <circle cx="4" cy="20" r="3.2" fill="#FAF5EE" stroke-width="1.8" />
+    </g>
+
+    <!-- Rosy cheeks -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F6A6AA" stroke="none" opacity="0.82" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F6A6AA" stroke="none" opacity="0.82" />
+
+    <!-- Serene poetic eyes -->
+    <ellipse cx="107" cy="114" rx="5.2" ry="6.6" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.2" ry="6.6" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Slender willow-leaf eyebrows -->
+    <path d="M 98 100 Q 106 95 114 99" fill="none" stroke="#42302B" stroke-width="2.2" stroke-linecap="round" />
+    <path d="M 142 99 Q 150 95 158 100" fill="none" stroke="#42302B" stroke-width="2.2" stroke-linecap="round" />
+
+    <!-- Gentle serene smile -->
+    <path d="M 121 128 Q 128 134 135 128" fill="none" stroke="#4A2E1B" stroke-width="2.6" stroke-linecap="round" />
+  </g>
 </svg>

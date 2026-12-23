@@ -1,27 +1,65 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-mandela" cx="50%" cy="45%" r="65%">
-      <stop offset="0%" stop-color="#8bb59b" />
-      <stop offset="100%" stop-color="#2b523d" />
-    </radialGradient>
+    <g id="mandela-silhouette">
+      <path d="M 74 108 C 68 62, 92 40, 128 40 C 164 40, 188 62, 182 108 C 180 132, 174 148, 162 156 L 94 156 C 82 148, 76 132, 74 108 Z" />
+      <ellipse cx="78" cy="116" rx="9" ry="11" />
+      <ellipse cx="178" cy="116" rx="9" ry="11" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
+    <clipPath id="mandela-body-clip">
+      <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" />
+    </clipPath>
   </defs>
-  
-  <rect width="256" height="256" fill="url(#bg-mandela)" />
 
-  
-  <path d="M52,240 C58,190 88,172 128,172 C168,172 198,190 204,240 Z" fill="#d99a36" />
-  
-  <path d="M84,210 L104,195 L124,210 L144,195 L164,210" fill="none" stroke="#2b523d" stroke-width="4" stroke-linejoin="round" />
-  <path d="M104,174 L128,196 L152,174" fill="#b84233" />
-  
-  <rect x="116" y="150" width="24" height="28" rx="8" fill="#6b4734" />
-  
-  <ellipse cx="128" cy="116" rx="32" ry="40" fill="#7d543e" />
-  
-  <path d="M96,108 C94,76 110,66 128,66 C146,66 162,76 160,108 C154,90 142,84 128,84 C114,84 102,90 96,108 Z" fill="#d9d6d0" />
-  
-  <path d="M108,112 Q115,107 121,112" fill="none" stroke="#2b1b13" stroke-width="3" stroke-linecap="round" />
-  <path d="M135,112 Q142,107 148,112" fill="none" stroke="#2b1b13" stroke-width="3" stroke-linecap="round" />
-  
-  <path d="M115,132 Q128,144 141,132" fill="none" stroke="#f5f2ed" stroke-width="3.5" stroke-linecap="round" />
+  <!-- Soft white sticker border matching joan-of-arc.svg -->
+  <use href="#mandela-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
+
+  <!-- Main illustration group -->
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <g clip-path="url(#mandela-body-clip)">
+      <rect x="48" y="154" width="160" height="82" fill="#E3BC6B" stroke="none" />
+      <g stroke="none">
+        <path d="M 72 184 L 84 176 L 96 184 L 84 192 Z" fill="#5E9E9C" />
+        <path d="M 160 184 L 172 176 L 184 184 L 172 192 Z" fill="#5E9E9C" />
+        <path d="M 96 212 L 108 204 L 120 212 L 108 220 Z" fill="#5E9E9C" />
+        <path d="M 136 212 L 148 204 L 160 212 L 148 220 Z" fill="#5E9E9C" />
+        <circle cx="84" cy="212" r="6" fill="#CC725E" />
+        <circle cx="172" cy="212" r="6" fill="#CC725E" />
+        <circle cx="108" cy="186" r="5" fill="#CC725E" />
+        <circle cx="148" cy="186" r="5" fill="#CC725E" />
+        <circle cx="72" cy="200" r="4" fill="#85A36E" />
+        <circle cx="184" cy="200" r="4" fill="#85A36E" />
+      </g>
+      <line x1="128" y1="168" x2="128" y2="232" stroke="#A67E3C" stroke-width="2.5" />
+      <circle cx="128" cy="182" r="2.5" fill="#FAF3E8" stroke="#4A2E1B" stroke-width="1.5" />
+      <circle cx="128" cy="200" r="2.5" fill="#FAF3E8" stroke="#4A2E1B" stroke-width="1.5" />
+      <circle cx="128" cy="218" r="2.5" fill="#FAF3E8" stroke="#4A2E1B" stroke-width="1.5" />
+      <path d="M 96 158 L 128 176 L 112 184 L 90 166 Z" fill="#CC725E" />
+      <path d="M 160 158 L 128 176 L 144 184 L 166 166 Z" fill="#CC725E" />
+    </g>
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="none" />
+
+    <!-- Ears -->
+    <ellipse cx="78" cy="115" rx="7.5" ry="9.5" fill="#A87454" />
+    <ellipse cx="178" cy="115" rx="7.5" ry="9.5" fill="#A87454" />
+    <!-- Hair back solidly behind temples -->
+    <ellipse cx="128" cy="96" rx="50" ry="52" fill="#DDD8D0" />
+    <ellipse cx="128" cy="114" rx="47" ry="43" fill="#A87454" />
+    <!-- Scalloped silver-gray curly hair cap -->
+    <path d="M 78 104 C 74 66, 94 42, 128 42 C 162 42, 182 66, 178 104 C 174 86, 154 74, 128 72 C 102 74, 82 86, 78 104 Z" fill="#DDD8D0" />
+    <path d="M 92 64 C 98 56, 110 56, 116 62 C 122 54, 134 54, 140 62 C 146 56, 158 56, 164 64" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" />
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#D68378" stroke="none" opacity="0.45" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#D68378" stroke="none" opacity="0.45" />
+    <!-- Eyes -->
+    <ellipse cx="107" cy="113" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="110.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="113" rx="5.5" ry="7.0" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="110.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <path d="M 96 100 Q 106 94 115 98" fill="none" stroke="#D8D3CC" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M 141 98 Q 150 94 160 100" fill="none" stroke="#D8D3CC" stroke-width="3.2" stroke-linecap="round" />
+    <path d="M 114 127 Q 128 142 142 127" fill="#FFFFFF" stroke="#4A2E1B" stroke-width="2.6" stroke-linecap="round" />
+    <line x1="115" y1="127" x2="141" y2="127" stroke="#4A2E1B" stroke-width="2.4" stroke-linecap="round" />
+  </g>
 </svg>

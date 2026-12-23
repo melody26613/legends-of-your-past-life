@@ -1,38 +1,94 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
   <defs>
-    <radialGradient id="bg-athena-v2" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#C8B99B" />
-      <stop offset="55%" stop-color="#6B7E8C" />
-      <stop offset="100%" stop-color="#33424F" />
-    </radialGradient>
+    <g id="athena-silhouette">
+      <path d="M 186 24 L 204 54 L 182 88 L 166 64 Z" />
+      <path d="M 94 46 C 98 18, 148 14, 176 34 C 180 42, 174 52, 164 52 L 100 52 Z" />
+      <circle cx="62" cy="150" r="20" />
+      <path d="M 64 118 C 56 64, 86 38, 128 38 C 170 38, 200 64, 192 118 C 196 142, 190 158, 174 164 L 82 164 C 66 158, 60 142, 64 118 Z" />
+      <path d="M 52 198 C 52 172, 74 154, 98 152 L 158 152 C 182 154, 204 172, 204 198 L 204 218 C 204 226, 196 232, 188 232 L 68 232 C 60 232, 52 226, 52 218 Z" />
+    </g>
   </defs>
-  
-  <rect width="256" height="256" fill="url(#bg-athena-v2)" />
 
-  
-  <path d="M128 22 C102 22, 92 48, 128 58 C164 48, 154 22, 128 22 Z" fill="#A6342E" />
+  <use href="#athena-silhouette" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="20" stroke-linejoin="round" stroke-linecap="round" />
 
-  
-  <path d="M52 242 C56 190, 90 166, 128 166 C166 166, 200 190, 204 242 Z" fill="#2A4663" stroke="#D9B25F" stroke-width="4" />
-  <polygon points="104,172 152,172 128,224" fill="#D9B25F" />
+  <g stroke="#4A2E1B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Back prop: Sleek spear behind right shoulder -->
+    <g transform="rotate(28 178 90)">
+      <rect x="174" y="42" width="7" height="100" rx="3" fill="#B68058" />
+      <path d="M 168 48 L 177.5 18 L 187 48 Z" fill="#DCE4EC" />
+      <line x1="177.5" y1="24" x2="177.5" y2="44" stroke="#FFFFFF" stroke-width="2" />
+    </g>
 
-  
-  <rect x="115" y="148" width="26" height="26" rx="8" fill="#F5D2B5" />
+    <!-- Sculpted sweeping Greek Corinthian crest plume -->
+    <path d="M 94 46 C 98 18, 148 14, 174 34 C 178 38, 178 48, 168 50 C 162 46, 156 42, 148 42 L 106 46 Z" fill="#E3877B" />
+    <path d="M 110 34 C 126 24, 148 24, 164 35" fill="none" stroke="#F4AEA4" stroke-width="3" stroke-linecap="round" />
+    <path d="M 134 25 L 138 38 M 148 27 L 150 38" fill="none" stroke="#C66B60" stroke-width="2.2" stroke-linecap="round" />
 
-  
-  <path d="M88 100 C80 124, 84 148, 96 156 L102 120 Z" fill="#4A3528" />
-  <path d="M168 100 C176 124, 172 148, 160 156 L154 120 Z" fill="#4A3528" />
+    <!-- Back hair -->
+    <path d="M 64 118 C 58 68, 86 42, 128 42 C 170 42, 198 68, 192 118 C 196 142, 188 158, 174 164 L 82 164 C 68 158, 60 142, 64 118 Z" fill="#634030" />
 
-  
-  <ellipse cx="128" cy="116" rx="34" ry="40" fill="#F9DCC4" />
+    <!-- Body: Soft ivory peplos robe + dusty slate-blue cloak -->
+    <path d="M 76 158 L 180 158 C 194 158, 202 174, 202 198 L 202 216 C 202 224, 195 230, 187 230 L 69 230 C 61 230, 54 224, 54 216 L 54 198 C 54 174, 62 158, 76 158 Z" fill="#FBF2E4" />
+    <path d="M 102 162 L 154 162 L 158 230 L 98 230 Z" fill="#5D84B0" />
+    <line x1="102" y1="162" x2="98" y2="230" stroke="#F2C14E" stroke-width="2.6" />
+    <line x1="154" y1="162" x2="158" y2="230" stroke="#F2C14E" stroke-width="2.6" />
 
-  
-  <path d="M90 96 C90 48, 166 48, 166 96 L154 92 L128 98 L102 92 Z" fill="#D9B25F" stroke="#8C6D2E" stroke-width="2.5" stroke-linejoin="round" />
-  
-  <path d="M91 92 Q128 99 165 92" fill="none" stroke="#8C6D2E" stroke-width="2.5" />
+    <!-- Soft golden Aegis shoulder armor / cloak drapes -->
+    <path d="M 52 198 C 50 168, 72 154, 98 158 C 96 176, 86 194, 52 198 Z" fill="#E6C271" />
+    <path d="M 204 198 C 206 168, 184 154, 158 158 C 160 176, 170 194, 204 198 Z" fill="#E6C271" />
+    <!-- Collar band -->
+    <rect x="90" y="152" width="76" height="17" rx="7" fill="#F2C14E" />
 
-  
-  <path d="M108 114 L122 117" stroke="#362820" stroke-width="3.2" stroke-linecap="round" />
-  <path d="M148 114 L134 117" stroke="#362820" stroke-width="3.2" stroke-linecap="round" />
-  <line x1="120" y1="136" x2="136" y2="136" stroke="#8C4F47" stroke-width="3" stroke-linecap="round" />
+    <!-- Round golden shield medallion on chest (with mini olive motif) -->
+    <circle cx="128" cy="197" r="14" fill="#F2C14E" />
+    <circle cx="128" cy="197" r="9.5" fill="#5D84B0" stroke="#4A2E1B" stroke-width="2" />
+    <circle cx="124.5" cy="195" r="2.2" fill="#FFF6E8" stroke="none" />
+    <circle cx="131.5" cy="195" r="2.2" fill="#FFF6E8" stroke="none" />
+    <polygon points="128,197 125.5,201 130.5,201" fill="#F2C14E" stroke="none" />
+
+    <!-- Face -->
+    <ellipse cx="128" cy="112" rx="48" ry="44" fill="#FCD5B5" />
+
+    <!-- Hair bangs under helmet -->
+    <path d="M 76 112 C 74 78, 96 60, 128 60 C 160 60, 182 78, 180 112 C 170 98, 158 88, 144 84 C 134 92, 122 92, 112 84 C 98 88, 86 98, 76 112 Z" fill="#634030" />
+
+    <!-- Corinthian gold helmet pushed up on crown -->
+    <path d="M 80 86 C 78 52, 98 40, 128 40 C 158 40, 178 52, 176 86 C 164 80, 148 76, 136 74 L 128 84 L 120 74 C 108 76, 92 80, 80 86 Z" fill="#F2C14E" />
+    <path d="M 96 54 C 110 46, 130 45, 146 49" fill="none" stroke="#FCE39E" stroke-width="3.5" stroke-linecap="round" />
+    <!-- Helmet eye-slit notches -->
+    <path d="M 92 70 C 98 64, 112 64, 118 68 C 112 72, 98 73, 92 70 Z" fill="#4A2E1B" stroke="none" />
+    <path d="M 164 70 C 158 64, 144 64, 138 68 C 144 72, 158 73, 164 70 Z" fill="#4A2E1B" stroke="none" />
+
+    <!-- Adorable tiny wise owl perched on her left shoulder -->
+    <g transform="translate(62, 148)">
+      <ellipse cx="0" cy="4" rx="14" ry="16" fill="#C49A76" />
+      <ellipse cx="0" cy="8" rx="9" ry="10" fill="#F3E6D3" stroke="none" />
+      <!-- Tiny ear tufts -->
+      <path d="M -11 -6 L -12 -14 L -4 -9 Z" fill="#C49A76" />
+      <path d="M 11 -6 L 12 -14 L 4 -9 Z" fill="#C49A76" />
+      <!-- Owl eyes & beak -->
+      <circle cx="-5" cy="-1" r="4" fill="#FFF8E8" stroke="#4A2E1B" stroke-width="1.8" />
+      <circle cx="5" cy="-1" r="4" fill="#FFF8E8" stroke="#4A2E1B" stroke-width="1.8" />
+      <circle cx="-4.5" cy="-1" r="1.8" fill="#4A2E1B" stroke="none" />
+      <circle cx="4.5" cy="-1" r="1.8" fill="#4A2E1B" stroke="none" />
+      <polygon points="0,1 -2.5,5 2.5,5" fill="#F2C14E" stroke="#4A2E1B" stroke-width="1.4" />
+    </g>
+
+    <!-- Blush -->
+    <ellipse cx="96" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+    <ellipse cx="160" cy="126" rx="8" ry="5" fill="#F69E9E" stroke="none" opacity="0.85" />
+
+    <!-- Eyes -->
+    <ellipse cx="107" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="105" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+    <ellipse cx="149" cy="114" rx="5.5" ry="7" fill="#4A2E1B" stroke="none" />
+    <circle cx="147" cy="111.5" r="2.2" fill="#FFFFFF" stroke="none" />
+
+    <!-- Determined wise brows -->
+    <path d="M 99 101 L 113 103" fill="none" stroke="#53372D" stroke-width="2.6" stroke-linecap="round" />
+    <path d="M 157 101 L 143 103" fill="none" stroke="#53372D" stroke-width="2.6" stroke-linecap="round" />
+
+    <!-- Calm assured smile -->
+    <path d="M 120 128 Q 128 134 136 128" fill="none" stroke="#4A2E1B" stroke-width="2.6" stroke-linecap="round" />
+  </g>
 </svg>
